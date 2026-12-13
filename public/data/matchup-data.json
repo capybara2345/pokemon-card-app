@@ -1,5 +1,674 @@
 {
+  "dedenne-ex-b3b-pachirisu-ex-a2": [
+    {
+      "name": "ursaluna-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "greninja-a1-mega-sableye-ex-b3b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.8571428571428571,
+      "totalGames": 7
+    }
+  ],
+  "ursaluna-b3b": [
+    {
+      "name": "dedenne-ex-b3b-pachirisu-ex-a2",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "iron-valiant-iron-leaves-b3a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.6666666666666666,
+      "totalGames": 6
+    }
+  ],
+  "mega-metagross-ex-b4-orthworm-b2a": [
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-indeedee-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dragonair-mega-rayquaza-ex-b4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-ex-a4-umbreon-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.125,
+      "totalGames": 8
+    }
+  ],
+  "mega-altaria-ex-b1-espeon-b3a": [
+    {
+      "name": "mega-metagross-ex-b4-orthworm-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0.5,
+      "totalGames": 32
+    },
+    {
+      "name": "iron-valiant-iron-leaves-b3a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-pachirisu-ex-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "hoopa-ex-b4-mega-absol-ex-b1",
+      "winRate": 0.5,
+      "totalGames": 16
+    },
+    {
+      "name": "suicune-ex-a4a-baxcalibur-b2a",
+      "winRate": 0.3181818181818182,
+      "totalGames": 22
+    },
+    {
+      "name": "mega-altaria-ex-b1-greninja-a1",
+      "winRate": 0.5384615384615384,
+      "totalGames": 13
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 0.8461538461538461,
+      "totalGames": 13
+    },
+    {
+      "name": "entei-ex-a4a-charizard-c1",
+      "winRate": 0.4666666666666667,
+      "totalGames": 15
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0.5,
+      "totalGames": 22
+    },
+    {
+      "name": "umbreon-c1-greninja-a1",
+      "winRate": 0.2857142857142857,
+      "totalGames": 7
+    },
+    {
+      "name": "mega-charizard-x-ex-b2b-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "magnezone-b1a-miraidon-ex-b3a",
+      "winRate": 0.6470588235294118,
+      "totalGames": 17
+    },
+    {
+      "name": "umbreon-c1-mega-sableye-ex-b3b",
+      "winRate": 0.6666666666666666,
+      "totalGames": 3
+    },
+    {
+      "name": "hydreigon-mega-absol-ex-b1",
+      "winRate": 0.75,
+      "totalGames": 12
+    },
+    {
+      "name": "team-rockets-weezing-ex-b4a-crobat-ex-a4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "hydreigon-b1-mega-sableye-ex-b3b",
+      "winRate": 0.8,
+      "totalGames": 5
+    },
+    {
+      "name": "mega-greninja-ex-c1-greninja-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-diancie-ex-carbink-b3b",
+      "winRate": 0.42857142857142855,
+      "totalGames": 7
+    },
+    {
+      "name": "dragonair-mega-rayquaza-ex-b4",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "vespiquen-ex-b4-shuckle-ex-a4",
+      "winRate": 0.4,
+      "totalGames": 5
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mantyke-a4a",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "umbreon-ex-a4-eevee-ex-a3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "melmetal-mega-skarmory-ex-c1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "greninja-a1-mega-mewtwo-x-ex-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-ex-a4-umbreon-c1",
+      "winRate": 1,
+      "totalGames": 3
+    },
+    {
+      "name": "charizard-ex-a1-entei-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mimikyu-ex-b2-greninja-a1",
+      "winRate": 1,
+      "totalGames": 3
+    },
+    {
+      "name": "greninja-a1-banette-a3",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "hoopa-ex-b4-mega-sableye-ex-b3b",
+      "winRate": 0.8,
+      "totalGames": 5
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0.3125,
+      "totalGames": 16
+    },
+    {
+      "name": "team-rockets-raticate-ex-b4a-alolan-ninetales-ex-b2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "giratina-ex-a2b-gardevoir-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "greninja-ex-b1-suicune-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "giratina-ex-c1-dragonair-b4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-tyranitar-ex-c1-chingling-b1",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "hoopa-ex-b4-greninja-a1",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "indeedee-ex-b1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-rayquaza-ex-dragonair-b4",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "hisuian-goodra-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "magnezone-ex-b3-magnezone-b1a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
+      "winRate": 0,
+      "totalGames": 5
+    },
+    {
+      "name": "mega-dragonite-ex-c1-dragonite-a1",
+      "winRate": 0.3333333333333333,
+      "totalGames": 3
+    },
+    {
+      "name": "chien-pao-ex-baxcalibur-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "entei-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "galvantula-a3b-pawmot-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-c1-hydreigon-b1",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-venusaur-ex-venusaur-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "miraidon-ex-b3a-magnezone-b1a",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-mewtwo-y-ex-p-c-gardevoir-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "iron-valiant-iron-boulder-b3a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "lycanroc-ex-c1-aerodactyl-ex-a1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-manectric-ex-b2b-zeraora-a3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "milotic-ex-b3b-mega-sharpedo-ex-b4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "ho-oh-ex-a4-charizard-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mimikyu-ex-b2-iron-valiant-b3a",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "fuecoco-ex-charizard-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-ex-a1-mega-gardevoir-ex-b2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "blastoise-lapras-c1",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "butterfree-b3b-mega-sceptile-ex-b3",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "paldean-clodsire-c1-koraidon-ex-b3a",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "alolan-exeggutor-ex-c1-teal-mask-ogerpon-ex-b2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.5157894736842106,
+      "totalGames": 285
+    }
+  ],
+  "iron-valiant-iron-leaves-b3a": [
+    {
+      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "ursaluna-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "suicune-ex-a4a-baxcalibur-b2a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.42857142857142855,
+      "totalGames": 7
+    }
+  ],
+  "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b": [
+    {
+      "name": "iron-valiant-iron-leaves-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dragonair-mega-rayquaza-ex-b4",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "magnezone-b1a-miraidon-ex-b3a",
+      "winRate": 0.3333333333333333,
+      "totalGames": 3
+    },
+    {
+      "name": "hoopa-ex-b4-mega-absol-ex-b1",
+      "winRate": 0.5,
+      "totalGames": 4
+    },
+    {
+      "name": "mega-metagross-ex-b4-orthworm-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "suicune-ex-a4a-baxcalibur-b2a",
+      "winRate": 0.6666666666666666,
+      "totalGames": 3
+    },
+    {
+      "name": "iron-valiant-iron-boulder-b3a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0.8,
+      "totalGames": 5
+    },
+    {
+      "name": "hydreigon-mega-absol-ex-b1",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "lanturn-ex-a4-heliolisk-b4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-greninja-a1",
+      "winRate": 0.6666666666666666,
+      "totalGames": 3
+    },
+    {
+      "name": "vespiquen-ex-b4-shuckle-ex-a4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-diancie-ex-carbink-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mimikyu-ex-b2-iron-valiant-b3a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "umbreon-c1-mega-sableye-ex-b3b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-exeggutor-ex-ribombee-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.5405405405405406,
+      "totalGames": 37
+    }
+  ],
+  "mega-mewtwo-x-ex-c1-greninja-a1": [
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "giratina-ex-c1-dragonair-b4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "greninja-a1-mega-sableye-ex-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.25,
+      "totalGames": 4
+    }
+  ],
   "mega-charizard-y-ex-b1a-entei-ex-a4a": [
+    {
+      "name": "mega-mewtwo-x-ex-c1-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0.28125,
+      "totalGames": 32
+    },
+    {
+      "name": "greninja-a1-mega-sableye-ex-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 0.4,
+      "totalGames": 15
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0.32,
+      "totalGames": 25
+    },
+    {
+      "name": "dedenne-ex-b3b-pachirisu-ex-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "ursaluna-b3b",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "giratina-ex-c1-dragonair-b4",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-altaria-ex-indeedee-ex-b1",
+      "winRate": 1,
+      "totalGames": 1
+    },
     {
       "name": "mega-lucario-ex-b3-greninja-a1",
       "winRate": 0.3333333333333333,
@@ -19,16 +688,6 @@
       "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
       "winRate": 0.46153846153846156,
       "totalGames": 26
-    },
-    {
-      "name": "mega-altaria-ex-b1-espeon-b3a",
-      "winRate": 0.3103448275862069,
-      "totalGames": 29
-    },
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0.2916666666666667,
-      "totalGames": 24
     },
     {
       "name": "hoopa-ex-b4-mega-absol-ex-b1",
@@ -54,11 +713,6 @@
       "name": "greninja-ex-b1-mega-greninja-ex-c1",
       "winRate": 0.3333333333333333,
       "totalGames": 3
-    },
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 0.35714285714285715,
-      "totalGames": 14
     },
     {
       "name": "magnezone-b1a-miraidon-ex-b3a",
@@ -148,16 +802,6 @@
     {
       "name": "mega-greninja-ex-c1-greninja-a1",
       "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "greninja-a1-mega-sableye-ex-b3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "giratina-ex-c1-dragonair-b4",
-      "winRate": 0,
       "totalGames": 1
     },
     {
@@ -337,8 +981,912 @@
     },
     {
       "name": "Total",
-      "winRate": 0.390625,
-      "totalGames": 320
+      "winRate": 0.39221556886227543,
+      "totalGames": 334
+    }
+  ],
+  "mega-altaria-ex-indeedee-ex-b1": [
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-metagross-ex-b4-orthworm-b2a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0,
+      "totalGames": 3
+    }
+  ],
+  "dedenne-ex-b3b-indeedee-ex-b1": [
+    {
+      "name": "mega-altaria-ex-indeedee-ex-b1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "ursaluna-b3b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0.48,
+      "totalGames": 25
+    },
+    {
+      "name": "greninja-a1-mega-sableye-ex-b3b",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "magnezone-b1a-miraidon-ex-b3a",
+      "winRate": 0.14285714285714285,
+      "totalGames": 14
+    },
+    {
+      "name": "mega-altaria-ex-b1-greninja-a1",
+      "winRate": 0.625,
+      "totalGames": 8
+    },
+    {
+      "name": "suicune-ex-a4a-baxcalibur-b2a",
+      "winRate": 0.6,
+      "totalGames": 15
+    },
+    {
+      "name": "umbreon-c1-mega-sableye-ex-b3b",
+      "winRate": 0.75,
+      "totalGames": 4
+    },
+    {
+      "name": "mega-metagross-ex-b4-orthworm-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0.3181818181818182,
+      "totalGames": 22
+    },
+    {
+      "name": "hoopa-ex-b4-mega-absol-ex-b1",
+      "winRate": 0.6923076923076923,
+      "totalGames": 13
+    },
+    {
+      "name": "mega-lucario-ex-b3-greninja-a1",
+      "winRate": 0.4,
+      "totalGames": 5
+    },
+    {
+      "name": "entei-ex-a4a-charizard-c1",
+      "winRate": 0.5833333333333334,
+      "totalGames": 12
+    },
+    {
+      "name": "vespiquen-ex-b4-shuckle-ex-a4",
+      "winRate": 0.3333333333333333,
+      "totalGames": 9
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mantyke-a4a",
+      "winRate": 0,
+      "totalGames": 4
+    },
+    {
+      "name": "dragonair-mega-rayquaza-ex-b4",
+      "winRate": 1,
+      "totalGames": 3
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0.375,
+      "totalGames": 8
+    },
+    {
+      "name": "mega-dragonite-ex-c1-dragonite-a1",
+      "winRate": 1,
+      "totalGames": 4
+    },
+    {
+      "name": "lopunny-raboot-c1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-diancie-ex-carbink-b3b",
+      "winRate": 0.25,
+      "totalGames": 4
+    },
+    {
+      "name": "mega-rayquaza-ex-dragonair-b4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mimikyu-ex-b2-greninja-a1",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "hydreigon-b1-mega-sableye-ex-b3b",
+      "winRate": 0.3333333333333333,
+      "totalGames": 3
+    },
+    {
+      "name": "melmetal-mega-skarmory-ex-c1",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "umbreon-c1-greninja-a1",
+      "winRate": 0.5714285714285714,
+      "totalGames": 7
+    },
+    {
+      "name": "umbreon-ex-a4-umbreon-c1",
+      "winRate": 0.6,
+      "totalGames": 5
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 0.4166666666666667,
+      "totalGames": 12
+    },
+    {
+      "name": "charizard-ex-a1-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "greninja-a1-mega-mewtwo-x-ex-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "giratina-ex-c1-dragonair-b4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
+      "winRate": 0.5,
+      "totalGames": 4
+    },
+    {
+      "name": "mega-tyranitar-ex-umbreon-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "raikou-ex-a4a-pawmot-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "greninja-ex-b1-suicune-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "galvantula-a3b-pawmot-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "hydreigon-b1-hoopa-ex-b4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "hoopa-ex-b4-mega-sableye-ex-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "hoopa-ex-b4-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-manectric-ex-b2b-heliolisk-b4",
+      "winRate": 0.75,
+      "totalGames": 4
+    },
+    {
+      "name": "entei-ex-a4a",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "umbreon-c1-hydreigon-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "chien-pao-ex-baxcalibur-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "vespiquen-ribombee-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mega-audino-ex-b3",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "hydreigon-mega-absol-ex-b1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "miraidon-ex-b3a-magnezone-b1a",
+      "winRate": 0,
+      "totalGames": 4
+    },
+    {
+      "name": "mimikyu-ex-b2-iron-valiant-b3a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-ninetales-ex-b2-blastoise-c1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "paldean-clodsire-c1-koraidon-ex-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-greninja-ex-c1-greninja-ex-b1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-exeggutor-ex-c1-teal-mask-ogerpon-ex-b2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-blaziken-ex-b1-greninja-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "blastoise-lapras-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-igglybuff-a4a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-greninja-ex-c1-suicune-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "butterfree-hisuian-zoroark-ex-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-sceptile-ex-b3-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.47863247863247865,
+      "totalGames": 234
+    }
+  ],
+  "mega-sharpedo-ex-b4-chien-pao-ex-b2a": [
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-pachirisu-ex-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "giratina-ex-c1-dragonair-b4",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-metagross-ex-b4-orthworm-b2a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0.5,
+      "totalGames": 4
+    },
+    {
+      "name": "mega-tyranitar-ex-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "vespiquen-ex-b4-shuckle-ex-a4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-tyranitar-ex-c1-tyranitar-a4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-skarmory-ex-c1-mantyke-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "pikachu-ex-pawmot-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "suicune-ex-a4a-baxcalibur-b2a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-ex-a4-umbreon-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "greninja-ex-b1-suicune-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "magnezone-b1a-miraidon-ex-b3a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mimikyu-ex-b2-iron-valiant-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "azumarill-lopunny-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.391304347826087,
+      "totalGames": 23
+    }
+  ],
+  "greninja-a1-mega-sableye-ex-b3b": [
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-greninja-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "dedenne-ex-b3b-pachirisu-ex-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "meowscarada-ex-b2a-meowscarada-a2b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "hoopa-ex-b4-mega-absol-ex-b1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-ex-a4-eevee-ex-a3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "vespiquen-ex-b4-shuckle-ex-a4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dragonair-mega-rayquaza-ex-b4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "entei-ex-a4a-charizard-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.42857142857142855,
+      "totalGames": 14
+    }
+  ],
+  "mega-lucario-ex-b3-lucario-a2": [
+    {
+      "name": "greninja-a1-mega-sableye-ex-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 0.4,
+      "totalGames": 15
+    },
+    {
+      "name": "mega-metagross-ex-b4-orthworm-b2a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "magnezone-b1a-miraidon-ex-b3a",
+      "winRate": 0.25,
+      "totalGames": 8
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0.15384615384615385,
+      "totalGames": 13
+    },
+    {
+      "name": "mega-diancie-ex-carbink-b3b",
+      "winRate": 0.3333333333333333,
+      "totalGames": 3
+    },
+    {
+      "name": "dragonair-mega-rayquaza-ex-b4",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "suicune-ex-a4a-baxcalibur-b2a",
+      "winRate": 0.8333333333333334,
+      "totalGames": 12
+    },
+    {
+      "name": "hydreigon-mega-absol-ex-b1",
+      "winRate": 0.5,
+      "totalGames": 4
+    },
+    {
+      "name": "iron-valiant-iron-leaves-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-greninja-ex-c1-greninja-a1",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "flygon-ex-b3",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-c1-igglybuff-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-charizard-x-ex-b2b-entei-ex-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "hydreigon-b1-mega-sableye-ex-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-mewtwo-x-ex-mew-ex-c1",
+      "winRate": 0.8,
+      "totalGames": 5
+    },
+    {
+      "name": "mega-altaria-ex-b1-greninja-a1",
+      "winRate": 0.2857142857142857,
+      "totalGames": 7
+    },
+    {
+      "name": "mega-lucario-ex-b3-greninja-a1",
+      "winRate": 0.25,
+      "totalGames": 4
+    },
+    {
+      "name": "hoopa-ex-b4-mega-absol-ex-b1",
+      "winRate": 0.7142857142857143,
+      "totalGames": 7
+    },
+    {
+      "name": "indeedee-ex-b1-giratina-ex-a2b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "ho-oh-ex-a4-charizard-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mimikyu-ex-b2-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "charizard-ex-a1-entei-ex-a4a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "greninja-a1-mega-mewtwo-x-ex-c1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0.5,
+      "totalGames": 12
+    },
+    {
+      "name": "entei-ex-a4a-charizard-c1",
+      "winRate": 0.4444444444444444,
+      "totalGames": 9
+    },
+    {
+      "name": "mega-blaziken-ex-b1-castform-sunny-form-b3",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 0.375,
+      "totalGames": 8
+    },
+    {
+      "name": "giratina-ex-c1-dragonair-b4",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "umbreon-c1-greninja-a1",
+      "winRate": 0.4,
+      "totalGames": 5
+    },
+    {
+      "name": "hydreigon-b1-hoopa-ex-b4",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "vespiquen-ex-b4-shuckle-ex-a4",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "galvantula-a3b-pawmot-c1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "umbreon-c1-mega-sableye-ex-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "indeedee-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-venusaur-ex-b1a-venusaur-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-greninja-ex-c1-greninja-ex-b1",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-lucario-ex-b3-igglybuff-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "lopunny-raboot-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-blaziken-ex-b1-greninja-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mimikyu-ex-b2-iron-valiant-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "pikachu-ex-pawmot-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "hoopa-ex-b4-mega-sableye-ex-b3b",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-diancie-ex-b3b-mimikyu-ex-b2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-sceptile-ex-b3-greninja-a1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-mewtwo-y-ex-p-c-mew-ex-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-dragonite-ex-c1-dragonite-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-c1-mega-absol-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.48148148148148145,
+      "totalGames": 162
+    }
+  ],
+  "alolan-ninetales-ex-b2-mega-greninja-ex-c1": [
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "iron-valiant-iron-leaves-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-pachirisu-ex-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "entei-ex-a4a-charizard-c1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "meowscarada-ex-b2a-meowscarada-a2b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "magnezone-b1a-miraidon-ex-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-c1-mega-sableye-ex-b3b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.5454545454545454,
+      "totalGames": 11
+    }
+  ],
+  "giratina-ex-c1-dragonair-b4": [
+    {
+      "name": "mega-mewtwo-x-ex-c1-greninja-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "hoopa-ex-b4-mega-absol-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-mewtwo-x-ex-c1-pichu-a4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "hisuian-goodra-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "suicune-ex-a4a-baxcalibur-b2a",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "mega-altaria-ex-b1-greninja-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "umbreon-c1-greninja-a1",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "pidgeot-umbreon-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "ho-oh-ex-a4-charizard-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dedenne-ex-b3b-indeedee-ex-b1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "melmetal-mega-skarmory-ex-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-altaria-ex-b1-espeon-b3a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-lucario-ex-b3-lucario-a2",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "galvantula-a3b-pawmot-c1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-ex-a1-mega-gardevoir-ex-b2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "entei-ex-a4a-charizard-c1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mega-blaziken-ex-b1-greninja-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.3333333333333333,
+      "totalGames": 24
     }
   ],
   "mega-lucario-ex-b3-greninja-a1": [
@@ -855,290 +2403,6 @@
       "name": "Total",
       "winRate": 0,
       "totalGames": 1
-    }
-  ],
-  "alolan-ninetales-ex-b2-mega-greninja-ex-c1": [
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "entei-ex-a4a-charizard-c1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "meowscarada-ex-b2a-meowscarada-a2b",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "magnezone-b1a-miraidon-ex-b3a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-c1-mega-sableye-ex-b3b",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.5714285714285714,
-      "totalGames": 7
-    }
-  ],
-  "mega-lucario-ex-b3-lucario-a2": [
-    {
-      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "magnezone-b1a-miraidon-ex-b3a",
-      "winRate": 0.25,
-      "totalGames": 8
-    },
-    {
-      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
-      "winRate": 0.42857142857142855,
-      "totalGames": 14
-    },
-    {
-      "name": "mega-altaria-ex-b1-espeon-b3a",
-      "winRate": 0.15384615384615385,
-      "totalGames": 13
-    },
-    {
-      "name": "mega-diancie-ex-carbink-b3b",
-      "winRate": 0.3333333333333333,
-      "totalGames": 3
-    },
-    {
-      "name": "dragonair-mega-rayquaza-ex-b4",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "suicune-ex-a4a-baxcalibur-b2a",
-      "winRate": 0.8333333333333334,
-      "totalGames": 12
-    },
-    {
-      "name": "hydreigon-mega-absol-ex-b1",
-      "winRate": 0.5,
-      "totalGames": 4
-    },
-    {
-      "name": "iron-valiant-iron-leaves-b3a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-greninja-ex-c1-greninja-a1",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "flygon-ex-b3",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "gengar-c1-igglybuff-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-charizard-x-ex-b2b-entei-ex-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "hydreigon-b1-mega-sableye-ex-b3b",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-mewtwo-x-ex-mew-ex-c1",
-      "winRate": 0.8,
-      "totalGames": 5
-    },
-    {
-      "name": "mega-altaria-ex-b1-greninja-a1",
-      "winRate": 0.2857142857142857,
-      "totalGames": 7
-    },
-    {
-      "name": "mega-lucario-ex-b3-greninja-a1",
-      "winRate": 0.25,
-      "totalGames": 4
-    },
-    {
-      "name": "hoopa-ex-b4-mega-absol-ex-b1",
-      "winRate": 0.7142857142857143,
-      "totalGames": 7
-    },
-    {
-      "name": "indeedee-ex-b1-giratina-ex-a2b",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "ho-oh-ex-a4-charizard-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mimikyu-ex-b2-greninja-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "charizard-ex-a1-entei-ex-a4a",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "greninja-a1-mega-mewtwo-x-ex-c1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0.5,
-      "totalGames": 12
-    },
-    {
-      "name": "entei-ex-a4a-charizard-c1",
-      "winRate": 0.4444444444444444,
-      "totalGames": 9
-    },
-    {
-      "name": "mega-blaziken-ex-b1-castform-sunny-form-b3",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 0.375,
-      "totalGames": 8
-    },
-    {
-      "name": "giratina-ex-c1-dragonair-b4",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "umbreon-c1-greninja-a1",
-      "winRate": 0.4,
-      "totalGames": 5
-    },
-    {
-      "name": "hydreigon-b1-hoopa-ex-b4",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "vespiquen-ex-b4-shuckle-ex-a4",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "galvantula-a3b-pawmot-c1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "umbreon-c1-mega-sableye-ex-b3b",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "indeedee-ex-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-venusaur-ex-b1a-venusaur-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-greninja-ex-c1-greninja-ex-b1",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-lucario-ex-b3-igglybuff-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "lopunny-raboot-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-blaziken-ex-b1-greninja-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mimikyu-ex-b2-iron-valiant-b3a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "pikachu-ex-pawmot-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "hoopa-ex-b4-mega-sableye-ex-b3b",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-diancie-ex-b3b-mimikyu-ex-b2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-sceptile-ex-b3-greninja-a1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-mewtwo-y-ex-p-c-mew-ex-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-dragonite-ex-c1-dragonite-a1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-c1-mega-absol-ex-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.4810126582278481,
-      "totalGames": 158
     }
   ],
   "mega-altaria-ex-b1-greninja-a1": [
@@ -2425,318 +3689,6 @@
       "totalGames": 176
     }
   ],
-  "mega-altaria-ex-b1-espeon-b3a": [
-    {
-      "name": "hoopa-ex-b4-mega-absol-ex-b1",
-      "winRate": 0.5,
-      "totalGames": 16
-    },
-    {
-      "name": "suicune-ex-a4a-baxcalibur-b2a",
-      "winRate": 0.3181818181818182,
-      "totalGames": 22
-    },
-    {
-      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
-      "winRate": 0.4482758620689655,
-      "totalGames": 29
-    },
-    {
-      "name": "mega-altaria-ex-b1-greninja-a1",
-      "winRate": 0.5384615384615384,
-      "totalGames": 13
-    },
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 0.8461538461538461,
-      "totalGames": 13
-    },
-    {
-      "name": "entei-ex-a4a-charizard-c1",
-      "winRate": 0.4666666666666667,
-      "totalGames": 15
-    },
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0.5,
-      "totalGames": 22
-    },
-    {
-      "name": "umbreon-c1-greninja-a1",
-      "winRate": 0.2857142857142857,
-      "totalGames": 7
-    },
-    {
-      "name": "mega-charizard-x-ex-b2b-entei-ex-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "magnezone-b1a-miraidon-ex-b3a",
-      "winRate": 0.6470588235294118,
-      "totalGames": 17
-    },
-    {
-      "name": "umbreon-c1-mega-sableye-ex-b3b",
-      "winRate": 0.6666666666666666,
-      "totalGames": 3
-    },
-    {
-      "name": "hydreigon-mega-absol-ex-b1",
-      "winRate": 0.75,
-      "totalGames": 12
-    },
-    {
-      "name": "team-rockets-weezing-ex-b4a-crobat-ex-a4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "hydreigon-b1-mega-sableye-ex-b3b",
-      "winRate": 0.8,
-      "totalGames": 5
-    },
-    {
-      "name": "mega-greninja-ex-c1-greninja-ex-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-diancie-ex-carbink-b3b",
-      "winRate": 0.42857142857142855,
-      "totalGames": 7
-    },
-    {
-      "name": "dragonair-mega-rayquaza-ex-b4",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "vespiquen-ex-b4-shuckle-ex-a4",
-      "winRate": 0.4,
-      "totalGames": 5
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-mantyke-a4a",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "umbreon-ex-a4-eevee-ex-a3b",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "melmetal-mega-skarmory-ex-c1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "greninja-a1-mega-mewtwo-x-ex-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-ex-a4-umbreon-c1",
-      "winRate": 1,
-      "totalGames": 3
-    },
-    {
-      "name": "charizard-ex-a1-entei-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mimikyu-ex-b2-greninja-a1",
-      "winRate": 1,
-      "totalGames": 3
-    },
-    {
-      "name": "greninja-a1-banette-a3",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "hoopa-ex-b4-mega-sableye-ex-b3b",
-      "winRate": 0.8,
-      "totalGames": 5
-    },
-    {
-      "name": "mega-altaria-ex-b1-espeon-b3a",
-      "winRate": 0.3125,
-      "totalGames": 16
-    },
-    {
-      "name": "team-rockets-raticate-ex-b4a-alolan-ninetales-ex-b2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "giratina-ex-a2b-gardevoir-a1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "greninja-ex-b1-suicune-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "giratina-ex-c1-dragonair-b4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-tyranitar-ex-c1-chingling-b1",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "hoopa-ex-b4-greninja-a1",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "indeedee-ex-b1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-rayquaza-ex-dragonair-b4",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "hisuian-goodra-b3b",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "magnezone-ex-b3-magnezone-b1a",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
-      "winRate": 0,
-      "totalGames": 5
-    },
-    {
-      "name": "mega-dragonite-ex-c1-dragonite-a1",
-      "winRate": 0.3333333333333333,
-      "totalGames": 3
-    },
-    {
-      "name": "chien-pao-ex-baxcalibur-b2a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "entei-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "galvantula-a3b-pawmot-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-c1-hydreigon-b1",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-venusaur-ex-venusaur-b1a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "miraidon-ex-b3a-magnezone-b1a",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-mewtwo-y-ex-p-c-gardevoir-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "iron-valiant-iron-boulder-b3a",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "lycanroc-ex-c1-aerodactyl-ex-a1a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-manectric-ex-b2b-zeraora-a3a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "milotic-ex-b3b-mega-sharpedo-ex-b4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "ho-oh-ex-a4-charizard-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mimikyu-ex-b2-iron-valiant-b3a",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "fuecoco-ex-charizard-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "gengar-ex-a1-mega-gardevoir-ex-b2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "blastoise-lapras-c1",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "butterfree-b3b-mega-sceptile-ex-b3",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-lucario-ex-b3-greninja-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "paldean-clodsire-c1-koraidon-ex-b3a",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "alolan-exeggutor-ex-c1-teal-mask-ogerpon-ex-b2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.5089605734767025,
-      "totalGames": 279
-    }
-  ],
   "paldean-clodsire-c1-furfrou-b3b": [
     {
       "name": "mimikyu-ex-b2-greninja-a1",
@@ -3011,293 +3963,6 @@
       "name": "Total",
       "winRate": 0.38181818181818183,
       "totalGames": 55
-    }
-  ],
-  "dedenne-ex-b3b-indeedee-ex-b1": [
-    {
-      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
-      "winRate": 0.5,
-      "totalGames": 24
-    },
-    {
-      "name": "magnezone-b1a-miraidon-ex-b3a",
-      "winRate": 0.14285714285714285,
-      "totalGames": 14
-    },
-    {
-      "name": "mega-altaria-ex-b1-greninja-a1",
-      "winRate": 0.625,
-      "totalGames": 8
-    },
-    {
-      "name": "suicune-ex-a4a-baxcalibur-b2a",
-      "winRate": 0.6,
-      "totalGames": 15
-    },
-    {
-      "name": "umbreon-c1-mega-sableye-ex-b3b",
-      "winRate": 0.75,
-      "totalGames": 4
-    },
-    {
-      "name": "mega-metagross-ex-b4-orthworm-b2a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "alolan-ninetales-ex-b2-mega-greninja-ex-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-altaria-ex-b1-espeon-b3a",
-      "winRate": 0.3181818181818182,
-      "totalGames": 22
-    },
-    {
-      "name": "hoopa-ex-b4-mega-absol-ex-b1",
-      "winRate": 0.6923076923076923,
-      "totalGames": 13
-    },
-    {
-      "name": "mega-lucario-ex-b3-greninja-a1",
-      "winRate": 0.4,
-      "totalGames": 5
-    },
-    {
-      "name": "entei-ex-a4a-charizard-c1",
-      "winRate": 0.5833333333333334,
-      "totalGames": 12
-    },
-    {
-      "name": "vespiquen-ex-b4-shuckle-ex-a4",
-      "winRate": 0.3333333333333333,
-      "totalGames": 9
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-mantyke-a4a",
-      "winRate": 0,
-      "totalGames": 4
-    },
-    {
-      "name": "dragonair-mega-rayquaza-ex-b4",
-      "winRate": 1,
-      "totalGames": 3
-    },
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0.375,
-      "totalGames": 8
-    },
-    {
-      "name": "mega-dragonite-ex-c1-dragonite-a1",
-      "winRate": 1,
-      "totalGames": 4
-    },
-    {
-      "name": "lopunny-raboot-c1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-diancie-ex-carbink-b3b",
-      "winRate": 0.25,
-      "totalGames": 4
-    },
-    {
-      "name": "mega-rayquaza-ex-dragonair-b4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mimikyu-ex-b2-greninja-a1",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "hydreigon-b1-mega-sableye-ex-b3b",
-      "winRate": 0.3333333333333333,
-      "totalGames": 3
-    },
-    {
-      "name": "greninja-a1-mega-sableye-ex-b3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "melmetal-mega-skarmory-ex-c1",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "umbreon-c1-greninja-a1",
-      "winRate": 0.5714285714285714,
-      "totalGames": 7
-    },
-    {
-      "name": "umbreon-ex-a4-umbreon-c1",
-      "winRate": 0.6,
-      "totalGames": 5
-    },
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 0.4166666666666667,
-      "totalGames": 12
-    },
-    {
-      "name": "charizard-ex-a1-entei-ex-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "greninja-a1-mega-mewtwo-x-ex-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "giratina-ex-c1-dragonair-b4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
-      "winRate": 0.5,
-      "totalGames": 4
-    },
-    {
-      "name": "mega-tyranitar-ex-umbreon-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "raikou-ex-a4a-pawmot-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "greninja-ex-b1-suicune-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "galvantula-a3b-pawmot-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "hydreigon-b1-hoopa-ex-b4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "hoopa-ex-b4-mega-sableye-ex-b3b",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "hoopa-ex-b4-greninja-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-manectric-ex-b2b-heliolisk-b4",
-      "winRate": 0.75,
-      "totalGames": 4
-    },
-    {
-      "name": "entei-ex-a4a",
-      "winRate": 1,
-      "totalGames": 2
-    },
-    {
-      "name": "umbreon-c1-hydreigon-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "chien-pao-ex-baxcalibur-b2a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "vespiquen-ribombee-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-mega-audino-ex-b3",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "hydreigon-mega-absol-ex-b1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "miraidon-ex-b3a-magnezone-b1a",
-      "winRate": 0,
-      "totalGames": 4
-    },
-    {
-      "name": "mimikyu-ex-b2-iron-valiant-b3a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "alolan-ninetales-ex-b2-blastoise-c1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "paldean-clodsire-c1-koraidon-ex-b3a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-greninja-ex-c1-greninja-ex-b1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "alolan-exeggutor-ex-c1-teal-mask-ogerpon-ex-b2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-blaziken-ex-b1-greninja-a1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "blastoise-lapras-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-lucario-ex-b3-igglybuff-a4a",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-greninja-ex-c1-suicune-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "butterfree-hisuian-zoroark-ex-b3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-sceptile-ex-b3-greninja-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.4782608695652174,
-      "totalGames": 230
     }
   ],
   "mega-greninja-ex-c1-greninja-a1": [
@@ -3593,28 +4258,6 @@
       "totalGames": 69
     }
   ],
-  "iron-valiant-iron-leaves-b3a": [
-    {
-      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "suicune-ex-a4a-baxcalibur-b2a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.3333333333333333,
-      "totalGames": 3
-    }
-  ],
   "dragonair-mega-rayquaza-ex-b4": [
     {
       "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
@@ -3790,103 +4433,6 @@
       "name": "Total",
       "winRate": 0.39655172413793105,
       "totalGames": 58
-    }
-  ],
-  "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b": [
-    {
-      "name": "dragonair-mega-rayquaza-ex-b4",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "magnezone-b1a-miraidon-ex-b3a",
-      "winRate": 0.3333333333333333,
-      "totalGames": 3
-    },
-    {
-      "name": "hoopa-ex-b4-mega-absol-ex-b1",
-      "winRate": 0.5,
-      "totalGames": 4
-    },
-    {
-      "name": "mega-metagross-ex-b4-orthworm-b2a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "suicune-ex-a4a-baxcalibur-b2a",
-      "winRate": 0.6666666666666666,
-      "totalGames": 3
-    },
-    {
-      "name": "iron-valiant-iron-boulder-b3a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-altaria-ex-b1-espeon-b3a",
-      "winRate": 0.8,
-      "totalGames": 5
-    },
-    {
-      "name": "hydreigon-mega-absol-ex-b1",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "lanturn-ex-a4-heliolisk-b4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-altaria-ex-b1-greninja-a1",
-      "winRate": 0.6666666666666666,
-      "totalGames": 3
-    },
-    {
-      "name": "vespiquen-ex-b4-shuckle-ex-a4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-diancie-ex-carbink-b3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mimikyu-ex-b2-iron-valiant-b3a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "umbreon-c1-mega-sableye-ex-b3b",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "alolan-exeggutor-ex-ribombee-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.5714285714285714,
-      "totalGames": 35
     }
   ],
   "mega-mewtwo-x-ex-c1-mantyke-a4a": [
@@ -5087,33 +5633,6 @@
       "totalGames": 11
     }
   ],
-  "mega-metagross-ex-b4-orthworm-b2a": [
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "dragonair-mega-rayquaza-ex-b4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-ex-a4-umbreon-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0,
-      "totalGames": 4
-    }
-  ],
   "pikachu-ex-pawmot-c1": [
     {
       "name": "suicune-ex-a4a-baxcalibur-b2a",
@@ -5657,155 +6176,6 @@
       "name": "Total",
       "winRate": 0.23529411764705882,
       "totalGames": 34
-    }
-  ],
-  "greninja-a1-mega-sableye-ex-b3b": [
-    {
-      "name": "meowscarada-ex-b2a-meowscarada-a2b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "hoopa-ex-b4-mega-absol-ex-b1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-ex-a4-eevee-ex-a3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-altaria-ex-b1-greninja-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "vespiquen-ex-b4-shuckle-ex-a4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "dragonair-mega-rayquaza-ex-b4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "entei-ex-a4a-charizard-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.4444444444444444,
-      "totalGames": 9
-    }
-  ],
-  "giratina-ex-c1-dragonair-b4": [
-    {
-      "name": "hoopa-ex-b4-mega-absol-ex-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-charizard-y-ex-b1a-entei-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-mewtwo-x-ex-c1-pichu-a4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "hisuian-goodra-b3b",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "suicune-ex-a4a-baxcalibur-b2a",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "mega-altaria-ex-b1-greninja-a1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-c1-greninja-a1",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "pidgeot-umbreon-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "ho-oh-ex-a4-charizard-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "melmetal-mega-skarmory-ex-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-altaria-ex-b1-espeon-b3a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-lucario-ex-b3-lucario-a2",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "galvantula-a3b-pawmot-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "gengar-ex-a1-mega-gardevoir-ex-b2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "entei-ex-a4a-charizard-c1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-blaziken-ex-b1-greninja-a1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.2857142857142857,
-      "totalGames": 21
     }
   ],
   "mega-blaziken-ex-b1-castform-sunny-form-b3": [
@@ -6942,88 +7312,6 @@
       "name": "Total",
       "winRate": 0.5714285714285714,
       "totalGames": 21
-    }
-  ],
-  "mega-sharpedo-ex-b4-chien-pao-ex-b2a": [
-    {
-      "name": "dedenne-ex-b3b-indeedee-ex-b1",
-      "winRate": 0.5,
-      "totalGames": 4
-    },
-    {
-      "name": "mega-tyranitar-ex-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "vespiquen-ex-b4-shuckle-ex-a4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-tyranitar-ex-c1-tyranitar-a4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-skarmory-ex-c1-mantyke-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "giratina-ex-c1-dragonair-b4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "pikachu-ex-pawmot-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "suicune-ex-a4a-baxcalibur-b2a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "umbreon-ex-a4-umbreon-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-lucario-ex-b3-greninja-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "greninja-ex-b1-suicune-ex-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mega-altaria-ex-b1-espeon-b3a",
-      "winRate": 0,
-      "totalGames": 2
-    },
-    {
-      "name": "magnezone-b1a-miraidon-ex-b3a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mimikyu-ex-b2-iron-valiant-b3a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "azumarill-lopunny-c1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.47368421052631576,
-      "totalGames": 19
     }
   ],
   "umbreon-c1-hydreigon-b1": [
