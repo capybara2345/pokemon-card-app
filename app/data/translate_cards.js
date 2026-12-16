@@ -1,3 +1,4 @@
+const fs = require('fs');
 const XLSX = require('xlsx');
 const {
   translateCardName,
@@ -682,6 +683,33 @@ const HEADER_MAP = {
 
 // ── Main ──────────────────────────────────────────────────────────────────────
 const wb = XLSX.readFile('app/data/card_list.xlsx');
+
+// 공식 영문명: Serial이 PocketDecks v5(public/data/cards.json)에 있으면 그 카드 이름이 정답이다.
+// 손으로 만든 POKEMON_NAMES에는 어긋난 항목이 많아서(예: 모다피 → Gloom),
+// Serial로 맞춘 "한글 이름 → 공식 영문명"을 NAME_OVERRIDES보다 앞에 둔다.
+// 이름·진화 전 이름·효과 문구 속 「이름」이 모두 이 대응표를 따른다.
+// 로컬 대체 이미지(/cards-en/...)로 들어온 카드는 이 파일의 출력에서 온 이름이라 제외한다.
+const OFFICIAL_BY_SERIAL = new Map();
+const OFFICIAL_KO_EN = {};
+{
+  const apiPath = 'public/data/cards.json';
+  const apiCards = fs.existsSync(apiPath) ? JSON.parse(fs.readFileSync(apiPath, 'utf8')) : [];
+  for (const c of apiCards) {
+    if (c.id && c.name && /^https?:/.test(c.image || '')) OFFICIAL_BY_SERIAL.set(String(c.id).trim(), c.name);
+  }
+  const conflicts = [];
+  for (const sheetName of wb.SheetNames) {
+    for (const row of XLSX.utils.sheet_to_json(wb.Sheets[sheetName], { defval: '' })) {
+      const official = OFFICIAL_BY_SERIAL.get(String(row['Serial'] || '').trim());
+      const ko = String(row['이름'] || '').trim();
+      if (!official || !ko) continue;
+      if (OFFICIAL_KO_EN[ko] && OFFICIAL_KO_EN[ko] !== official) conflicts.push(ko + ': ' + OFFICIAL_KO_EN[ko] + ' / ' + official);
+      else OFFICIAL_KO_EN[ko] = official;
+    }
+  }
+  if (conflicts.length) console.log('⚠  Official name conflicts (first kept):\n  ' + conflicts.join('\n  '));
+}
+const NAME_MAP = { ...NAME_OVERRIDES, ...OFFICIAL_KO_EN };
 const newWb = XLSX.utils.book_new();
 let totalRows = 0;
 const allUntranslated = [];
@@ -712,8 +740,9 @@ for (const sheetName of wb.SheetNames) {
     for (const [ko, val] of Object.entries(row)) {
       const enHeader = HEADER_MAP[ko] || ko;
       let newVal = val;
-      if (enHeader === 'Name')                  newVal = translateName(val, cardType);
-      else if (enHeader === 'BeforeName')       newVal = lookupPokemonName(val, POKEMON_NAMES, NAME_OVERRIDES);
+      if (enHeader === 'Name')
+        newVal = OFFICIAL_BY_SERIAL.get(String(row['Serial'] || '').trim()) ?? translateCardName(val, cardType, POKEMON_NAMES, NAME_MAP);
+      else if (enHeader === 'BeforeName')       newVal = lookupPokemonName(val, POKEMON_NAMES, NAME_MAP);
       else if (enHeader === 'Type' || enHeader === 'Weakness') {
         newVal = String(val ?? '')
           .split('/')
@@ -732,7 +761,7 @@ for (const sheetName of wb.SheetNames) {
       else if (enHeader === 'Ability')          newVal = translateAbility(val);
       else if (enHeader === 'Keywords')         newVal = translateKeywords(val);
       else if (enHeader === 'Move 1 Effect' || enHeader === 'Move 2 Effect' || enHeader === 'Ability Effect')
-                                                newVal = translateEffect(val, POKEMON_NAMES, NAME_OVERRIDES);
+                                                newVal = translateEffect(val, POKEMON_NAMES, NAME_MAP);
       else if (enHeader === 'Move 1 Energy' || enHeader === 'Move 2 Energy')
                                                 newVal = translateEnergy(val);
       newRow[enHeader] = newVal;
