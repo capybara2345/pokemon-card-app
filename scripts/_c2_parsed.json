@@ -1,0 +1,2078 @@
+[
+  {
+    "number": 1,
+    "name": "Oddish",
+    "hp": 60,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Stampede",
+        "damage": "20",
+        "effect": "",
+        "energy": "풀1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 2,
+    "name": "Gloom",
+    "hp": 70,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Oddish",
+    "attacks": [
+      {
+        "name": "Slap",
+        "damage": "40",
+        "effect": "",
+        "energy": "풀1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Oddish"
+  },
+  {
+    "number": 3,
+    "name": "Bellossom",
+    "hp": 130,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Gloom",
+    "attacks": [
+      {
+        "name": "Petal Blizzard",
+        "damage": "",
+        "effect": "This attack does 40 damage to each of your opponent's Pokémon.",
+        "energy": "풀2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Gloom"
+  },
+  {
+    "number": 4,
+    "name": "Venonat",
+    "hp": 60,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Beam",
+        "damage": "30",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 5,
+    "name": "Venomoth",
+    "hp": 80,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Venonat",
+    "attacks": [
+      {
+        "name": "Flap",
+        "damage": "50",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "Ability: Stinging Scales",
+    "abilityEffect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Venonat"
+  },
+  {
+    "number": 6,
+    "name": "Shuckle",
+    "hp": 80,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Double Whip",
+        "damage": "30x",
+        "effect": "Flip 2 coins. This attack does 30 damage for each heads.",
+        "energy": "풀1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 7,
+    "name": "Wimpod",
+    "hp": 70,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Ram",
+        "damage": "40",
+        "effect": "",
+        "energy": "풀1/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 8,
+    "name": "Golisopod",
+    "hp": 120,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Wimpod",
+    "attacks": [
+      {
+        "name": "Armor Press",
+        "damage": "60",
+        "effect": "During your opponent's next turn, this Pokémon takes −30 damage from attacks.",
+        "energy": "풀2/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Wimpod"
+  },
+  {
+    "number": 9,
+    "name": "Dhelmise",
+    "hp": 100,
+    "elementEn": "Grass",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Push Down",
+        "damage": "50",
+        "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)",
+        "energy": "풀2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 10,
+    "name": "Larvesta",
+    "hp": 70,
+    "elementEn": "Fire",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Ram",
+        "damage": "10",
+        "effect": "",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Water",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 11,
+    "name": "Volcarona",
+    "hp": 120,
+    "elementEn": "Fire",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Larvesta",
+    "attacks": [
+      {
+        "name": "Heat Wave",
+        "damage": "30",
+        "effect": "Your opponent's Active Pokémon is now Burned.",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Water",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Larvesta"
+  },
+  {
+    "number": 12,
+    "name": "Fennekin",
+    "hp": 60,
+    "elementEn": "Fire",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Scratch",
+        "damage": "20",
+        "effect": "",
+        "energy": "불1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Water",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 13,
+    "name": "Braixen",
+    "hp": 90,
+    "elementEn": "Fire",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Fennekin",
+    "attacks": [
+      {
+        "name": "Alluring Fireball",
+        "damage": "",
+        "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon.",
+        "energy": "불2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Water",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Fennekin"
+  },
+  {
+    "number": 14,
+    "name": "Mega Delphox ex",
+    "hp": 210,
+    "elementEn": "Fire/Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Braixen",
+    "attacks": [
+      {
+        "name": "Mystic Flare",
+        "damage": "110",
+        "effect": "Your opponent's Active Pokémon is now Burned and Confused.",
+        "energy": "불2/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Water",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Braixen"
+  },
+  {
+    "number": 15,
+    "name": "Sizzlipede",
+    "hp": 70,
+    "elementEn": "Fire",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Flare",
+        "damage": "40",
+        "effect": "",
+        "energy": "불1/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Water",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 16,
+    "name": "Centiskorch",
+    "hp": 120,
+    "elementEn": "Fire",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Sizzlipede",
+    "attacks": [
+      {
+        "name": "Heat Crawler",
+        "damage": "120",
+        "effect": "",
+        "energy": "불3/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Water",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Sizzlipede"
+  },
+  {
+    "number": 17,
+    "name": "Horsea",
+    "hp": 60,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Razor Fin",
+        "damage": "20",
+        "effect": "",
+        "energy": "물1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 18,
+    "name": "Seadra",
+    "hp": 80,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Horsea",
+    "attacks": [
+      {
+        "name": "Sharp Fin",
+        "damage": "30",
+        "effect": "",
+        "energy": "물1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Horsea"
+  },
+  {
+    "number": 19,
+    "name": "Kingdra",
+    "hp": 150,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Seadra",
+    "attacks": [
+      {
+        "name": "Aqua Burst",
+        "damage": "30x",
+        "effect": "This attack does 30 damage for each [ W ] Energy attached to this Pokémon.",
+        "energy": "물1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Seadra"
+  },
+  {
+    "number": 20,
+    "name": "Staryu",
+    "hp": 60,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Spinning Attack",
+        "damage": "40",
+        "effect": "",
+        "energy": "물2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 21,
+    "name": "Mega Starmie ex",
+    "hp": 190,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Staryu",
+    "attacks": [
+      {
+        "name": "Galaxy Knuckle",
+        "damage": "150",
+        "effect": "This Pokémon also does 20 damage to itself.",
+        "energy": "물3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Staryu"
+  },
+  {
+    "number": 22,
+    "name": "Lapras",
+    "hp": 100,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Tornado Shot",
+        "damage": "40",
+        "effect": "Discard a [ W ] Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon.",
+        "energy": "물2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 23,
+    "name": "Wailmer",
+    "hp": 100,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Hold Still",
+        "damage": "",
+        "effect": "Heal 30 damage from this Pokémon.",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 24,
+    "name": "Wailord",
+    "hp": 200,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Wailmer",
+    "attacks": [
+      {
+        "name": "Heavy Impact",
+        "damage": "100",
+        "effect": "",
+        "energy": "물2/무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 4,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Wailmer"
+  },
+  {
+    "number": 25,
+    "name": "Piplup ex",
+    "hp": 120,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Bratty Bubble",
+        "damage": "40",
+        "effect": "Take a [ W ] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "energy": "물1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 26,
+    "name": "Wishiwashi",
+    "hp": 30,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Dive",
+        "damage": "40",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+        "energy": "물1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 27,
+    "name": "Mareanie",
+    "hp": 60,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Peck",
+        "damage": "20",
+        "effect": "",
+        "energy": "물1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 28,
+    "name": "Toxapex",
+    "hp": 110,
+    "elementEn": "Water",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Mareanie",
+    "attacks": [
+      {
+        "name": "Pin Missile",
+        "damage": "40x",
+        "effect": "Flip 4 coins. This attack does 40 damage for each heads.",
+        "energy": "물2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Mareanie"
+  },
+  {
+    "number": 29,
+    "name": "Pikachu",
+    "hp": 60,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Volt Switch",
+        "damage": "20",
+        "effect": "Switch this Pokémon with 1 of your Benched [ L ] Pokémon.",
+        "energy": "번개1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 30,
+    "name": "Alolan Raichu",
+    "hp": 110,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Pikachu",
+    "attacks": [
+      {
+        "name": "Zip-Zap Surfing",
+        "damage": "80",
+        "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed.",
+        "energy": "번개3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Pikachu"
+  },
+  {
+    "number": 31,
+    "name": "Chinchou",
+    "hp": 70,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Gentle Slap",
+        "damage": "30",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 32,
+    "name": "Lanturn",
+    "hp": 120,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Chinchou",
+    "attacks": [
+      {
+        "name": "Aqua Spark",
+        "damage": "60+",
+        "effect": "If this Pokémon has any [ W ] Energy attached, this attack does 60 more damage.",
+        "energy": "번개1/무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Chinchou"
+  },
+  {
+    "number": 33,
+    "name": "Rotom",
+    "hp": 70,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Junk Spark",
+        "damage": "10+",
+        "effect": "This attack does 10 more damage for each Item card in your discard pile.",
+        "energy": "번개2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 34,
+    "name": "Tynamo",
+    "hp": 40,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Thunder Wave",
+        "damage": "10",
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+        "energy": "번개1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 35,
+    "name": "Eelektrik",
+    "hp": 80,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Tynamo",
+    "attacks": [
+      {
+        "name": "Static Shock",
+        "damage": "30",
+        "effect": "",
+        "energy": "번개1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Tynamo"
+  },
+  {
+    "number": 36,
+    "name": "Mega Eelektross ex",
+    "hp": 220,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Eelektrik",
+    "attacks": [
+      {
+        "name": "Thunderstrike Cannon",
+        "damage": "120+",
+        "effect": "If this Pokémon has at least 2 extra [ L ] Energy attached, this attack does 80 more damage.",
+        "energy": "번개3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Eelektrik"
+  },
+  {
+    "number": 37,
+    "name": "Stunfisk",
+    "hp": 90,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Flop",
+        "damage": "20",
+        "effect": "",
+        "energy": "번개1"
+      }
+    ],
+    "abilityName": "Ability: Body Trap",
+    "abilityEffect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon.",
+    "weaknessEn": "Fighting",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 38,
+    "name": "Morpeko",
+    "hp": 60,
+    "elementEn": "Lightning",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Electro Ball",
+        "damage": "40",
+        "effect": "",
+        "energy": "번개1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 39,
+    "name": "Togepi",
+    "hp": 60,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Fairy Wind",
+        "damage": "10",
+        "effect": "",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Metal",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 40,
+    "name": "Togetic",
+    "hp": 90,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Togepi",
+    "attacks": [
+      {
+        "name": "Flap",
+        "damage": "20",
+        "effect": "",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Metal",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Togepi"
+  },
+  {
+    "number": 41,
+    "name": "Togekiss",
+    "hp": 140,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Togetic",
+    "attacks": [
+      {
+        "name": "Speed Wing",
+        "damage": "60",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "Ability: Cheering Tailwind",
+    "abilityEffect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+    "weaknessEn": "Metal",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Togetic"
+  },
+  {
+    "number": 42,
+    "name": "Natu",
+    "hp": 60,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Triple Strike",
+        "damage": "10x",
+        "effect": "Flip 3 coins. This attack does 10 damage for each heads.",
+        "energy": "초1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 43,
+    "name": "Xatu",
+    "hp": 80,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Natu",
+    "attacks": [
+      {
+        "name": "Psychic",
+        "damage": "10+",
+        "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon.",
+        "energy": "초2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Natu"
+  },
+  {
+    "number": 44,
+    "name": "Sigilyph",
+    "hp": 80,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Powerjack",
+        "damage": "10+",
+        "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage.",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 45,
+    "name": "Frillish",
+    "hp": 60,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Rain Splash",
+        "damage": "30",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 46,
+    "name": "Jellicent",
+    "hp": 120,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Frillish",
+    "attacks": [
+      {
+        "name": "Wave Splash",
+        "damage": "70",
+        "effect": "",
+        "energy": "무색3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Frillish"
+  },
+  {
+    "number": 47,
+    "name": "Hoopa",
+    "hp": 120,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Devilish Hands",
+        "damage": "",
+        "effect": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it.",
+        "energy": "초3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 48,
+    "name": "Sinistea",
+    "hp": 30,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Dual Draw",
+        "damage": "",
+        "effect": "Each player draws a card.",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 49,
+    "name": "Polteageist",
+    "hp": 80,
+    "elementEn": "Psychic",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Sinistea",
+    "attacks": [
+      {
+        "name": "Poltergeist",
+        "damage": "40x",
+        "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there.",
+        "energy": "초1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Darkness",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Sinistea"
+  },
+  {
+    "number": 50,
+    "name": "Machop",
+    "hp": 70,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Training",
+        "damage": "",
+        "effect": "Take a [ F ] Energy from your Energy Zone and attach it to this Pokémon.",
+        "energy": "격투1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Psychic",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 51,
+    "name": "Machoke",
+    "hp": 100,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Machop",
+    "attacks": [
+      {
+        "name": "Beatdown",
+        "damage": "70",
+        "effect": "",
+        "energy": "격투3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Psychic",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Machop"
+  },
+  {
+    "number": 52,
+    "name": "Machamp",
+    "hp": 150,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Machoke",
+    "attacks": [
+      {
+        "name": "Goal-Saving Chop",
+        "damage": "100",
+        "effect": "During your opponent's next turn, they can't get any points.",
+        "energy": "격투3/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Psychic",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Machoke"
+  },
+  {
+    "number": 53,
+    "name": "Barboach",
+    "hp": 70,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Slight Intrusion",
+        "damage": "30",
+        "effect": "This Pokémon also does 10 damage to itself.",
+        "energy": "격투1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 54,
+    "name": "Whiscash",
+    "hp": 120,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Barboach",
+    "attacks": [
+      {
+        "name": "Fight Back",
+        "damage": "40+",
+        "effect": "If this Pokémon has damage on it, this attack does 60 more damage.",
+        "energy": "격투2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Barboach"
+  },
+  {
+    "number": 55,
+    "name": "Baltoy",
+    "hp": 60,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Sand Spray",
+        "damage": "20",
+        "effect": "",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 56,
+    "name": "Claydol",
+    "hp": 100,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Baltoy",
+    "attacks": [
+      {
+        "name": "Spinning Attack",
+        "damage": "40",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "Ability: Seal in Clay",
+    "abilityEffect": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand.",
+    "weaknessEn": "Grass",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Baltoy"
+  },
+  {
+    "number": 57,
+    "name": "Relicanth",
+    "hp": 90,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Dive",
+        "damage": "50",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+        "energy": "무색3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 58,
+    "name": "Sandygast",
+    "hp": 80,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Hook",
+        "damage": "50",
+        "effect": "",
+        "energy": "격투1/무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 59,
+    "name": "Palossand",
+    "hp": 140,
+    "elementEn": "Fighting",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Sandygast",
+    "attacks": [
+      {
+        "name": "Spooky Sand",
+        "damage": "100",
+        "effect": "",
+        "energy": "격투1/무색3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 4,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Sandygast"
+  },
+  {
+    "number": 60,
+    "name": "Carvanha",
+    "hp": 60,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Darkness Fang",
+        "damage": "40",
+        "effect": "",
+        "energy": "악2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 61,
+    "name": "Sharpedo",
+    "hp": 100,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Carvanha",
+    "attacks": [
+      {
+        "name": "Crunch",
+        "damage": "70",
+        "effect": "Discard a random Energy from your opponent's Active Pokémon.",
+        "energy": "악3"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Carvanha"
+  },
+  {
+    "number": 62,
+    "name": "Purrloin",
+    "hp": 50,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Cat Kick",
+        "damage": "30",
+        "effect": "",
+        "energy": "악1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 63,
+    "name": "Liepard",
+    "hp": 90,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Purrloin",
+    "attacks": [
+      {
+        "name": "Spike Draw",
+        "damage": "30",
+        "effect": "Draw a card.",
+        "energy": "악1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Purrloin"
+  },
+  {
+    "number": 64,
+    "name": "Pawniard",
+    "hp": 60,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Cut",
+        "damage": "20",
+        "effect": "",
+        "energy": "악1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 65,
+    "name": "Bisharp",
+    "hp": 90,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Pawniard",
+    "attacks": [
+      {
+        "name": "Slashing Strike",
+        "damage": "90",
+        "effect": "During your next turn, this Pokémon can't use Slashing Strike.",
+        "energy": "악1/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Pawniard"
+  },
+  {
+    "number": 66,
+    "name": "Kingambit",
+    "hp": 150,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Bisharp",
+    "attacks": [
+      {
+        "name": "Slashing Strike",
+        "damage": "130",
+        "effect": "During your next turn, this Pokémon can't use Slashing Strike.",
+        "energy": "악1/무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Grass",
+    "retreat": 3,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Bisharp"
+  },
+  {
+    "number": 67,
+    "name": "Skrelp",
+    "hp": 60,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Spit Poison",
+        "damage": "",
+        "effect": "Your opponent's Active Pokémon is now Poisoned.",
+        "energy": "악1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 68,
+    "name": "Dragalge",
+    "hp": 90,
+    "elementEn": "Darkness",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Skrelp",
+    "attacks": [
+      {
+        "name": "Smokescreen",
+        "damage": "40",
+        "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen.",
+        "energy": "악1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Skrelp"
+  },
+  {
+    "number": 69,
+    "name": "Galarian Meowth",
+    "hp": 70,
+    "elementEn": "Metal",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Metal Claw",
+        "damage": "20",
+        "effect": "",
+        "energy": "강철1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 70,
+    "name": "Galarian Perrserker ex",
+    "hp": 150,
+    "elementEn": "Metal",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Galarian Meowth",
+    "attacks": [
+      {
+        "name": "Scritch-Scratch Nails",
+        "damage": "70",
+        "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon.",
+        "energy": "강철1/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Galarian Meowth"
+  },
+  {
+    "number": 71,
+    "name": "Mawile",
+    "hp": 70,
+    "elementEn": "Metal",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Surprise Attack",
+        "damage": "60",
+        "effect": "Flip a coin. If tails, this attack does nothing.",
+        "energy": "강철1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 72,
+    "name": "Jirachi",
+    "hp": 60,
+    "elementEn": "Metal",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Doom Desire",
+        "damage": "",
+        "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon.",
+        "energy": "강철1/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fire",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 73,
+    "name": "Dreepy",
+    "hp": 60,
+    "elementEn": "Dragon",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Bite",
+        "damage": "20",
+        "effect": "",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "none",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 74,
+    "name": "Drakloak",
+    "hp": 90,
+    "elementEn": "Dragon",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Dreepy",
+    "attacks": [
+      {
+        "name": "Dragon Headbutt",
+        "damage": "60",
+        "effect": "",
+        "energy": "불1/초1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "none",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Dreepy"
+  },
+  {
+    "number": 75,
+    "name": "Dragapult",
+    "hp": 150,
+    "elementEn": "Dragon",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Drakloak",
+    "attacks": [
+      {
+        "name": "Dragon Darts",
+        "damage": "",
+        "effect": "This attack does 60 damage to 2 of your opponent's Pokémon.",
+        "energy": "불1/초1/무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "none",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Drakloak"
+  },
+  {
+    "number": 76,
+    "name": "Pidgey",
+    "hp": 50,
+    "elementEn": "Colorless",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Quick Attack",
+        "damage": "10+",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 77,
+    "name": "Pidgeotto",
+    "hp": 80,
+    "elementEn": "Colorless",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Pidgey",
+    "attacks": [
+      {
+        "name": "Peck Bugs",
+        "damage": "30+",
+        "effect": "If your opponent's Active Pokémon is a [ G ] Pokémon, this attack does 40 more damage.",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Pidgey"
+  },
+  {
+    "number": 78,
+    "name": "Pidgeot",
+    "hp": 130,
+    "elementEn": "Colorless",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 2",
+    "evolvesFrom": "Pidgeotto",
+    "attacks": [
+      {
+        "name": "Wing Attack",
+        "damage": "70",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "Ability: Mach Draw",
+    "abilityEffect": "Once during your turn, you may use this Ability. Draw a card.",
+    "weaknessEn": "Lightning",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 2 - Evolves from Pidgeotto"
+  },
+  {
+    "number": 79,
+    "name": "Lugia ex",
+    "hp": 150,
+    "elementEn": "Colorless",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Cutting Wind",
+        "damage": "50",
+        "effect": "",
+        "energy": "무색3"
+      },
+      {
+        "name": "Sea Guardian’s Storm",
+        "damage": "200",
+        "effect": "Discard all Energy from this Pokémon.",
+        "energy": "무색4"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Lightning",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 80,
+    "name": "Oranguru",
+    "hp": 100,
+    "elementEn": "Colorless",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Whap Down",
+        "damage": "50",
+        "effect": "",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 2,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 81,
+    "name": "Shroodle",
+    "hp": 60,
+    "elementEn": "Colorless",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Basic",
+    "evolvesFrom": "",
+    "attacks": [
+      {
+        "name": "Spray Fluid",
+        "damage": "20",
+        "effect": "",
+        "energy": "무색1"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Basic"
+  },
+  {
+    "number": 82,
+    "name": "Grafaiai",
+    "hp": 90,
+    "elementEn": "Colorless",
+    "isTrainer": false,
+    "trainerKind": "",
+    "stageEn": "Stage 1",
+    "evolvesFrom": "Shroodle",
+    "attacks": [
+      {
+        "name": "Venomous Hit",
+        "damage": "50",
+        "effect": "Your opponent's Active Pokémon is now Poisoned.",
+        "energy": "무색2"
+      }
+    ],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "Fighting",
+    "retreat": 1,
+    "trainerEffect": "",
+    "typeText": "Pokémon - Stage 1 - Evolves from Shroodle"
+  },
+  {
+    "number": 83,
+    "name": "Silver Feather",
+    "hp": 0,
+    "elementEn": "",
+    "isTrainer": true,
+    "trainerKind": "Item",
+    "stageEn": "",
+    "evolvesFrom": "",
+    "attacks": [],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "",
+    "retreat": 0,
+    "trainerEffect": "Attach 2 [ W ] Energy from your discard pile to your Active Lugia ex.",
+    "typeText": "Trainer - Item"
+  },
+  {
+    "number": 84,
+    "name": "Giant Bomb",
+    "hp": 0,
+    "elementEn": "",
+    "isTrainer": true,
+    "trainerKind": "Tool",
+    "stageEn": "",
+    "evolvesFrom": "",
+    "attacks": [],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "",
+    "retreat": 0,
+    "trainerEffect": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack from your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+    "typeText": "Trainer - Tool"
+  },
+  {
+    "number": 85,
+    "name": "Canari",
+    "hp": 0,
+    "elementEn": "",
+    "isTrainer": true,
+    "trainerKind": "Supporter",
+    "stageEn": "",
+    "evolvesFrom": "",
+    "attacks": [],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "",
+    "retreat": 0,
+    "trainerEffect": "Put 2 random Basic [ L ] Pokémon from your deck into your hand.",
+    "typeText": "Trainer - Supporter"
+  },
+  {
+    "number": 86,
+    "name": "Grimsley",
+    "hp": 0,
+    "elementEn": "",
+    "isTrainer": true,
+    "trainerKind": "Supporter",
+    "stageEn": "",
+    "evolvesFrom": "",
+    "attacks": [],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "",
+    "retreat": 0,
+    "trainerEffect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+    "typeText": "Trainer - Supporter"
+  },
+  {
+    "number": 87,
+    "name": "Young Expeditioner",
+    "hp": 0,
+    "elementEn": "",
+    "isTrainer": true,
+    "trainerKind": "Supporter",
+    "stageEn": "",
+    "evolvesFrom": "",
+    "attacks": [],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "",
+    "retreat": 0,
+    "trainerEffect": "During your opponent's next turn, all of your Basic Pokémon take −20 damage from attacks from your opponent's Pokémon.",
+    "typeText": "Trainer - Supporter"
+  },
+  {
+    "number": 88,
+    "name": "Sunken Temple",
+    "hp": 0,
+    "elementEn": "",
+    "isTrainer": true,
+    "trainerKind": "Stadium",
+    "stageEn": "",
+    "evolvesFrom": "",
+    "attacks": [],
+    "abilityName": "",
+    "abilityEffect": "",
+    "weaknessEn": "",
+    "retreat": 0,
+    "trainerEffect": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
+    "typeText": "Trainer - Stadium"
+  }
+]

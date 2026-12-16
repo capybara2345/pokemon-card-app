@@ -48,6 +48,9 @@ export function getRelatedItems(card: PokemonCard): string[] {
   if (card.이름 === "메가뮤츠Y ex" || card.이름 === "Mega Mewtwo Y ex") {
     pushUnique(items, "게놈 컨버터Y");
   }
+  if (card.이름 === "루기아 ex" || card.이름 === "Lugia ex") {
+    pushUnique(items, "은빛깃털");
+  }
   if (name === "레어코일" || name === "Magneton") {
     pushUnique(items, "시트론의 륙색");
   }

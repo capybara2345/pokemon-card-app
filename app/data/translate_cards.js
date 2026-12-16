@@ -661,6 +661,7 @@ const EXPANSIONS = {
   '천공의 지배자':'Ruler of the Skies',
   '로켓단의 야망':"Team Rocket's Ambition",
   '듀얼 퓨전':'Dual Fusion',
+  '은빛 바다의 전설':'Legend of the Silver Ocean',
   '프로모':'Promo-A',
 };
 

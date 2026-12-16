@@ -36,6 +36,7 @@ const EXPANSION_KO_FALLBACK = {
   "Ruler of the Skies": "천공의 지배자",
   "Ruler of Skies": "천공의 지배자",
   "Dual Fusion": "듀얼 퓨전",
+  "Legend of the Silver Ocean": "은빛 바다의 전설",
 };
 
 // 공식 한국 출시일·명칭 보정 (code 기준, dotgg/flibustier 위에 덮어씀)
@@ -49,6 +50,11 @@ const MANUAL_EXPANSIONS = [
     code: "C1",
     releaseDate: "2026-10-29",
     name: { en: "Dual Fusion", ko: "듀얼 퓨전" },
+  },
+  {
+    code: "C2",
+    releaseDate: "2026-12-16",
+    name: { en: "Legend of the Silver Ocean", ko: "은빛 바다의 전설" },
   },
 ];
 

@@ -68,6 +68,15 @@ export function getRelatedSupporters(card: PokemonCard): string[] {
   if (card.이름 === "메깅" || card.이름 === "팔데아 토오" || card.이름 === "Hitmonchan" || card.이름 === "Paldean Tauros") {
     supporters.push("칠리");
   }
+  if (card.이름 === "레파르다스" || card.이름 === "절각참" || card.이름 === "Liepard" || card.이름 === "Bisharp") {
+    supporters.push("블래리");
+  }
+  if (
+    (card.진화 === "기본" || card.진화 === "Basic") &&
+    String(card.타입 ?? "").split("/").some((t) => t === "번개" || t === "Lightning")
+  ) {
+    supporters.push("카나리");
+  }
   if (card.기술명 === "강아지투성이") supporters.push("퍼피 러빙걸");
   if (card.기술명 === "용성군" || card.기술명2 === "용성군") supporters.push("사간");
   if (card.기술명 === "사이코키네시스" || card.기술명2 === "사이코키네시스") {

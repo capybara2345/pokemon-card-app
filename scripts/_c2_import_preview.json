@@ -1,0 +1,3748 @@
+[
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21001,
+      "Serial": "c2-001",
+      "속성": "",
+      "이름": "뚜벅쵸",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "밟기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "풀1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Oddish",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Stampede",
+          "damage": "20",
+          "effect": "",
+          "energy": "풀1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21002,
+      "Serial": "c2-002",
+      "속성": "",
+      "이름": "냄새꼬",
+      "이전이름": "뚜벅쵸",
+      "진화": "1진화",
+      "HP": 70,
+      "기술명": "뺨치기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "풀1",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Gloom",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Slap",
+          "damage": "40",
+          "effect": "",
+          "energy": "풀1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Oddish",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21003,
+      "Serial": "c2-003",
+      "속성": "",
+      "이름": "아르코",
+      "이전이름": "냄새꼬",
+      "진화": "2진화",
+      "HP": 130,
+      "기술명": "꽃보라",
+      "기술명2": "",
+      "기술추가효과": "상대의 포켓몬 전원에게 40데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "풀2",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Bellossom",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Petal Blizzard",
+          "damage": "",
+          "effect": "This attack does 40 damage to each of your opponent's Pokémon.",
+          "energy": "풀2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Gloom",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21004,
+      "Serial": "c2-004",
+      "속성": "",
+      "이름": "콘팡",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "빔",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Venonat",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Beam",
+          "damage": "30",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21005,
+      "Serial": "c2-005",
+      "속성": "",
+      "이름": "도나리",
+      "이전이름": "콘팡",
+      "진화": "1진화",
+      "HP": 80,
+      "기술명": "홰치기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "50",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "스미는 인분",
+      "특성효과": "자신의 차례에 1번 사용할 수 있다. 데미지를 받고 있는 상대의 포켓몬 전원에게 10데미지를 준다.",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Venomoth",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Flap",
+          "damage": "50",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "Ability: Stinging Scales",
+      "abilityEffect": "Once during your turn, you may use this Ability. Do 10 damage to each of your opponent's Pokémon that has damage on it.",
+      "trainerEffect": "",
+      "evolvesFrom": "Venonat",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21006,
+      "Serial": "c2-006",
+      "속성": "",
+      "이름": "단단지",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 80,
+      "기술명": "더블휩",
+      "기술명2": "",
+      "기술추가효과": "동전을 2번 던져서 앞면이 나온 수 × 30데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "풀1",
+      "기술에너지2": "",
+      "피해량": "30x",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Shuckle",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Double Whip",
+          "damage": "30x",
+          "effect": "Flip 2 coins. This attack does 30 damage for each heads.",
+          "energy": "풀1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21007,
+      "Serial": "c2-007",
+      "속성": "",
+      "이름": "꼬시레",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "부딪치기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "풀1/무색1",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Wimpod",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Ram",
+          "damage": "40",
+          "effect": "",
+          "energy": "풀1/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21008,
+      "Serial": "c2-008",
+      "속성": "",
+      "이름": "갑주무사",
+      "이전이름": "꼬시레",
+      "진화": "1진화",
+      "HP": 120,
+      "기술명": "아머프레스",
+      "기술명2": "",
+      "기술추가효과": "상대의 다음 차례에 이 포켓몬이 받는 기술의 데미지를 -30한다.",
+      "기술추가효과2": "",
+      "기술에너지": "풀2/무색1",
+      "기술에너지2": "",
+      "피해량": "60",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Golisopod",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Armor Press",
+          "damage": "60",
+          "effect": "During your opponent's next turn, this Pokémon takes −30 damage from attacks.",
+          "energy": "풀2/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Wimpod",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "풀포켓몬",
+    "row": {
+      "타입": "풀",
+      "ID": 21009,
+      "Serial": "c2-009",
+      "속성": "",
+      "이름": "타타륜",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 100,
+      "기술명": "들이밀치기",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬을 벤치 포켓몬과 교체한다. (배틀필드로 내보낼 포켓몬은 상대가 선택한다.)",
+      "기술추가효과2": "",
+      "기술에너지": "풀2",
+      "기술에너지2": "",
+      "피해량": "50",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Dhelmise",
+    "en": {
+      "elementEn": "Grass",
+      "attacks": [
+        {
+          "name": "Push Down",
+          "damage": "50",
+          "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)",
+          "energy": "풀2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "불포켓몬",
+    "row": {
+      "타입": "불",
+      "ID": 21010,
+      "Serial": "c2-010",
+      "속성": "",
+      "이름": "활화르바",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "부딪치기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "10",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "물",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Larvesta",
+    "en": {
+      "elementEn": "Fire",
+      "attacks": [
+        {
+          "name": "Ram",
+          "damage": "10",
+          "effect": "",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "불포켓몬",
+    "row": {
+      "타입": "불",
+      "ID": 21011,
+      "Serial": "c2-011",
+      "속성": "",
+      "이름": "불카모스",
+      "이전이름": "활화르바",
+      "진화": "1진화",
+      "HP": 120,
+      "기술명": "열풍",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬을 화상으로 만든다.",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "물",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Volcarona",
+    "en": {
+      "elementEn": "Fire",
+      "attacks": [
+        {
+          "name": "Heat Wave",
+          "damage": "30",
+          "effect": "Your opponent's Active Pokémon is now Burned.",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Larvesta",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "불포켓몬",
+    "row": {
+      "타입": "불",
+      "ID": 21012,
+      "Serial": "c2-012",
+      "속성": "",
+      "이름": "푸호꼬",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "할퀴기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "불1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "물",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Fennekin",
+    "en": {
+      "elementEn": "Fire",
+      "attacks": [
+        {
+          "name": "Scratch",
+          "damage": "20",
+          "effect": "",
+          "energy": "불1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "불포켓몬",
+    "row": {
+      "타입": "불",
+      "ID": 21013,
+      "Serial": "c2-013",
+      "속성": "",
+      "이름": "테르나",
+      "이전이름": "푸호꼬",
+      "진화": "1진화",
+      "HP": 90,
+      "기술명": "유인불구슬",
+      "기술명2": "",
+      "기술추가효과": "상대의 벤치 포켓몬을 1마리 선택해서 배틀 포켓몬과 교체한다. 그 뒤, 새로 나온 포켓몬에게 40데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "불2",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "물",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Braixen",
+    "en": {
+      "elementEn": "Fire",
+      "attacks": [
+        {
+          "name": "Alluring Fireball",
+          "damage": "",
+          "effect": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon.",
+          "energy": "불2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Fennekin",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "불포켓몬",
+    "row": {
+      "타입": "불/초",
+      "ID": 21014,
+      "Serial": "c2-014",
+      "속성": "메가ex",
+      "이름": "메가마폭시 ex",
+      "이전이름": "테르나",
+      "진화": "2진화",
+      "HP": 210,
+      "기술명": "미스틱플레어",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬을 화상과 혼란으로 만든다.",
+      "기술추가효과2": "",
+      "기술에너지": "불2/무색1",
+      "기술에너지2": "",
+      "피해량": "110",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "물",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Mega Delphox ex",
+    "en": {
+      "elementEn": "Fire/Psychic",
+      "attacks": [
+        {
+          "name": "Mystic Flare",
+          "damage": "110",
+          "effect": "Your opponent's Active Pokémon is now Burned and Confused.",
+          "energy": "불2/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Braixen",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "불포켓몬",
+    "row": {
+      "타입": "불",
+      "ID": 21015,
+      "Serial": "c2-015",
+      "속성": "",
+      "이름": "태우지네",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "불꽃",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "불1/무색1",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "물",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Sizzlipede",
+    "en": {
+      "elementEn": "Fire",
+      "attacks": [
+        {
+          "name": "Flare",
+          "damage": "40",
+          "effect": "",
+          "energy": "불1/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "불포켓몬",
+    "row": {
+      "타입": "불",
+      "ID": 21016,
+      "Serial": "c2-016",
+      "속성": "",
+      "이름": "다태우지네",
+      "이전이름": "태우지네",
+      "진화": "1진화",
+      "HP": 120,
+      "기술명": "히트크롤러",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "불3/무색1",
+      "기술에너지2": "",
+      "피해량": "120",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "물",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Centiskorch",
+    "en": {
+      "elementEn": "Fire",
+      "attacks": [
+        {
+          "name": "Heat Crawler",
+          "damage": "120",
+          "effect": "",
+          "energy": "불3/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Sizzlipede",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21017,
+      "Serial": "c2-017",
+      "속성": "",
+      "이름": "쏘드라",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "지느러미 커터",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "물1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Horsea",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Razor Fin",
+          "damage": "20",
+          "effect": "",
+          "energy": "물1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21018,
+      "Serial": "c2-018",
+      "속성": "",
+      "이름": "시드라",
+      "이전이름": "쏘드라",
+      "진화": "1진화",
+      "HP": 80,
+      "기술명": "날카로운 지느러미",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "물1",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Seadra",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Sharp Fin",
+          "damage": "30",
+          "effect": "",
+          "energy": "물1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Horsea",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21019,
+      "Serial": "c2-019",
+      "속성": "",
+      "이름": "킹드라",
+      "이전이름": "시드라",
+      "진화": "2진화",
+      "HP": 150,
+      "기술명": "아쿠아버스트",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬의 물에너지의 개수 × 30데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "물1",
+      "기술에너지2": "",
+      "피해량": "30x",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Kingdra",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Aqua Burst",
+          "damage": "30x",
+          "effect": "This attack does 30 damage for each [ W ] Energy attached to this Pokémon.",
+          "energy": "물1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Seadra",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21020,
+      "Serial": "c2-020",
+      "속성": "",
+      "이름": "별가사리",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "회전어택",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "물2",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Staryu",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Spinning Attack",
+          "damage": "40",
+          "effect": "",
+          "energy": "물2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21021,
+      "Serial": "c2-021",
+      "속성": "메가ex",
+      "이름": "메가아쿠스타 ex",
+      "이전이름": "별가사리",
+      "진화": "1진화",
+      "HP": 190,
+      "기술명": "갤럭시너클",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬에게도 20데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "물3",
+      "기술에너지2": "",
+      "피해량": "150",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Mega Starmie ex",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Galaxy Knuckle",
+          "damage": "150",
+          "effect": "This Pokémon also does 20 damage to itself.",
+          "energy": "물3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Staryu",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21022,
+      "Serial": "c2-022",
+      "속성": "",
+      "이름": "라프라스",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 100,
+      "기술명": "토네이도숏",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬에서 물에너지를 1개 트래쉬하고 상대의 벤치 포켓몬 1마리에게도 30데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "물2",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Lapras",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Tornado Shot",
+          "damage": "40",
+          "effect": "Discard a [ W ] Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon.",
+          "energy": "물2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21023,
+      "Serial": "c2-023",
+      "속성": "",
+      "이름": "고래왕자",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 100,
+      "기술명": "가만히있기",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬의 HP를 30회복.",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Wailmer",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Hold Still",
+          "damage": "",
+          "effect": "Heal 30 damage from this Pokémon.",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21024,
+      "Serial": "c2-024",
+      "속성": "",
+      "이름": "고래왕",
+      "이전이름": "고래왕자",
+      "진화": "1진화",
+      "HP": 200,
+      "기술명": "헤비임팩트",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "물2/무색2",
+      "기술에너지2": "",
+      "피해량": "100",
+      "피해량2": "",
+      "후퇴에너지": 4,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Wailord",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Heavy Impact",
+          "damage": "100",
+          "effect": "",
+          "energy": "물2/무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Wailmer",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21025,
+      "Serial": "c2-025",
+      "속성": "ex",
+      "이름": "팽도리 ex",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 120,
+      "기술명": "장난꾸러기 버블",
+      "기술명2": "",
+      "기술추가효과": "자신의 에너지존에서 물에너지를 1개 내보내 벤치 포켓몬에게 붙인다.",
+      "기술추가효과2": "",
+      "기술에너지": "물1",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Piplup ex",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Bratty Bubble",
+          "damage": "40",
+          "effect": "Take a [ W ] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+          "energy": "물1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21026,
+      "Serial": "c2-026",
+      "속성": "",
+      "이름": "약어리",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 30,
+      "기술명": "다이빙",
+      "기술명2": "",
+      "기술추가효과": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다.",
+      "기술추가효과2": "",
+      "기술에너지": "물1",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Wishiwashi",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Dive",
+          "damage": "40",
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+          "energy": "물1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21027,
+      "Serial": "c2-027",
+      "속성": "",
+      "이름": "시마사리",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "쪼기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "물1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Mareanie",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Peck",
+          "damage": "20",
+          "effect": "",
+          "energy": "물1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "물포켓몬",
+    "row": {
+      "타입": "물",
+      "ID": 21028,
+      "Serial": "c2-028",
+      "속성": "",
+      "이름": "더시마사리",
+      "이전이름": "시마사리",
+      "진화": "1진화",
+      "HP": 110,
+      "기술명": "바늘미사일",
+      "기술명2": "",
+      "기술추가효과": "동전을 4번 던져서 앞면이 나온 수 × 40데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "물2",
+      "기술에너지2": "",
+      "피해량": "40x",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Toxapex",
+    "en": {
+      "elementEn": "Water",
+      "attacks": [
+        {
+          "name": "Pin Missile",
+          "damage": "40x",
+          "effect": "Flip 4 coins. This attack does 40 damage for each heads.",
+          "energy": "물2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Mareanie",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21029,
+      "Serial": "c2-029",
+      "속성": "",
+      "이름": "피카츄",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "볼트체인지",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬을 벤치의 번개포켓몬과 교체한다.",
+      "기술추가효과2": "",
+      "기술에너지": "번개1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Pikachu",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Volt Switch",
+          "damage": "20",
+          "effect": "Switch this Pokémon with 1 of your Benched [ L ] Pokémon.",
+          "energy": "번개1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21030,
+      "Serial": "c2-030",
+      "속성": "",
+      "이름": "알로라 라이츄",
+      "이전이름": "피카츄",
+      "진화": "1진화",
+      "HP": 110,
+      "기술명": "찌리리서핑",
+      "기술명2": "",
+      "기술추가효과": "이 차례에 이 포켓몬이 벤치에서 배틀필드로 나왔다면 상대의 배틀 포켓몬을 마비로 만든다.",
+      "기술추가효과2": "",
+      "기술에너지": "번개3",
+      "기술에너지2": "",
+      "피해량": "80",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Alolan Raichu",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Zip-Zap Surfing",
+          "damage": "80",
+          "effect": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed.",
+          "energy": "번개3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Pikachu",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21031,
+      "Serial": "c2-031",
+      "속성": "",
+      "이름": "초라기",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "세게때리기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Chinchou",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Gentle Slap",
+          "damage": "30",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21032,
+      "Serial": "c2-032",
+      "속성": "",
+      "이름": "랜턴",
+      "이전이름": "초라기",
+      "진화": "1진화",
+      "HP": 120,
+      "기술명": "아쿠아스파크",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬에게 물에너지가 붙어 있다면 60데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "번개1/무색2",
+      "기술에너지2": "",
+      "피해량": "60+",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Lanturn",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Aqua Spark",
+          "damage": "60+",
+          "effect": "If this Pokémon has any [ W ] Energy attached, this attack does 60 more damage.",
+          "energy": "번개1/무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Chinchou",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21033,
+      "Serial": "c2-033",
+      "속성": "",
+      "이름": "로토무",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "정크스파크",
+      "기술명2": "",
+      "기술추가효과": "자신의 트래쉬에 있는 아이템의 장수 × 10데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "번개2",
+      "기술에너지2": "",
+      "피해량": "10+",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Rotom",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Junk Spark",
+          "damage": "10+",
+          "effect": "This attack does 10 more damage for each Item card in your discard pile.",
+          "energy": "번개2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21034,
+      "Serial": "c2-034",
+      "속성": "",
+      "이름": "저리어",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 40,
+      "기술명": "전기자석파",
+      "기술명2": "",
+      "기술추가효과": "동전을 1번 던져서 앞면이 나오면 상대의 배틀 포켓몬을 마비로 만든다.",
+      "기술추가효과2": "",
+      "기술에너지": "번개1",
+      "기술에너지2": "",
+      "피해량": "10",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Tynamo",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Thunder Wave",
+          "damage": "10",
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+          "energy": "번개1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21035,
+      "Serial": "c2-035",
+      "속성": "",
+      "이름": "저리릴",
+      "이전이름": "저리어",
+      "진화": "1진화",
+      "HP": 80,
+      "기술명": "찌릿찌릿",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "번개1",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Eelektrik",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Static Shock",
+          "damage": "30",
+          "effect": "",
+          "energy": "번개1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Tynamo",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21036,
+      "Serial": "c2-036",
+      "속성": "메가ex",
+      "이름": "메가저리더프 ex",
+      "이전이름": "저리릴",
+      "진화": "2진화",
+      "HP": 220,
+      "기술명": "뇌전캐논",
+      "기술명2": "",
+      "기술추가효과": "번개에너지 2개가 추가로 붙어 있다면 80데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "번개3",
+      "기술에너지2": "",
+      "피해량": "120+",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Mega Eelektross ex",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Thunderstrike Cannon",
+          "damage": "120+",
+          "effect": "If this Pokémon has at least 2 extra [ L ] Energy attached, this attack does 80 more damage.",
+          "energy": "번개3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Eelektrik",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21037,
+      "Serial": "c2-037",
+      "속성": "",
+      "이름": "메더",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 90,
+      "기술명": "돌아다니며 뛰기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "번개1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "트랩 바디",
+      "특성효과": "이 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 20데미지를 준다.",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Stunfisk",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Flop",
+          "damage": "20",
+          "effect": "",
+          "energy": "번개1"
+        }
+      ],
+      "abilityName": "Ability: Body Trap",
+      "abilityEffect": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon, do 20 damage to the Attacking Pokémon.",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "번개포켓몬",
+    "row": {
+      "타입": "번개",
+      "ID": 21038,
+      "Serial": "c2-038",
+      "속성": "",
+      "이름": "모르페코",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "일렉트릭볼",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "번개1",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Morpeko",
+    "en": {
+      "elementEn": "Lightning",
+      "attacks": [
+        {
+          "name": "Electro Ball",
+          "damage": "40",
+          "effect": "",
+          "energy": "번개1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21039,
+      "Serial": "c2-039",
+      "속성": "",
+      "이름": "토게피",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "요정의바람",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "10",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "강철",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Togepi",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Fairy Wind",
+          "damage": "10",
+          "effect": "",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21040,
+      "Serial": "c2-040",
+      "속성": "",
+      "이름": "토게틱",
+      "이전이름": "토게피",
+      "진화": "1진화",
+      "HP": 90,
+      "기술명": "홰치기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "강철",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Togetic",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Flap",
+          "damage": "20",
+          "effect": "",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Togepi",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21041,
+      "Serial": "c2-041",
+      "속성": "",
+      "이름": "토게키스",
+      "이전이름": "토게틱",
+      "진화": "2진화",
+      "HP": 140,
+      "기술명": "스피드윙",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "60",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "순풍 옐",
+      "특성효과": "이 포켓몬이 있는 한, 자신의 기본 포켓몬이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +30한다.",
+      "약점": "강철",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Togekiss",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Speed Wing",
+          "damage": "60",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "Ability: Cheering Tailwind",
+      "abilityEffect": "As long as this Pokémon is in play, attacks used by your Basic Pokémon do +30 damage to your opponent's Active Pokémon.",
+      "trainerEffect": "",
+      "evolvesFrom": "Togetic",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21042,
+      "Serial": "c2-042",
+      "속성": "",
+      "이름": "네이티",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "삼연속찌르기",
+      "기술명2": "",
+      "기술추가효과": "동전을 3번 던져서 앞면이 나온 수 × 10데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "초1",
+      "기술에너지2": "",
+      "피해량": "10x",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Natu",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Triple Strike",
+          "damage": "10x",
+          "effect": "Flip 3 coins. This attack does 10 damage for each heads.",
+          "energy": "초1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21043,
+      "Serial": "c2-043",
+      "속성": "",
+      "이름": "네이티오",
+      "이전이름": "네이티",
+      "진화": "1진화",
+      "HP": 80,
+      "기술명": "사이코키네시스",
+      "기술명2": "",
+      "기술추가효과": "상대 배틀 포켓몬의 에너지의 개수 × 40데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "초2",
+      "기술에너지2": "",
+      "피해량": "10+",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Xatu",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Psychic",
+          "damage": "10+",
+          "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon.",
+          "energy": "초2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Natu",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21044,
+      "Serial": "c2-044",
+      "속성": "",
+      "이름": "심보러",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 80,
+      "기술명": "파워잭",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬이 특성을 가졌다면 40데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "10+",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Sigilyph",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Powerjack",
+          "damage": "10+",
+          "effect": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage.",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21045,
+      "Serial": "c2-045",
+      "속성": "",
+      "이름": "탱그릴",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "물뿌리기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Frillish",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Rain Splash",
+          "damage": "30",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21046,
+      "Serial": "c2-046",
+      "속성": "",
+      "이름": "탱탱겔",
+      "이전이름": "탱그릴",
+      "진화": "1진화",
+      "HP": 120,
+      "기술명": "스플래시",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색3",
+      "기술에너지2": "",
+      "피해량": "70",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Jellicent",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Wave Splash",
+          "damage": "70",
+          "effect": "",
+          "energy": "무색3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Frillish",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21047,
+      "Serial": "c2-047",
+      "속성": "",
+      "이름": "후파",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 120,
+      "기술명": "데빌핸드",
+      "기술명2": "",
+      "기술추가효과": "상대의 포켓몬이 랜덤으로 6번 선택되어 선택된 포켓몬 전원에게 선택된 횟수 × 20데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "초3",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Hoopa",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Devilish Hands",
+          "damage": "",
+          "effect": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it.",
+          "energy": "초3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21048,
+      "Serial": "c2-048",
+      "속성": "",
+      "이름": "데인차",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 30,
+      "기술명": "듀얼드로",
+      "기술명2": "",
+      "기술추가효과": "서로의 플레이어는 각각 덱을 1장 뽑는다.",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Sinistea",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Dual Draw",
+          "damage": "",
+          "effect": "Each player draws a card.",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "초능력포켓몬",
+    "row": {
+      "타입": "초",
+      "ID": 21049,
+      "Serial": "c2-049",
+      "속성": "",
+      "이름": "포트데스",
+      "이전이름": "데인차",
+      "진화": "1진화",
+      "HP": 80,
+      "기술명": "폴터가이스트",
+      "기술명2": "",
+      "기술추가효과": "상대의 패의 앞면을 모두 보고 그 중에 있는 트레이너스의 장수 × 40데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "초1",
+      "기술에너지2": "",
+      "피해량": "40x",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "악",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Polteageist",
+    "en": {
+      "elementEn": "Psychic",
+      "attacks": [
+        {
+          "name": "Poltergeist",
+          "damage": "40x",
+          "effect": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there.",
+          "energy": "초1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Sinistea",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21050,
+      "Serial": "c2-050",
+      "속성": "",
+      "이름": "알통몬",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "단련",
+      "기술명2": "",
+      "기술추가효과": "자신의 에너지존에서 격투에너지를 1개 내보내 이 포켓몬에게 붙인다.",
+      "기술추가효과2": "",
+      "기술에너지": "격투1",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "초",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Machop",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Training",
+          "damage": "",
+          "effect": "Take a [ F ] Energy from your Energy Zone and attach it to this Pokémon.",
+          "energy": "격투1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21051,
+      "Serial": "c2-051",
+      "속성": "",
+      "이름": "근육몬",
+      "이전이름": "알통몬",
+      "진화": "1진화",
+      "HP": 100,
+      "기술명": "정권찌르기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "격투3",
+      "기술에너지2": "",
+      "피해량": "70",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "초",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Machoke",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Beatdown",
+          "damage": "70",
+          "effect": "",
+          "energy": "격투3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Machop",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21052,
+      "Serial": "c2-052",
+      "속성": "",
+      "이름": "괴력몬",
+      "이전이름": "근육몬",
+      "진화": "2진화",
+      "HP": 150,
+      "기술명": "슈퍼세이브촙",
+      "기술명2": "",
+      "기술추가효과": "상대의 다음 차례에 상대는 포인트를 가져갈 수 없다.",
+      "기술추가효과2": "",
+      "기술에너지": "격투3/무색1",
+      "기술에너지2": "",
+      "피해량": "100",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "초",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Machamp",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Goal-Saving Chop",
+          "damage": "100",
+          "effect": "During your opponent's next turn, they can't get any points.",
+          "energy": "격투3/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Machoke",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21053,
+      "Serial": "c2-053",
+      "속성": "",
+      "이름": "미꾸리",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "가벼운돌입",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬에게도 10데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "격투1",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Barboach",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Slight Intrusion",
+          "damage": "30",
+          "effect": "This Pokémon also does 10 damage to itself.",
+          "energy": "격투1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21054,
+      "Serial": "c2-054",
+      "속성": "",
+      "이름": "메깅",
+      "이전이름": "미꾸리",
+      "진화": "1진화",
+      "HP": 120,
+      "기술명": "되갚기",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬이 데미지를 받고 있다면 60데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "격투2",
+      "기술에너지2": "",
+      "피해량": "40+",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Whiscash",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Fight Back",
+          "damage": "40+",
+          "effect": "If this Pokémon has damage on it, this attack does 60 more damage.",
+          "energy": "격투2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Barboach",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21055,
+      "Serial": "c2-055",
+      "속성": "",
+      "이름": "오뚝군",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "모래보라",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Baltoy",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Sand Spray",
+          "damage": "20",
+          "effect": "",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21056,
+      "Serial": "c2-056",
+      "속성": "",
+      "이름": "점토도리",
+      "이전이름": "오뚝군",
+      "진화": "1진화",
+      "HP": 100,
+      "기술명": "회전어택",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "토우의 봉인",
+      "특성효과": "이 포켓몬이 있는 한, 서로의 플레이어는 패에서 「포켓몬의 도구」를 꺼내서 붙일 수 없다.",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Claydol",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Spinning Attack",
+          "damage": "40",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "Ability: Seal in Clay",
+      "abilityEffect": "As long as this Pokémon is in play, each player can't attach any Pokémon Tools from their hand.",
+      "trainerEffect": "",
+      "evolvesFrom": "Baltoy",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21057,
+      "Serial": "c2-057",
+      "속성": "",
+      "이름": "시라칸",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 90,
+      "기술명": "다이빙",
+      "기술명2": "",
+      "기술추가효과": "동전을 1번 던져서 앞면이 나오면 상대의 다음 차례에 이 포켓몬은 기술의 데미지나 효과를 받지 않는다.",
+      "기술추가효과2": "",
+      "기술에너지": "무색3",
+      "기술에너지2": "",
+      "피해량": "50",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Relicanth",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Dive",
+          "damage": "50",
+          "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+          "energy": "무색3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21058,
+      "Serial": "c2-058",
+      "속성": "",
+      "이름": "모래꿍",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 80,
+      "기술명": "걸기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "격투1/무색2",
+      "기술에너지2": "",
+      "피해량": "50",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Sandygast",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Hook",
+          "damage": "50",
+          "effect": "",
+          "energy": "격투1/무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "격투포켓몬",
+    "row": {
+      "타입": "격투",
+      "ID": 21059,
+      "Serial": "c2-059",
+      "속성": "",
+      "이름": "모래성이당",
+      "이전이름": "모래꿍",
+      "진화": "1진화",
+      "HP": 140,
+      "기술명": "샌드할로우",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "격투1/무색3",
+      "기술에너지2": "",
+      "피해량": "100",
+      "피해량2": "",
+      "후퇴에너지": 4,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Palossand",
+    "en": {
+      "elementEn": "Fighting",
+      "attacks": [
+        {
+          "name": "Spooky Sand",
+          "damage": "100",
+          "effect": "",
+          "energy": "격투1/무색3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Sandygast",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21060,
+      "Serial": "c2-060",
+      "속성": "",
+      "이름": "샤프니아",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "어둠엄니",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "악2",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Carvanha",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Darkness Fang",
+          "damage": "40",
+          "effect": "",
+          "energy": "악2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21061,
+      "Serial": "c2-061",
+      "속성": "",
+      "이름": "샤크니아",
+      "이전이름": "샤프니아",
+      "진화": "1진화",
+      "HP": 100,
+      "기술명": "깨물어부수기",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬에서 에너지를 랜덤으로 1개 트래쉬한다.",
+      "기술추가효과2": "",
+      "기술에너지": "악3",
+      "기술에너지2": "",
+      "피해량": "70",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Sharpedo",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Crunch",
+          "damage": "70",
+          "effect": "Discard a random Energy from your opponent's Active Pokémon.",
+          "energy": "악3"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Carvanha",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21062,
+      "Serial": "c2-062",
+      "속성": "",
+      "이름": "쌔비냥",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 50,
+      "기술명": "고양이킥",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "악1",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Purrloin",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Cat Kick",
+          "damage": "30",
+          "effect": "",
+          "energy": "악1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21063,
+      "Serial": "c2-063",
+      "속성": "",
+      "이름": "레파르다스",
+      "이전이름": "쌔비냥",
+      "진화": "1진화",
+      "HP": 90,
+      "기술명": "스파이크드로",
+      "기술명2": "",
+      "기술추가효과": "자신의 덱을 1장 뽑는다.",
+      "기술추가효과2": "",
+      "기술에너지": "악1",
+      "기술에너지2": "",
+      "피해량": "30",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Liepard",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Spike Draw",
+          "damage": "30",
+          "effect": "Draw a card.",
+          "energy": "악1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Purrloin",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21064,
+      "Serial": "c2-064",
+      "속성": "",
+      "이름": "자망칼",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "풀베기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "악1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Pawniard",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Cut",
+          "damage": "20",
+          "effect": "",
+          "energy": "악1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21065,
+      "Serial": "c2-065",
+      "속성": "",
+      "이름": "절각참",
+      "이전이름": "자망칼",
+      "진화": "1진화",
+      "HP": 90,
+      "기술명": "슬래시다운",
+      "기술명2": "",
+      "기술추가효과": "자신의 다음 차례에 이 포켓몬은 「슬래시다운」을 사용할 수 없다.",
+      "기술추가효과2": "",
+      "기술에너지": "악1/무색1",
+      "기술에너지2": "",
+      "피해량": "90",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Bisharp",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Slashing Strike",
+          "damage": "90",
+          "effect": "During your next turn, this Pokémon can't use Slashing Strike.",
+          "energy": "악1/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Pawniard",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21066,
+      "Serial": "c2-066",
+      "속성": "",
+      "이름": "대도각참",
+      "이전이름": "절각참",
+      "진화": "2진화",
+      "HP": 150,
+      "기술명": "슬래시다운",
+      "기술명2": "",
+      "기술추가효과": "자신의 다음 차례에 이 포켓몬은 「슬래시다운」을 사용할 수 없다.",
+      "기술추가효과2": "",
+      "기술에너지": "악1/무색2",
+      "기술에너지2": "",
+      "피해량": "130",
+      "피해량2": "",
+      "후퇴에너지": 3,
+      "특성": "",
+      "특성효과": "",
+      "약점": "풀",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Kingambit",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Slashing Strike",
+          "damage": "130",
+          "effect": "During your next turn, this Pokémon can't use Slashing Strike.",
+          "energy": "악1/무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Bisharp",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21067,
+      "Serial": "c2-067",
+      "속성": "",
+      "이름": "수레기",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "독액",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬을 독으로 만든다.",
+      "기술추가효과2": "",
+      "기술에너지": "악1",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Skrelp",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Spit Poison",
+          "damage": "",
+          "effect": "Your opponent's Active Pokémon is now Poisoned.",
+          "energy": "악1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "악포켓몬",
+    "row": {
+      "타입": "악",
+      "ID": 21068,
+      "Serial": "c2-068",
+      "속성": "",
+      "이름": "드래캄",
+      "이전이름": "수레기",
+      "진화": "1진화",
+      "HP": 90,
+      "기술명": "연막",
+      "기술명2": "",
+      "기술추가효과": "상대의 다음 차례에 이 기술을 받은 포켓몬이 기술을 사용할 때 상대는 동전을 1번 던진다. 뒷면이 나오면 그 기술은 실패한다.",
+      "기술추가효과2": "",
+      "기술에너지": "악1",
+      "기술에너지2": "",
+      "피해량": "40",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Dragalge",
+    "en": {
+      "elementEn": "Darkness",
+      "attacks": [
+        {
+          "name": "Smokescreen",
+          "damage": "40",
+          "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen.",
+          "energy": "악1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Skrelp",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "강철포켓몬",
+    "row": {
+      "타입": "강철",
+      "ID": 21069,
+      "Serial": "c2-069",
+      "속성": "",
+      "이름": "가라르 나옹",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "메탈크로우",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "강철1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Galarian Meowth",
+    "en": {
+      "elementEn": "Metal",
+      "attacks": [
+        {
+          "name": "Metal Claw",
+          "damage": "20",
+          "effect": "",
+          "energy": "강철1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "강철포켓몬",
+    "row": {
+      "타입": "강철",
+      "ID": 21070,
+      "Serial": "c2-070",
+      "속성": "ex",
+      "이름": "가라르 나이킹 ex",
+      "이전이름": "가라르 나옹",
+      "진화": "1진화",
+      "HP": 150,
+      "기술명": "자박자박네일",
+      "기술명2": "",
+      "기술추가효과": "동전을 2번 던져서 앞면이 나온 수만큼 상대의 배틀 포켓몬에서 에너지를 랜덤으로 트래쉬한다.",
+      "기술추가효과2": "",
+      "기술에너지": "강철1/무색1",
+      "기술에너지2": "",
+      "피해량": "70",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Galarian Perrserker ex",
+    "en": {
+      "elementEn": "Metal",
+      "attacks": [
+        {
+          "name": "Scritch-Scratch Nails",
+          "damage": "70",
+          "effect": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon.",
+          "energy": "강철1/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Galarian Meowth",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "강철포켓몬",
+    "row": {
+      "타입": "강철",
+      "ID": 21071,
+      "Serial": "c2-071",
+      "속성": "",
+      "이름": "입치트",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 70,
+      "기술명": "허찌르기",
+      "기술명2": "",
+      "기술추가효과": "동전을 1번 던져서 뒷면이 나오면 이 기술은 실패한다.",
+      "기술추가효과2": "",
+      "기술에너지": "강철1",
+      "기술에너지2": "",
+      "피해량": "60",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Mawile",
+    "en": {
+      "elementEn": "Metal",
+      "attacks": [
+        {
+          "name": "Surprise Attack",
+          "damage": "60",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "energy": "강철1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "강철포켓몬",
+    "row": {
+      "타입": "강철",
+      "ID": 21072,
+      "Serial": "c2-072",
+      "속성": "",
+      "이름": "지라치",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "파멸의소원",
+      "기술명2": "",
+      "기술추가효과": "이 포켓몬에서 에너지를 모두 트래쉬한다. 상대의 다음 차례 마지막에 이 기술을 받은 포켓몬을 기절시킨다.",
+      "기술추가효과2": "",
+      "기술에너지": "강철1/무색1",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "불",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Jirachi",
+    "en": {
+      "elementEn": "Metal",
+      "attacks": [
+        {
+          "name": "Doom Desire",
+          "damage": "",
+          "effect": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon.",
+          "energy": "강철1/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "드래곤포켓몬",
+    "row": {
+      "타입": "드래곤",
+      "ID": 21073,
+      "Serial": "c2-073",
+      "속성": "",
+      "이름": "드라꼰",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "물기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Dreepy",
+    "en": {
+      "elementEn": "Dragon",
+      "attacks": [
+        {
+          "name": "Bite",
+          "damage": "20",
+          "effect": "",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "드래곤포켓몬",
+    "row": {
+      "타입": "드래곤",
+      "ID": 21074,
+      "Serial": "c2-074",
+      "속성": "",
+      "이름": "드래런치",
+      "이전이름": "드라꼰",
+      "진화": "1진화",
+      "HP": 90,
+      "기술명": "드래곤헤드",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "불1/초1",
+      "기술에너지2": "",
+      "피해량": "60",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Drakloak",
+    "en": {
+      "elementEn": "Dragon",
+      "attacks": [
+        {
+          "name": "Dragon Headbutt",
+          "damage": "60",
+          "effect": "",
+          "energy": "불1/초1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Dreepy",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "드래곤포켓몬",
+    "row": {
+      "타입": "드래곤",
+      "ID": 21075,
+      "Serial": "c2-075",
+      "속성": "",
+      "이름": "드래펄트",
+      "이전이름": "드래런치",
+      "진화": "2진화",
+      "HP": 150,
+      "기술명": "드래곤애로",
+      "기술명2": "",
+      "기술추가효과": "상대의 포켓몬 2마리에게 60데미지를 준다.",
+      "기술추가효과2": "",
+      "기술에너지": "불1/초1/무색1",
+      "기술에너지2": "",
+      "피해량": "",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Dragapult",
+    "en": {
+      "elementEn": "Dragon",
+      "attacks": [
+        {
+          "name": "Dragon Darts",
+          "damage": "",
+          "effect": "This attack does 60 damage to 2 of your opponent's Pokémon.",
+          "energy": "불1/초1/무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Drakloak",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "일반포켓몬",
+    "row": {
+      "타입": "무색",
+      "ID": 21076,
+      "Serial": "c2-076",
+      "속성": "",
+      "이름": "구구",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 50,
+      "기술명": "전광석화",
+      "기술명2": "",
+      "기술추가효과": "동전을 1번 던져서 앞면이 나오면 20데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "10+",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Pidgey",
+    "en": {
+      "elementEn": "Colorless",
+      "attacks": [
+        {
+          "name": "Quick Attack",
+          "damage": "10+",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "일반포켓몬",
+    "row": {
+      "타입": "무색",
+      "ID": 21077,
+      "Serial": "c2-077",
+      "속성": "",
+      "이름": "피죤",
+      "이전이름": "구구",
+      "진화": "1진화",
+      "HP": 80,
+      "기술명": "벌레쪼아대기",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬이 풀포켓몬이라면 40데미지를 추가한다.",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "30+",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Pidgeotto",
+    "en": {
+      "elementEn": "Colorless",
+      "attacks": [
+        {
+          "name": "Peck Bugs",
+          "damage": "30+",
+          "effect": "If your opponent's Active Pokémon is a [ G ] Pokémon, this attack does 40 more damage.",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Pidgey",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "일반포켓몬",
+    "row": {
+      "타입": "무색",
+      "ID": 21078,
+      "Serial": "c2-078",
+      "속성": "",
+      "이름": "피죤투",
+      "이전이름": "피죤",
+      "진화": "2진화",
+      "HP": 130,
+      "기술명": "날개치기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "70",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "마하 드로",
+      "특성효과": "자신의 차례에 1번 사용할 수 있다. 자신의 덱을 1장 뽑는다.",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Pidgeot",
+    "en": {
+      "elementEn": "Colorless",
+      "attacks": [
+        {
+          "name": "Wing Attack",
+          "damage": "70",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "Ability: Mach Draw",
+      "abilityEffect": "Once during your turn, you may use this Ability. Draw a card.",
+      "trainerEffect": "",
+      "evolvesFrom": "Pidgeotto",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "일반포켓몬",
+    "row": {
+      "타입": "무색",
+      "ID": 21079,
+      "Serial": "c2-079",
+      "속성": "ex",
+      "이름": "루기아 ex",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 150,
+      "기술명": "커터윈드",
+      "기술명2": "바다의폭풍",
+      "기술추가효과": "",
+      "기술추가효과2": "이 포켓몬에서 에너지를 모두 트래쉬한다.",
+      "기술에너지": "무색3",
+      "기술에너지2": "무색4",
+      "피해량": "50",
+      "피해량2": "200",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "번개",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Lugia ex",
+    "en": {
+      "elementEn": "Colorless",
+      "attacks": [
+        {
+          "name": "Cutting Wind",
+          "damage": "50",
+          "effect": "",
+          "energy": "무색3"
+        },
+        {
+          "name": "Sea Guardian’s Storm",
+          "damage": "200",
+          "effect": "Discard all Energy from this Pokémon.",
+          "energy": "무색4"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "일반포켓몬",
+    "row": {
+      "타입": "무색",
+      "ID": 21080,
+      "Serial": "c2-080",
+      "속성": "",
+      "이름": "하랑우탄",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 100,
+      "기술명": "때려눕히기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "50",
+      "피해량2": "",
+      "후퇴에너지": 2,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Oranguru",
+    "en": {
+      "elementEn": "Colorless",
+      "attacks": [
+        {
+          "name": "Whap Down",
+          "damage": "50",
+          "effect": "",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "일반포켓몬",
+    "row": {
+      "타입": "무색",
+      "ID": 21081,
+      "Serial": "c2-081",
+      "속성": "",
+      "이름": "땃쭈르",
+      "이전이름": "",
+      "진화": "기본",
+      "HP": 60,
+      "기술명": "분비액뿜기",
+      "기술명2": "",
+      "기술추가효과": "",
+      "기술추가효과2": "",
+      "기술에너지": "무색1",
+      "기술에너지2": "",
+      "피해량": "20",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Shroodle",
+    "en": {
+      "elementEn": "Colorless",
+      "attacks": [
+        {
+          "name": "Spray Fluid",
+          "damage": "20",
+          "effect": "",
+          "energy": "무색1"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "일반포켓몬",
+    "row": {
+      "타입": "무색",
+      "ID": 21082,
+      "Serial": "c2-082",
+      "속성": "",
+      "이름": "태깅구르",
+      "이전이름": "땃쭈르",
+      "진화": "1진화",
+      "HP": 90,
+      "기술명": "베놈히트",
+      "기술명2": "",
+      "기술추가효과": "상대의 배틀 포켓몬을 독으로 만든다.",
+      "기술추가효과2": "",
+      "기술에너지": "무색2",
+      "기술에너지2": "",
+      "피해량": "50",
+      "피해량2": "",
+      "후퇴에너지": 1,
+      "특성": "",
+      "특성효과": "",
+      "약점": "격투",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Grafaiai",
+    "en": {
+      "elementEn": "Colorless",
+      "attacks": [
+        {
+          "name": "Venomous Hit",
+          "damage": "50",
+          "effect": "Your opponent's Active Pokémon is now Poisoned.",
+          "energy": "무색2"
+        }
+      ],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "",
+      "evolvesFrom": "Shroodle",
+      "trainerKind": ""
+    }
+  },
+  {
+    "sheet": "트레이너스",
+    "row": {
+      "타입": "아이템",
+      "ID": 21083,
+      "Serial": "c2-083",
+      "이름": "은빛깃털",
+      "기술추가효과": "자신의 트래쉬에서 물에너지를 2개 배틀필드의 「루기아 ex」에게 붙인다.",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Silver Feather",
+    "en": {
+      "elementEn": "",
+      "attacks": [],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "Attach 2 [ W ] Energy from your discard pile to your Active Lugia ex.",
+      "evolvesFrom": "",
+      "trainerKind": "Item"
+    }
+  },
+  {
+    "sheet": "트레이너스",
+    "row": {
+      "타입": "도구",
+      "ID": 21084,
+      "Serial": "c2-084",
+      "이름": "자이언트봄",
+      "기술추가효과": "포켓몬에게 붙어 있는 이 카드는 상대의 차례 마지막에 트래쉬한다. 이 카드를 붙이고 있는 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 120이상의 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 80데미지를 준다.",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Giant Bomb",
+    "en": {
+      "elementEn": "",
+      "attacks": [],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "If this card is attached to a Pokémon, discard it at the end of your opponent's turn. If the Pokémon this card is attached to is in the Active Spot and takes 120 or more damage from an attack from your opponent's Pokémon, do 80 damage to the Attacking Pokémon.",
+      "evolvesFrom": "",
+      "trainerKind": "Tool"
+    }
+  },
+  {
+    "sheet": "트레이너스",
+    "row": {
+      "타입": "서포트",
+      "ID": 21085,
+      "Serial": "c2-085",
+      "이름": "카나리",
+      "기술추가효과": "자신의 덱에서 번개타입의 기본 포켓몬을 랜덤으로 2장 패로 가져온다.",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Canari",
+    "en": {
+      "elementEn": "",
+      "attacks": [],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "Put 2 random Basic [ L ] Pokémon from your deck into your hand.",
+      "evolvesFrom": "",
+      "trainerKind": "Supporter"
+    }
+  },
+  {
+    "sheet": "트레이너스",
+    "row": {
+      "타입": "서포트",
+      "ID": 21086,
+      "Serial": "c2-086",
+      "이름": "블래리",
+      "기술추가효과": "동전을 1번 던져서 앞면이 나오면 이 차례에 자신의 「레파르다스」「절각참」이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +100한다.",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Grimsley",
+    "en": {
+      "elementEn": "",
+      "attacks": [],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "Flip a coin. If heads, during this turn, attacks used by your Liepard or Bisharp do +100 damage to your opponent's Active Pokémon.",
+      "evolvesFrom": "",
+      "trainerKind": "Supporter"
+    }
+  },
+  {
+    "sheet": "트레이너스",
+    "row": {
+      "타입": "서포트",
+      "ID": 21087,
+      "Serial": "c2-087",
+      "이름": "젊은 조사원",
+      "기술추가효과": "상대의 다음 차례에 자신의 기본 포켓몬 전원이 상대의 포켓몬으로부터 받는 기술의 데미지를 -20한다.",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Young Expeditioner",
+    "en": {
+      "elementEn": "",
+      "attacks": [],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "During your opponent's next turn, all of your Basic Pokémon take −20 damage from attacks from your opponent's Pokémon.",
+      "evolvesFrom": "",
+      "trainerKind": "Supporter"
+    }
+  },
+  {
+    "sheet": "트레이너스",
+    "row": {
+      "타입": "스타디움",
+      "ID": 21088,
+      "Serial": "c2-088",
+      "이름": "가라앉은 신전",
+      "기술추가효과": "서로의 벤치 포켓몬 전원은 상대의 기술이나 특성의 데미지를 받지 않는다.",
+      "키워드": "",
+      "확장팩": "은빛 바다의 전설"
+    },
+    "enName": "Sunken Temple",
+    "en": {
+      "elementEn": "",
+      "attacks": [],
+      "abilityName": "",
+      "abilityEffect": "",
+      "trainerEffect": "Prevent all damage done to Benched Pokémon (both yours and your opponent's) by the opponent's attacks and Abilities.",
+      "evolvesFrom": "",
+      "trainerKind": "Stadium"
+    }
+  }
+]

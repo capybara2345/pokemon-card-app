@@ -9,15 +9,18 @@ const KEYWORD_MAP = require('./keyword_map.json');
 const B3B_SUPPLEMENT = require('./b3b_en_supplement.json');
 const B4_SUPPLEMENT = require('./b4_en_supplement.json');
 const C1_SUPPLEMENT = require('./c1_en_supplement.json');
+const C2_SUPPLEMENT = require('./c2_en_supplement.json');
 
 Object.assign(TRAINER_MAP, B3B_SUPPLEMENT.trainers || {});
 Object.assign(KEYWORD_MAP, B3B_SUPPLEMENT.keywords || {});
 Object.assign(TRAINER_MAP, B4_SUPPLEMENT.trainers || {});
 Object.assign(TRAINER_MAP, C1_SUPPLEMENT.trainers || {});
+Object.assign(TRAINER_MAP, C2_SUPPLEMENT.trainers || {});
 Object.assign(KEYWORD_MAP, B4_SUPPLEMENT.keywords || {});
 Object.assign(MOVES_LOCAL, B4_SUPPLEMENT.moves || {});
 Object.assign(MOVES_LOCAL, B3B_SUPPLEMENT.moves || {});
 Object.assign(MOVES_LOCAL, C1_SUPPLEMENT.moves || {});
+Object.assign(MOVES_LOCAL, C2_SUPPLEMENT.moves || {});
 
 Object.assign(TRAINER_MAP, {
   '부스트에너지 고대': 'Ancient Booster Energy Capsule',
@@ -66,6 +69,7 @@ const ADDON_POKEMON = {
   ...(B3B_SUPPLEMENT.pokemon || {}),
   ...(B4_SUPPLEMENT.pokemon || {}),
   ...(C1_SUPPLEMENT.pokemon || {}),
+  ...(C2_SUPPLEMENT.pokemon || {}),
 };
 
 const TCG_ABILITIES = {
@@ -111,6 +115,8 @@ const EFFECT_EXACT = {
   ...(B4_SUPPLEMENT.abilityEffects || {}),
   ...(C1_SUPPLEMENT.moveEffects || {}),
   ...(C1_SUPPLEMENT.abilityEffects || {}),
+  ...(C2_SUPPLEMENT.moveEffects || {}),
+  ...(C2_SUPPLEMENT.abilityEffects || {}),
   '상대의 배틀 포켓몬을 독으로 만든다.': "Your opponent's Active Pokémon is now Poisoned.",
   '상대의 배틀 포켓몬을 잠듦으로 만든다.': "Your opponent's Active Pokémon is now Asleep.",
   '상대의 배틀 포켓몬을 혼란으로 만든다.': "Your opponent's Active Pokémon is now Confused.",
@@ -255,6 +261,7 @@ const TCG_ABILITIES_EXTRA = {
   ...(B3B_SUPPLEMENT.abilities || {}),
   ...(B4_SUPPLEMENT.abilities || {}),
   ...(C1_SUPPLEMENT.abilities || {}),
+  ...(C2_SUPPLEMENT.abilities || {}),
 };
 const MOVE_EFFECT_MAP = { ...loadJson('./tcg_move_effect_map.json'), ...(B3B_SUPPLEMENT.moveEffects || {}) };
 const ABILITY_EFFECT_MAP = { ...loadJson('./tcg_ability_effect_map.json'), ...(B3B_SUPPLEMENT.abilityEffects || {}) };
