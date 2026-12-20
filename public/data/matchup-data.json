@@ -1,4 +1,438 @@
 {
+  "moltres-a1-magby-a4": [
+    {
+      "name": "gallade-ex-a2",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "kingambit-c2-mantyke-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "whimsicott-ex-b1-ariados-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "machamp-ex-a1-machamp-c2",
+      "winRate": 1,
+      "totalGames": 2
+    },
+    {
+      "name": "togekiss-c2-latias-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "machamp-ex-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "dialga-ex-a2-melmetal-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "weavile-ex-spiritomb-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "blissey-ex-p-a-mantyke-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "raikou-ex-a4a-togekiss-c2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-ex-a1-polteageist-c2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "hitmonchan-ex-b1-lucario-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "alolan-raichu-c2-pichu-a4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mismagius-reuniclus-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.5625,
+      "totalGames": 16
+    }
+  ],
+  "gallade-ex-a2": [
+    {
+      "name": "moltres-a1-magby-a4",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "togekiss-c2-latias-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "golduck-b3a-xatu-c2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-ex-a1-carbink-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.4,
+      "totalGames": 5
+    }
+  ],
+  "reuniclus-mismagius-b1a": [
+    {
+      "name": "machamp-ex-a1-machamp-c2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "golduck-b3a-xatu-c2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "dragapult-c2-magby-a4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0,
+      "totalGames": 3
+    }
+  ],
+  "machamp-ex-a1-machamp-c2": [
+    {
+      "name": "reuniclus-mismagius-b1a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "dragapult-c2-magby-a4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-ex-a1-carbink-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "togekiss-c2-latias-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "moltres-a1-magby-a4",
+      "winRate": 0,
+      "totalGames": 2
+    },
+    {
+      "name": "rayquaza-ex-p-a-mantyke-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "blissey-ex-p-a-mantyke-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "machamp-ex-a1",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "dialga-ex-a2-melmetal-a1",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.5454545454545454,
+      "totalGames": 11
+    }
+  ],
+  "dragapult-c2-magby-a4": [
+    {
+      "name": "golduck-b3a-xatu-c2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "machamp-ex-a1-machamp-c2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "reuniclus-mismagius-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.3333333333333333,
+      "totalGames": 3
+    }
+  ],
+  "golduck-b3a-xatu-c2": [
+    {
+      "name": "dragapult-c2-magby-a4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "reuniclus-mismagius-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "gallade-ex-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "mismagius-reuniclus-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "weavile-ex-spiritomb-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "rayquaza-ex-p-a-mantyke-a4a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "blissey-ex-p-a-mantyke-a4a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "lugia-ex-c2-dialga-ex-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "hitmonchan-ex-b1-lucario-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "raikou-ex-a4a-togekiss-c2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.25,
+      "totalGames": 12
+    }
+  ],
+  "togekiss-c2-latias-a4a": [
+    {
+      "name": "kingambit-c2-mantyke-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gallade-ex-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "whimsicott-ex-b1-ariados-b1a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "machamp-ex-a1-machamp-c2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-ex-a1-carbink-b3b",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "moltres-a1-magby-a4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.8571428571428571,
+      "totalGames": 7
+    }
+  ],
+  "kingambit-c2-mantyke-a4a": [
+    {
+      "name": "togekiss-c2-latias-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "ditto-b1a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "moltres-a1-magby-a4",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "whimsicott-ex-b1-ariados-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.25,
+      "totalGames": 4
+    }
+  ],
+  "gengar-ex-a1-carbink-b3b": [
+    {
+      "name": "ditto-b1a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "whimsicott-ex-b1-ariados-b1a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "machamp-ex-a1-machamp-c2",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "gallade-ex-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "togekiss-c2-latias-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "moltres-ex-a1-centiskorch-c2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "mismagius-reuniclus-b1a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "blissey-ex-p-a-mantyke-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "weavile-ex-spiritomb-a2",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.5454545454545454,
+      "totalGames": 11
+    }
+  ],
+  "ditto-b1a": [
+    {
+      "name": "gengar-ex-a1-carbink-b3b",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "kingambit-c2-mantyke-a4a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0,
+      "totalGames": 2
+    }
+  ],
+  "whimsicott-ex-b1-ariados-b1a": [
+    {
+      "name": "vileplume-a1-shaymin-a2",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "gengar-ex-a1-carbink-b3b",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "togekiss-c2-latias-a4a",
+      "winRate": 0.5,
+      "totalGames": 2
+    },
+    {
+      "name": "moltres-a1-magby-a4",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "kingambit-c2-mantyke-a4a",
+      "winRate": 1,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0.7142857142857143,
+      "totalGames": 7
+    }
+  ],
+  "vileplume-a1-shaymin-a2": [
+    {
+      "name": "whimsicott-ex-b1-ariados-b1a",
+      "winRate": 0,
+      "totalGames": 1
+    },
+    {
+      "name": "Total",
+      "winRate": 0,
+      "totalGames": 1
+    }
+  ],
   "mega-lucario-ex-b3-lucario-a2": [
     {
       "name": "hydreigon-mega-absol-ex-b1",
@@ -4670,43 +5104,6 @@
       "totalGames": 2
     }
   ],
-  "machamp-ex-a1-machamp-c2": [
-    {
-      "name": "rayquaza-ex-p-a-mantyke-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "blissey-ex-p-a-mantyke-a4a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "moltres-a1-magby-a4",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "machamp-ex-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "gengar-ex-a1-carbink-b3b",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "dialga-ex-a2-melmetal-a1",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.6666666666666666,
-      "totalGames": 6
-    }
-  ],
   "rayquaza-ex-p-a-mantyke-a4a": [
     {
       "name": "machamp-ex-a1-machamp-c2",
@@ -4732,48 +5129,6 @@
       "name": "Total",
       "winRate": 0,
       "totalGames": 5
-    }
-  ],
-  "golduck-b3a-xatu-c2": [
-    {
-      "name": "mismagius-reuniclus-b1a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "weavile-ex-spiritomb-a2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "rayquaza-ex-p-a-mantyke-a4a",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "blissey-ex-p-a-mantyke-a4a",
-      "winRate": 0.5,
-      "totalGames": 2
-    },
-    {
-      "name": "lugia-ex-c2-dialga-ex-a2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "hitmonchan-ex-b1-lucario-a2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "raikou-ex-a4a-togekiss-c2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.3333333333333333,
-      "totalGames": 9
     }
   ],
   "mismagius-reuniclus-b1a": [
@@ -4855,38 +5210,6 @@
       "totalGames": 4
     }
   ],
-  "gengar-ex-a1-carbink-b3b": [
-    {
-      "name": "moltres-ex-a1-centiskorch-c2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mismagius-reuniclus-b1a",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "blissey-ex-p-a-mantyke-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "weavile-ex-spiritomb-a2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "machamp-ex-a1-machamp-c2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.4,
-      "totalGames": 5
-    }
-  ],
   "lugia-ex-c2-dialga-ex-a2": [
     {
       "name": "blissey-ex-p-a-mantyke-a4a",
@@ -4959,63 +5282,6 @@
       "name": "Total",
       "winRate": 0.75,
       "totalGames": 8
-    }
-  ],
-  "moltres-a1-magby-a4": [
-    {
-      "name": "machamp-ex-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "machamp-ex-a1-machamp-c2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "dialga-ex-a2-melmetal-a1",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "weavile-ex-spiritomb-a2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "blissey-ex-p-a-mantyke-a4a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "raikou-ex-a4a-togekiss-c2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "gengar-ex-a1-polteageist-c2",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "hitmonchan-ex-b1-lucario-a2",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "alolan-raichu-c2-pichu-a4",
-      "winRate": 1,
-      "totalGames": 1
-    },
-    {
-      "name": "mismagius-reuniclus-b1a",
-      "winRate": 0,
-      "totalGames": 1
-    },
-    {
-      "name": "Total",
-      "winRate": 0.6,
-      "totalGames": 10
     }
   ],
   "dialga-ex-a2-melmetal-a1": [

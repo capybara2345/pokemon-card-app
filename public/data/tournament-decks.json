@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:30:00.000Z",
+  "updatedAt": "2026-12-20T02:30:00.000Z",
   "decks": [
     {
       "name": "miraidon-ex-b3a-magnezone-b1a",
@@ -7,10 +7,10 @@
       "displayNameEn": "Miraidon ex Deck",
       "winRate": 52,
       "totalGames": 244,
-      "bestScore": 0.28540809248393634,
+      "bestScore": 0.28340520393137564,
       "bestStrength": 0.75,
-      "popularity": 0.05319148936170213,
-      "percentOfGames": 0.053110452814219215,
+      "popularity": 0.05244755244755245,
+      "percentOfGames": 0.05246655518394649,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -167,10 +167,10 @@
       "displayNameEn": "Mega Absol ex Deck",
       "winRate": 53,
       "totalGames": 202,
-      "bestScore": 0.2851437032725034,
+      "bestScore": 0.28314267010575317,
       "bestStrength": 0.875,
-      "popularity": 0.03900709219858156,
-      "percentOfGames": 0.04358865848497673,
+      "popularity": 0.038461538461538464,
+      "percentOfGames": 0.04306020066889632,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -327,10 +327,10 @@
       "displayNameEn": "Mega Lucario ex Deck",
       "winRate": 47.2,
       "totalGames": 218,
-      "bestScore": 0.2657004742586595,
+      "bestScore": 0.2638358864900679,
       "bestStrength": 0.75,
-      "popularity": 0.04609929078014184,
-      "percentOfGames": 0.046762589928057555,
+      "popularity": 0.045454545454545456,
+      "percentOfGames": 0.04619565217391304,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -564,10 +564,10 @@
       "displayNameEn": "Mega Altaria ex Deck",
       "winRate": 50.3,
       "totalGames": 171,
-      "bestScore": 0.2618490315579442,
+      "bestScore": 0.2600114717913583,
       "bestStrength": 0.8571428571428571,
-      "popularity": 0.034278959810874705,
-      "percentOfGames": 0.03766398645789251,
+      "popularity": 0.0337995337995338,
+      "percentOfGames": 0.037207357859531776,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -724,10 +724,10 @@
       "displayNameEn": "Entei ex & Mega Charizard Y ex & Fuecoco ex Deck",
       "winRate": 54.3,
       "totalGames": 138,
-      "bestScore": 0.23636736893430682,
+      "bestScore": 0.23470863006212833,
       "bestStrength": 0.8333333333333334,
-      "popularity": 0.02955082742316785,
-      "percentOfGames": 0.030681337283114684,
+      "popularity": 0.029137529137529136,
+      "percentOfGames": 0.030309364548494984,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -961,10 +961,10 @@
       "displayNameEn": "Entei ex & Mega Charizard Y ex Deck",
       "winRate": 40.9,
       "totalGames": 176,
-      "bestScore": 0.23154545530487183,
+      "bestScore": 0.2299205548411484,
       "bestStrength": 0.7,
-      "popularity": 0.04018912529550828,
-      "percentOfGames": 0.038298772746508676,
+      "popularity": 0.039627039627039624,
+      "percentOfGames": 0.03783444816053512,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -1121,10 +1121,10 @@
       "displayNameEn": "Suicune ex & Lugia ex Deck",
       "winRate": 43.4,
       "totalGames": 182,
-      "bestScore": 0.2205194812427351,
+      "bestScore": 0.21897195699156988,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.04018912529550828,
-      "percentOfGames": 0.03999153618281845,
+      "popularity": 0.039627039627039624,
+      "percentOfGames": 0.039506688963210704,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -1270,10 +1270,10 @@
       "displayNameEn": "Miraidon ex Deck",
       "winRate": 55.1,
       "totalGames": 156,
-      "bestScore": 0.2062842492517587,
+      "bestScore": 0.20483662259967564,
       "bestStrength": 0.7272727272727273,
-      "popularity": 0.02955082742316785,
-      "percentOfGames": 0.03343207786711807,
+      "popularity": 0.029137529137529136,
+      "percentOfGames": 0.03302675585284281,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -1441,10 +1441,10 @@
       "displayNameEn": "Indeedee ex & Dedenne ex Deck",
       "winRate": 48.1,
       "totalGames": 131,
-      "bestScore": 0.19854858990481772,
+      "bestScore": 0.19715524925218778,
       "bestStrength": 0.7,
-      "popularity": 0.02955082742316785,
-      "percentOfGames": 0.03152771900126957,
+      "popularity": 0.029137529137529136,
+      "percentOfGames": 0.031145484949832776,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -1602,10 +1602,10 @@
       "displayNameEn": "Entei ex Deck",
       "winRate": 56.6,
       "totalGames": 166,
-      "bestScore": 0.18913025586216428,
+      "bestScore": 0.18780300959835863,
       "bestStrength": 0.6538461538461539,
-      "popularity": 0.030732860520094562,
-      "percentOfGames": 0.03554803216250529,
+      "popularity": 0.030303030303030304,
+      "percentOfGames": 0.03511705685618729,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -1740,10 +1740,10 @@
       "displayNameEn": "Mega Diancie ex Deck",
       "winRate": 50.9,
       "totalGames": 112,
-      "bestScore": 0.17662310995461233,
+      "bestScore": 0.17538363422017544,
       "bestStrength": 0.7142857142857143,
-      "popularity": 0.022458628841607566,
-      "percentOfGames": 0.02369868810833686,
+      "popularity": 0.022144522144522144,
+      "percentOfGames": 0.023411371237458192,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -1900,10 +1900,10 @@
       "displayNameEn": "Mega Altaria ex Deck",
       "winRate": 40.4,
       "totalGames": 89,
-      "bestScore": 0.17118855272523967,
+      "bestScore": 0.16998721470570846,
       "bestStrength": 0.6923076923076923,
-      "popularity": 0.022458628841607566,
-      "percentOfGames": 0.02073635209479475,
+      "popularity": 0.022144522144522144,
+      "percentOfGames": 0.02048494983277592,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -2050,10 +2050,10 @@
       "displayNameEn": "Suicune ex & Chien-Pao ex Deck",
       "winRate": 52.1,
       "totalGames": 96,
-      "bestScore": 0.14182042136058406,
+      "bestScore": 0.140825178037277,
       "bestStrength": 0.625,
-      "popularity": 0.018912529550827423,
-      "percentOfGames": 0.02158273381294964,
+      "popularity": 0.018648018648018648,
+      "percentOfGames": 0.021321070234113712,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -2210,10 +2210,10 @@
       "displayNameEn": "Darkrai ex & Mega Absol ex & Mega Sableye ex & Hoopa ex Deck",
       "winRate": 53.8,
       "totalGames": 52,
-      "bestScore": 0.13614760450616073,
+      "bestScore": 0.13519217091578595,
       "bestStrength": 0.8,
-      "popularity": 0.010638297872340425,
-      "percentOfGames": 0.011214557765552264,
+      "popularity": 0.01048951048951049,
+      "percentOfGames": 0.011078595317725752,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -2447,10 +2447,10 @@
       "displayNameEn": "Mega Mewtwo X ex Deck",
       "winRate": 55,
       "totalGames": 80,
-      "bestScore": 0.13170223507368525,
+      "bestScore": 0.1307779974437008,
       "bestStrength": 0.7,
-      "popularity": 0.013002364066193853,
-      "percentOfGames": 0.017774016081252644,
+      "popularity": 0.01282051282051282,
+      "percentOfGames": 0.017558528428093644,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -2618,10 +2618,10 @@
       "displayNameEn": "Mega Altaria ex Deck",
       "winRate": 46.5,
       "totalGames": 86,
-      "bestScore": 0.12554700116152245,
+      "bestScore": 0.12466595868915849,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.01773049645390071,
-      "percentOfGames": 0.019255184088023698,
+      "popularity": 0.017482517482517484,
+      "percentOfGames": 0.019021739130434784,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -2789,10 +2789,10 @@
       "displayNameEn": "Mega Mewtwo X ex Deck",
       "winRate": 60.4,
       "totalGames": 53,
-      "bestScore": 0.12479560383708756,
+      "bestScore": 0.12391983439355202,
       "bestStrength": 0.7777777777777778,
-      "popularity": 0.009456264775413711,
-      "percentOfGames": 0.011637748624629707,
+      "popularity": 0.009324009324009324,
+      "percentOfGames": 0.011496655518394648,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -3026,10 +3026,10 @@
       "displayNameEn": "Pikachu ex Deck",
       "winRate": 54.2,
       "totalGames": 72,
-      "bestScore": 0.12227422061735159,
+      "bestScore": 0.12141614530975829,
       "bestStrength": 0.6222222222222222,
-      "popularity": 0.014184397163120567,
-      "percentOfGames": 0.01608125264494287,
+      "popularity": 0.013986013986013986,
+      "percentOfGames": 0.01588628762541806,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -3164,10 +3164,10 @@
       "displayNameEn": "Hoopa ex & Darkrai ex & Mega Absol ex Deck",
       "winRate": 40.3,
       "totalGames": 72,
-      "bestScore": 0.12128992621239368,
+      "bestScore": 0.12043875831929896,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.016548463356973995,
-      "percentOfGames": 0.01629284807448159,
+      "popularity": 0.016317016317016316,
+      "percentOfGames": 0.016095317725752508,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -3335,10 +3335,10 @@
       "displayNameEn": "Mega Delphox ex Deck",
       "winRate": 53.3,
       "totalGames": 60,
-      "bestScore": 0.11846232784405553,
+      "bestScore": 0.11763100299168856,
       "bestStrength": 0.6296296296296297,
-      "popularity": 0.013002364066193853,
-      "percentOfGames": 0.013330512060939484,
+      "popularity": 0.01282051282051282,
+      "percentOfGames": 0.013168896321070234,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -3518,10 +3518,10 @@
       "displayNameEn": "Lugia ex & Piplup ex Deck",
       "winRate": 37.6,
       "totalGames": 101,
-      "bestScore": 0.117656154067452,
+      "bestScore": 0.11683048664481831,
       "bestStrength": 0.463768115942029,
-      "popularity": 0.02364066193853428,
-      "percentOfGames": 0.021794329242488364,
+      "popularity": 0.023310023310023312,
+      "percentOfGames": 0.02153010033444816,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -3689,10 +3689,10 @@
       "displayNameEn": "Shuckle ex & Vespiquen ex & Teal Mask Ogerpon ex Deck",
       "winRate": 48.1,
       "totalGames": 54,
-      "bestScore": 0.11759128131579041,
+      "bestScore": 0.11676606914616143,
       "bestStrength": 0.625,
-      "popularity": 0.013002364066193853,
-      "percentOfGames": 0.012060939483707152,
+      "popularity": 0.01282051282051282,
+      "percentOfGames": 0.011914715719063546,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -3860,10 +3860,10 @@
       "displayNameEn": "Darkrai ex & Mega Absol ex & Hoopa ex Deck",
       "winRate": 45.3,
       "totalGames": 53,
-      "bestScore": 0.11687789739965583,
+      "bestScore": 0.11605769149479941,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.015366430260047281,
-      "percentOfGames": 0.012060939483707152,
+      "popularity": 0.015151515151515152,
+      "percentOfGames": 0.011914715719063546,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -4097,10 +4097,10 @@
       "displayNameEn": "Mega Rayquaza ex Deck",
       "winRate": 43.2,
       "totalGames": 44,
-      "bestScore": 0.1125664697251494,
+      "bestScore": 0.111776519826909,
       "bestStrength": 0.75,
-      "popularity": 0.008274231678486997,
-      "percentOfGames": 0.00973338975878121,
+      "popularity": 0.008158508158508158,
+      "percentOfGames": 0.009615384615384616,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -4335,10 +4335,10 @@
       "displayNameEn": "Zoroark ex & Darkrai ex & Mega Absol ex Deck",
       "winRate": 55.4,
       "totalGames": 65,
-      "bestScore": 0.1097518625614044,
+      "bestScore": 0.10898166453641733,
       "bestStrength": 0.5833333333333334,
-      "popularity": 0.013002364066193853,
-      "percentOfGames": 0.013753702920016927,
+      "popularity": 0.01282051282051282,
+      "percentOfGames": 0.01358695652173913,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -4506,10 +4506,10 @@
       "displayNameEn": "Magnezone ex & Miraidon ex Deck",
       "winRate": 55.6,
       "totalGames": 54,
-      "bestScore": 0.10854071426166859,
+      "bestScore": 0.10777901562800532,
       "bestStrength": 0.6764705882352942,
-      "popularity": 0.009456264775413711,
-      "percentOfGames": 0.01184934405416843,
+      "popularity": 0.009324009324009324,
+      "percentOfGames": 0.011705685618729096,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -4688,10 +4688,10 @@
       "displayNameEn": "Mega Mewtwo X ex & Mew ex Deck",
       "winRate": 38.7,
       "totalGames": 31,
-      "bestScore": 0.10636531602043806,
+      "bestScore": 0.10561888352795776,
       "bestStrength": 0.625,
-      "popularity": 0.010638297872340425,
-      "percentOfGames": 0.0065594583157003805,
+      "popularity": 0.01048951048951049,
+      "percentOfGames": 0.006479933110367893,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -4848,10 +4848,10 @@
       "displayNameEn": "Suicune ex & Greninja ex & Chien-Pao ex & Mega Greninja ex Deck",
       "winRate": 40,
       "totalGames": 45,
-      "bestScore": 0.10028218165480249,
+      "bestScore": 0.09957843835196144,
       "bestStrength": 0.625,
-      "popularity": 0.009456264775413711,
-      "percentOfGames": 0.00973338975878121,
+      "popularity": 0.009324009324009324,
+      "percentOfGames": 0.009615384615384616,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -5085,10 +5085,10 @@
       "displayNameEn": "Mega Sableye ex Deck",
       "winRate": 46.5,
       "totalGames": 43,
-      "bestScore": 0.1000590842001328,
+      "bestScore": 0.099356906512808,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.008274231678486997,
-      "percentOfGames": 0.009098603470165044,
+      "popularity": 0.008158508158508158,
+      "percentOfGames": 0.00898829431438127,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -5245,10 +5245,10 @@
       "displayNameEn": "Mega Greninja ex Deck",
       "winRate": 58.3,
       "totalGames": 36,
-      "bestScore": 0.09726854688318291,
+      "bestScore": 0.09658595215581897,
       "bestStrength": 0.7,
-      "popularity": 0.0070921985815602835,
-      "percentOfGames": 0.00761743546339399,
+      "popularity": 0.006993006993006993,
+      "percentOfGames": 0.007525083612040134,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -5394,10 +5394,10 @@
       "displayNameEn": "Mega Rayquaza ex Deck",
       "winRate": 58.3,
       "totalGames": 24,
-      "bestScore": 0.09454694757372271,
+      "bestScore": 0.09388345202485134,
       "bestStrength": 0.8333333333333334,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.005289885738468049,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.005225752508361204,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -5555,10 +5555,10 @@
       "displayNameEn": "Mega Absol ex Deck",
       "winRate": 42.4,
       "totalGames": 33,
-      "bestScore": 0.09163781072530049,
+      "bestScore": 0.09099473042408668,
       "bestStrength": 0.5384615384615384,
-      "popularity": 0.010638297872340425,
-      "percentOfGames": 0.007194244604316547,
+      "popularity": 0.01048951048951049,
+      "percentOfGames": 0.007107023411371237,
       "firstSeenAt": "2026-12-15T18:30:00.000Z",
       "cards": [
         {
@@ -5693,10 +5693,10 @@
       "displayNameEn": "Mega Diancie ex & Mega Mewtwo X ex Deck",
       "winRate": 63.2,
       "totalGames": 19,
-      "bestScore": 0.0900680642940313,
+      "bestScore": 0.08943599989334873,
       "bestStrength": 0.9166666666666666,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.004443504020313161,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.004389632107023411,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -5864,10 +5864,10 @@
       "displayNameEn": "Mega Manectric ex Deck",
       "winRate": 51.6,
       "totalGames": 31,
-      "bestScore": 0.08456536073598113,
+      "bestScore": 0.08397191227596315,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.00591016548463357,
-      "percentOfGames": 0.006771053745239103,
+      "popularity": 0.005827505827505828,
+      "percentOfGames": 0.006688963210702341,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -6024,10 +6024,10 @@
       "displayNameEn": "Hitmonchan ex & Mega Lucario ex Deck",
       "winRate": 64.5,
       "totalGames": 31,
-      "bestScore": 0.08008682618009454,
+      "bestScore": 0.07952480642105055,
       "bestStrength": 0.7058823529411765,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.006771053745239103,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.006688963210702341,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -6261,10 +6261,10 @@
       "displayNameEn": "Suicune ex & Greninja ex & Mega Greninja ex Deck",
       "winRate": 41.4,
       "totalGames": 29,
-      "bestScore": 0.0794028954148432,
+      "bestScore": 0.07884567522923998,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.0070921985815602835,
-      "percentOfGames": 0.006136267456622937,
+      "popularity": 0.006993006993006993,
+      "percentOfGames": 0.006061872909698997,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -6432,10 +6432,10 @@
       "displayNameEn": "Mega Eelektross ex Deck",
       "winRate": 37.8,
       "totalGames": 37,
-      "bestScore": 0.0750443131500996,
+      "bestScore": 0.074517679884606,
       "bestStrength": 0.5,
-      "popularity": 0.008274231678486997,
-      "percentOfGames": 0.007829030892932713,
+      "popularity": 0.008158508158508158,
+      "percentOfGames": 0.007734113712374582,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -6592,10 +6592,10 @@
       "displayNameEn": "Suicune ex & Chien-Pao ex & Milotic ex & Mega Sharpedo ex Deck",
       "winRate": 52.6,
       "totalGames": 19,
-      "bestScore": 0.07369205260420744,
+      "bestScore": 0.07317490900364897,
       "bestStrength": 0.75,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.004231908590774439,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.004180602006688963,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -6829,10 +6829,10 @@
       "displayNameEn": "Mega Venusaur ex Deck",
       "winRate": 28.6,
       "totalGames": 14,
-      "bestScore": 0.07091021068029203,
+      "bestScore": 0.0704125890186385,
       "bestStrength": 0.625,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.003808717731696995,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.003762541806020067,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -7066,10 +7066,10 @@
       "displayNameEn": "Hoopa ex & Darkrai ex & Mega Sableye ex Deck",
       "winRate": 55,
       "totalGames": 20,
-      "bestScore": 0.0655040467592955,
+      "bestScore": 0.06504436355879907,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.004231908590774439,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.004180602006688963,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -7237,10 +7237,10 @@
       "displayNameEn": "Miraidon ex & Magnezone ex Deck",
       "winRate": 55.6,
       "totalGames": 27,
-      "bestScore": 0.06483219262198128,
+      "bestScore": 0.06437722424561235,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.005713076597545493,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.0056438127090301,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -7403,15 +7403,186 @@
       ]
     },
     {
+      "name": "moltres-a1-magby-a4",
+      "displayNameKo": "파이어 덱",
+      "displayNameEn": "Moltres Deck",
+      "winRate": 56.3,
+      "totalGames": 16,
+      "bestScore": 0.0634182544698291,
+      "bestStrength": 0.65,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.004180602006688963,
+      "firstSeenAt": "2026-12-18T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a2-147",
+          "name": "Giant Cape",
+          "koName": "커다란망토",
+          "enName": "Giant Cape",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/147.webp",
+          "numericId": 3147,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a3a-064",
+          "name": "Repel",
+          "koName": "벌레회피스프레이",
+          "enName": "Repel",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3a/064.webp",
+          "numericId": 7064,
+          "expansion": "이차원 크라이시스",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a4-156",
+          "name": "Will",
+          "koName": "일목",
+          "enName": "Will",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/156.webp",
+          "numericId": 9156,
+          "expansion": "하늘과 바다의 인도",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-217",
+          "name": "Flame Patch",
+          "koName": "플레임패치",
+          "enName": "Flame Patch",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/217.webp",
+          "numericId": 11215,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-223",
+          "name": "May",
+          "koName": "봄이",
+          "enName": "May",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/223.webp",
+          "numericId": 11221,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b2-154",
+          "name": "Starting Plains",
+          "koName": "시작의 평원",
+          "enName": "Starting Plains",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/154.webp",
+          "numericId": 13154,
+          "expansion": "몽환퍼레이드",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3-147",
+          "name": "Field Blower",
+          "koName": "필드블로어",
+          "enName": "Field Blower",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/147.webp",
+          "numericId": 16147,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "p-a-002",
+          "name": "X Speed",
+          "koName": "스피드업",
+          "enName": "X Speed",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/002.webp",
+          "numericId": 900002,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a1-046",
+          "name": "Moltres",
+          "koName": "파이어",
+          "enName": "Moltres",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/046.webp",
+          "numericId": 1046,
+          "expansion": "최강의 유전자",
+          "hp": 100
+        },
+        {
+          "count": 2,
+          "id": "a4-032",
+          "name": "Magby",
+          "koName": "마그비",
+          "enName": "Magby",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/032.webp",
+          "numericId": 9032,
+          "expansion": "하늘과 바다의 인도",
+          "hp": 30
+        },
+        {
+          "count": 2,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b3-025",
+          "name": "Victini",
+          "koName": "비크티니",
+          "enName": "Victini",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/025.webp",
+          "numericId": 16025,
+          "expansion": "파동 비트",
+          "hp": 70
+        },
+        {
+          "count": 2,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "불"
+      ]
+    },
+    {
       "name": "blastoise-c1-lugia-ex-c2",
       "displayNameKo": "파오젠 ex & 팽도리 ex & 루기아 ex 덱",
       "displayNameEn": "Chien-Pao ex & Piplup ex & Lugia ex Deck",
       "winRate": 40.7,
       "totalGames": 27,
-      "bestScore": 0.06342402055198584,
+      "bestScore": 0.06297893420697237,
       "bestStrength": 0.5,
-      "popularity": 0.00591016548463357,
-      "percentOfGames": 0.005713076597545493,
+      "popularity": 0.005827505827505828,
+      "percentOfGames": 0.0056438127090301,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -7590,10 +7761,10 @@
       "displayNameEn": "Mega Sableye ex Deck",
       "winRate": 60,
       "totalGames": 15,
-      "bestScore": 0.06239780191854378,
+      "bestScore": 0.06195991719677601,
       "bestStrength": 0.7777777777777778,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0033855268726195515,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0033444816053511705,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -7761,10 +7932,10 @@
       "displayNameEn": "Alolan Ninetales ex & Mega Greninja ex Deck",
       "winRate": 57.9,
       "totalGames": 19,
-      "bestScore": 0.06141004383683953,
+      "bestScore": 0.060979090836374136,
       "bestStrength": 0.625,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.004020313161235718,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.003971571906354515,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -7943,10 +8114,10 @@
       "displayNameEn": "Chien-Pao ex & Mega Sharpedo ex Deck",
       "winRate": 47.4,
       "totalGames": 19,
-      "bestScore": 0.06141004383683953,
+      "bestScore": 0.060979090836374136,
       "bestStrength": 0.625,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.004020313161235718,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.003971571906354515,
       "firstSeenAt": "2026-12-12T23:00:00.000Z",
       "cards": [
         {
@@ -8103,10 +8274,10 @@
       "displayNameEn": "Mega Lucario ex Deck",
       "winRate": 33.3,
       "totalGames": 24,
-      "bestScore": 0.06109187381686699,
+      "bestScore": 0.060663153616057786,
       "bestStrength": 0.5384615384615384,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.0050782903089293275,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.005016722408026756,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -8264,10 +8435,10 @@
       "displayNameEn": "Mega Altaria ex & Indeedee ex Deck",
       "winRate": 46.7,
       "totalGames": 15,
-      "bestScore": 0.06046527393165739,
+      "bestScore": 0.06004095097735299,
       "bestStrength": 0.6153846153846154,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.0035971223021582736,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.0035535117056856185,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -8501,10 +8672,10 @@
       "displayNameEn": "Paldean Clodsire Deck",
       "winRate": 61.5,
       "totalGames": 13,
-      "bestScore": 0.060169308992881504,
+      "bestScore": 0.05974706301117686,
       "bestStrength": 0.75,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0029623360135421074,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002926421404682274,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -8656,15 +8827,175 @@
       ]
     },
     {
+      "name": "gengar-ex-a1-carbink-b3b",
+      "displayNameKo": "팬텀 ex 덱",
+      "displayNameEn": "Gengar ex Deck",
+      "winRate": 54.5,
+      "totalGames": 11,
+      "bestScore": 0.05690196477254939,
+      "bestStrength": 0.7142857142857143,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002508361204013378,
+      "firstSeenAt": "2026-12-18T22:25:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a1-225",
+          "name": "Sabrina",
+          "koName": "초련",
+          "enName": "Sabrina",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/225.webp",
+          "numericId": 1223,
+          "expansion": "최강의 유전자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a3-155",
+          "name": "Lillie",
+          "koName": "릴리에",
+          "enName": "Lillie",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/155.webp",
+          "numericId": 6155,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b4-078",
+          "name": "Oricorio",
+          "koName": "춤추새",
+          "enName": "Oricorio",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/078.webp",
+          "numericId": 19078,
+          "expansion": "천공의 지배자",
+          "hp": 80
+        },
+        {
+          "count": 1,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a1-123",
+          "name": "Gengar ex",
+          "koName": "팬텀 ex",
+          "enName": "Gengar ex",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/123.webp",
+          "numericId": 1123,
+          "expansion": "최강의 유전자",
+          "hp": 170
+        },
+        {
+          "count": 2,
+          "id": "a2a-031",
+          "name": "Gastly",
+          "koName": "고오스",
+          "enName": "Gastly",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2a/031.webp",
+          "numericId": 4031,
+          "expansion": "초극의 빛",
+          "hp": 50
+        },
+        {
+          "count": 2,
+          "id": "a3-144",
+          "name": "Rare Candy",
+          "koName": "이상한사탕",
+          "enName": "Rare Candy",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
+          "numericId": 6144,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b1-226",
+          "name": "Lisia",
+          "koName": "루티아",
+          "enName": "Lisia",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/226.webp",
+          "numericId": 11224,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b2-155",
+          "name": "Peculiar Plaza",
+          "koName": "이상한 광장",
+          "enName": "Peculiar Plaza",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/155.webp",
+          "numericId": 13155,
+          "expansion": "몽환퍼레이드",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b3b-031",
+          "name": "Carbink",
+          "koName": "멜리시",
+          "enName": "Carbink",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3b/031.webp",
+          "numericId": 18031,
+          "expansion": "미라클 데이즈",
+          "hp": 50
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "초"
+      ]
+    },
+    {
       "name": "piplup-ex-togekiss-c2",
       "displayNameKo": "팽도리 ex & 메가캥카 ex 덱",
       "displayNameEn": "Piplup ex & Mega Kangaskhan ex Deck",
       "winRate": 35.7,
       "totalGames": 14,
-      "bestScore": 0.05672816854423363,
+      "bestScore": 0.0563300712149108,
       "bestStrength": 0.5,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.0031739314430808295,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.0031354515050167225,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -8822,10 +9153,10 @@
       "displayNameEn": "Mega Skarmory ex Deck",
       "winRate": 35.7,
       "totalGames": 14,
-      "bestScore": 0.05672816854423363,
+      "bestScore": 0.0563300712149108,
       "bestStrength": 0.5,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.0029623360135421074,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.002926421404682274,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -8982,10 +9313,10 @@
       "displayNameEn": "Hitmonchan ex Deck",
       "winRate": 100,
       "totalGames": 6,
-      "bestScore": 0.05672816854423363,
+      "bestScore": 0.0563300712149108,
       "bestStrength": 1,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T00:30:00.000Z",
       "cards": [
         {
@@ -9142,10 +9473,10 @@
       "displayNameEn": "Mega Mawile ex Deck",
       "winRate": 20,
       "totalGames": 15,
-      "bestScore": 0.05672816854423363,
+      "bestScore": 0.0563300712149108,
       "bestStrength": 0.5,
-      "popularity": 0.004728132387706856,
-      "percentOfGames": 0.0033855268726195515,
+      "popularity": 0.004662004662004662,
+      "percentOfGames": 0.0033444816053511705,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -9379,10 +9710,10 @@
       "displayNameEn": "Mega Altaria ex Deck",
       "winRate": 62.5,
       "totalGames": 16,
-      "bestScore": 0.0561580217266894,
+      "bestScore": 0.0557639254770984,
       "bestStrength": 0.7,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0033855268726195515,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0033444816053511705,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -9616,10 +9947,10 @@
       "displayNameEn": "Raikou ex & Mega Eelektross ex Deck",
       "winRate": 47.1,
       "totalGames": 17,
-      "bestScore": 0.05614632579368185,
+      "bestScore": 0.05575231162182778,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.0035971223021582736,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.0035535117056856185,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -9754,10 +10085,10 @@
       "displayNameEn": "Eevee ex & Umbreon ex Deck",
       "winRate": 45.5,
       "totalGames": 11,
-      "bestScore": 0.05614632579368185,
+      "bestScore": 0.05575231162182778,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.0023275497249259417,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.00229933110367893,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -9876,186 +10207,15 @@
       ]
     },
     {
-      "name": "moltres-a1-magby-a4",
-      "displayNameKo": "파이어 덱",
-      "displayNameEn": "Moltres Deck",
-      "winRate": 60,
-      "totalGames": 10,
-      "bestScore": 0.055540900608813684,
-      "bestStrength": 0.6923076923076923,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0027507405840033854,
-      "firstSeenAt": "2026-12-18T00:30:00.000Z",
-      "cards": [
-        {
-          "count": 1,
-          "id": "a2-147",
-          "name": "Giant Cape",
-          "koName": "커다란망토",
-          "enName": "Giant Cape",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/147.webp",
-          "numericId": 3147,
-          "expansion": "시공의 격투",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "a3a-064",
-          "name": "Repel",
-          "koName": "벌레회피스프레이",
-          "enName": "Repel",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3a/064.webp",
-          "numericId": 7064,
-          "expansion": "이차원 크라이시스",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "a4-156",
-          "name": "Will",
-          "koName": "일목",
-          "enName": "Will",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/156.webp",
-          "numericId": 9156,
-          "expansion": "하늘과 바다의 인도",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b1-217",
-          "name": "Flame Patch",
-          "koName": "플레임패치",
-          "enName": "Flame Patch",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/217.webp",
-          "numericId": 11215,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b1-223",
-          "name": "May",
-          "koName": "봄이",
-          "enName": "May",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/223.webp",
-          "numericId": 11221,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b2-154",
-          "name": "Starting Plains",
-          "koName": "시작의 평원",
-          "enName": "Starting Plains",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/154.webp",
-          "numericId": 13154,
-          "expansion": "몽환퍼레이드",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b3-147",
-          "name": "Field Blower",
-          "koName": "필드블로어",
-          "enName": "Field Blower",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/147.webp",
-          "numericId": 16147,
-          "expansion": "파동 비트",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "p-a-002",
-          "name": "X Speed",
-          "koName": "스피드업",
-          "enName": "X Speed",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/002.webp",
-          "numericId": 900002,
-          "expansion": "프로모",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "a1-046",
-          "name": "Moltres",
-          "koName": "파이어",
-          "enName": "Moltres",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/046.webp",
-          "numericId": 1046,
-          "expansion": "최강의 유전자",
-          "hp": 100
-        },
-        {
-          "count": 2,
-          "id": "a4-032",
-          "name": "Magby",
-          "koName": "마그비",
-          "enName": "Magby",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/032.webp",
-          "numericId": 9032,
-          "expansion": "하늘과 바다의 인도",
-          "hp": 30
-        },
-        {
-          "count": 2,
-          "id": "b1-225",
-          "name": "Copycat",
-          "koName": "흉내내기 아가씨",
-          "enName": "Copycat",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
-          "numericId": 11223,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "b3-025",
-          "name": "Victini",
-          "koName": "비크티니",
-          "enName": "Victini",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/025.webp",
-          "numericId": 16025,
-          "expansion": "파동 비트",
-          "hp": 70
-        },
-        {
-          "count": 2,
-          "id": "p-a-005",
-          "name": "Poké Ball",
-          "koName": "몬스터볼",
-          "enName": "Poké Ball",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
-          "numericId": 900005,
-          "expansion": "프로모",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "p-a-007",
-          "name": "Professor's Research",
-          "koName": "박사의 연구",
-          "enName": "Professor's Research",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
-          "numericId": 900007,
-          "expansion": "프로모",
-          "hp": null
-        }
-      ],
-      "energyTypes": [
-        "불"
-      ]
-    },
-    {
       "name": "mega-greninja-ex-c1-piplup-ex-c2",
       "displayNameKo": "팽도리 ex & 메가개굴닌자 ex 덱",
       "displayNameEn": "Piplup ex & Mega Greninja ex Deck",
       "winRate": 50,
       "totalGames": 10,
-      "bestScore": 0.05348383021589465,
+      "bestScore": 0.053108500454379426,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0023275497249259417,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.00229933110367893,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -10212,10 +10372,10 @@
       "displayNameEn": "Raikou ex & Pikachu ex Deck",
       "winRate": 56.3,
       "totalGames": 16,
-      "bestScore": 0.05348383021589465,
+      "bestScore": 0.053108500454379426,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0033855268726195515,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0033444816053511705,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -10372,10 +10532,10 @@
       "displayNameEn": "Hoopa ex & Mega Sableye ex Deck",
       "winRate": 18.2,
       "totalGames": 22,
-      "bestScore": 0.05073921644158868,
+      "bestScore": 0.0503831473655779,
       "bestStrength": 0.4,
-      "popularity": 0.00591016548463357,
-      "percentOfGames": 0.004866694879390605,
+      "popularity": 0.005827505827505828,
+      "percentOfGames": 0.004807692307692308,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -10532,10 +10692,10 @@
       "displayNameEn": "Gengar Deck",
       "winRate": 87.5,
       "totalGames": 8,
-      "bestScore": 0.05042503870598545,
+      "bestScore": 0.050071174413254045,
       "bestStrength": 0.8888888888888888,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0019043588658484976,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0018812709030100335,
       "firstSeenAt": "2026-12-15T18:30:00.000Z",
       "cards": [
         {
@@ -10703,10 +10863,10 @@
       "displayNameEn": "Mega Absol ex Deck",
       "winRate": 60,
       "totalGames": 15,
-      "bestScore": 0.050141090827401244,
+      "bestScore": 0.04978921917598072,
       "bestStrength": 0.625,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0031739314430808295,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0031354515050167225,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -10848,15 +11008,153 @@
       ]
     },
     {
+      "name": "togekiss-c2-latias-a4a",
+      "displayNameKo": "토게키스 덱",
+      "displayNameEn": "Togekiss Deck",
+      "winRate": 85.7,
+      "totalGames": 7,
+      "bestScore": 0.04928881231304695,
+      "bestStrength": 0.875,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a3-077",
+          "name": "Oricorio",
+          "koName": "춤추새",
+          "enName": "Oricorio",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/077.webp",
+          "numericId": 6077,
+          "expansion": "쌍천의 수호자",
+          "hp": 70
+        },
+        {
+          "count": 2,
+          "id": "a2-063",
+          "name": "Togepi",
+          "koName": "토게피",
+          "enName": "Togepi",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/063.webp",
+          "numericId": 3063,
+          "expansion": "시공의 격투",
+          "hp": 50
+        },
+        {
+          "count": 2,
+          "id": "a3-144",
+          "name": "Rare Candy",
+          "koName": "이상한사탕",
+          "enName": "Rare Candy",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
+          "numericId": 6144,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a4a-036",
+          "name": "Latias",
+          "koName": "라티아스",
+          "enName": "Latias",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4a/036.webp",
+          "numericId": 10036,
+          "expansion": "미지의 수역",
+          "hp": 90
+        },
+        {
+          "count": 2,
+          "id": "a4a-037",
+          "name": "Latios",
+          "koName": "라티오스",
+          "enName": "Latios",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4a/037.webp",
+          "numericId": 10037,
+          "expansion": "미지의 수역",
+          "hp": 110
+        },
+        {
+          "count": 2,
+          "id": "b2-155",
+          "name": "Peculiar Plaza",
+          "koName": "이상한 광장",
+          "enName": "Peculiar Plaza",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/155.webp",
+          "numericId": 13155,
+          "expansion": "몽환퍼레이드",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "c2-041",
+          "name": "Togekiss",
+          "koName": "토게키스",
+          "enName": "Togekiss",
+          "image": "/cards-en/c2/041.webp",
+          "numericId": 21041,
+          "expansion": "은빛 바다의 전설",
+          "hp": 140
+        },
+        {
+          "count": 2,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "초"
+      ]
+    },
+    {
       "name": "charizard-c1-igglybuff-a4a",
       "displayNameKo": "리자몽 덱",
       "displayNameEn": "Charizard Deck",
       "winRate": 58.3,
       "totalGames": 12,
-      "bestScore": 0.04936968943005662,
+      "bestScore": 0.049023231188657944,
       "bestStrength": 0.6153846153846154,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0027507405840033854,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002717391304347826,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -10991,10 +11289,10 @@
       "displayNameEn": "Mega Eelektross ex Deck",
       "winRate": 33.3,
       "totalGames": 18,
-      "bestScore": 0.04912803506947162,
+      "bestScore": 0.04878327266909931,
       "bestStrength": 0.5,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.004020313161235718,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.003971571906354515,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -11140,10 +11438,10 @@
       "displayNameEn": "Meowscarada ex Deck",
       "winRate": 42.9,
       "totalGames": 14,
-      "bestScore": 0.04912803506947162,
+      "bestScore": 0.04878327266909931,
       "bestStrength": 0.5,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.0029623360135421074,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.002926421404682274,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -11377,10 +11675,10 @@
       "displayNameEn": "Dedenne ex & Pachirisu ex & Indeedee ex Deck",
       "winRate": 85.7,
       "totalGames": 7,
-      "bestScore": 0.04862414446648597,
+      "bestScore": 0.04828291818420925,
       "bestStrength": 0.8571428571428571,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-12T23:00:00.000Z",
       "cards": [
         {
@@ -11527,10 +11825,10 @@
       "displayNameEn": "Mega Sceptile ex Deck",
       "winRate": 36.4,
       "totalGames": 11,
-      "bestScore": 0.045843283042195426,
+      "bestScore": 0.04552157181803951,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0025391451544646637,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002508361204013378,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -11687,10 +11985,10 @@
       "displayNameEn": "Mismagius & Reuniclus Deck",
       "winRate": 40,
       "totalGames": 10,
-      "bestScore": 0.045843283042195426,
+      "bestScore": 0.04552157181803951,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0025391451544646637,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002508361204013378,
       "firstSeenAt": "2026-12-18T00:30:00.000Z",
       "cards": [
         {
@@ -11836,10 +12134,10 @@
       "displayNameEn": "Darkrai ex & Mega Absol ex & Zoroark ex & Mega Sableye ex & Hoopa ex Deck",
       "winRate": 50,
       "totalGames": 10,
-      "bestScore": 0.045843283042195426,
+      "bestScore": 0.04552157181803951,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0021159542953872196,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0020903010033444815,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -12068,15 +12366,346 @@
       ]
     },
     {
+      "name": "machamp-ex-a1-machamp-c2",
+      "displayNameKo": "괴력몬 ex 덱",
+      "displayNameEn": "Machamp ex Deck",
+      "winRate": 54.5,
+      "totalGames": 11,
+      "bestScore": 0.04345240946267408,
+      "bestStrength": 0.5454545454545454,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.00229933110367893,
+      "firstSeenAt": "2026-12-18T22:25:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a1-146",
+          "name": "Machamp ex",
+          "koName": "괴력몬 ex",
+          "enName": "Machamp ex",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/146.webp",
+          "numericId": 1146,
+          "expansion": "최강의 유전자",
+          "hp": 180
+        },
+        {
+          "count": 1,
+          "id": "a1-225",
+          "name": "Sabrina",
+          "koName": "초련",
+          "enName": "Sabrina",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/225.webp",
+          "numericId": 1223,
+          "expansion": "최강의 유전자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3-147",
+          "name": "Field Blower",
+          "koName": "필드블로어",
+          "enName": "Field Blower",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/147.webp",
+          "numericId": 16147,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c2-052",
+          "name": "Machamp",
+          "koName": "괴력몬",
+          "enName": "Machamp",
+          "image": "/cards-en/c2/052.webp",
+          "numericId": 21052,
+          "expansion": "은빛 바다의 전설",
+          "hp": 150
+        },
+        {
+          "count": 1,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b1-219",
+          "name": "Heavy Helmet",
+          "koName": "헤비멧",
+          "enName": "Heavy Helmet",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/219.webp",
+          "numericId": 11217,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b2b-066",
+          "name": "Maintenance",
+          "koName": "메인터넌스",
+          "enName": "Maintenance",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2b/066.webp",
+          "numericId": 15066,
+          "expansion": "샤이닝 메가",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b2b-069",
+          "name": "Hiking Trail",
+          "koName": "하이킹 코스",
+          "enName": "Hiking Trail",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2b/069.webp",
+          "numericId": 15069,
+          "expansion": "샤이닝 메가",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "c2-050",
+          "name": "Machop",
+          "koName": "알통몬",
+          "enName": "Machop",
+          "image": "/cards-en/c2/050.webp",
+          "numericId": 21050,
+          "expansion": "은빛 바다의 전설",
+          "hp": 70
+        },
+        {
+          "count": 2,
+          "id": "c2-051",
+          "name": "Machoke",
+          "koName": "근육몬",
+          "enName": "Machoke",
+          "image": "/cards-en/c2/051.webp",
+          "numericId": 21051,
+          "expansion": "은빛 바다의 전설",
+          "hp": 100
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "격투"
+      ]
+    },
+    {
+      "name": "whimsicott-ex-b1-ariados-b1a",
+      "displayNameKo": "엘풍 ex 덱",
+      "displayNameEn": "Whimsicott ex Deck",
+      "winRate": 71.4,
+      "totalGames": 7,
+      "bestScore": 0.0422475534111831,
+      "bestStrength": 0.75,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-226",
+          "name": "Lisia",
+          "koName": "루티아",
+          "enName": "Lisia",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/226.webp",
+          "numericId": 11224,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1a-005",
+          "name": "Spinarak",
+          "koName": "페이검",
+          "enName": "Spinarak",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/005.webp",
+          "numericId": 12005,
+          "expansion": "홍련 블레이즈",
+          "hp": 50
+        },
+        {
+          "count": 1,
+          "id": "b1a-006",
+          "name": "Ariados",
+          "koName": "아리아도스",
+          "enName": "Ariados",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/006.webp",
+          "numericId": 12006,
+          "expansion": "홍련 블레이즈",
+          "hp": 90
+        },
+        {
+          "count": 1,
+          "id": "p-a-002",
+          "name": "X Speed",
+          "koName": "스피드업",
+          "enName": "X Speed",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/002.webp",
+          "numericId": 900002,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a3-147",
+          "name": "Leaf Cape",
+          "koName": "리프망토",
+          "enName": "Leaf Cape",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/147.webp",
+          "numericId": 6147,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b1-015",
+          "name": "Cottonee",
+          "koName": "소미안",
+          "enName": "Cottonee",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/015.webp",
+          "numericId": 11015,
+          "expansion": "메가라이징",
+          "hp": 50
+        },
+        {
+          "count": 2,
+          "id": "b1-016",
+          "name": "Whimsicott ex",
+          "koName": "엘풍 ex",
+          "enName": "Whimsicott ex",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/016.webp",
+          "numericId": 11016,
+          "expansion": "메가라이징",
+          "hp": 140
+        },
+        {
+          "count": 2,
+          "id": "b1a-067",
+          "name": "Quick-Grow Extract",
+          "koName": "조숙엑기스",
+          "enName": "Quick-Grow Extract",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/067.webp",
+          "numericId": 12067,
+          "expansion": "홍련 블레이즈",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b3-153",
+          "name": "Fragrant Forest",
+          "koName": "달콤한 향기의 숲",
+          "enName": "Fragrant Forest",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/153.webp",
+          "numericId": 16153,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b4a-068",
+          "name": "Team Rocket's Goo-zooka",
+          "koName": "로켓단의 구즈카",
+          "enName": "Team Rocket's Goo-zooka",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4a/068.webp",
+          "numericId": 19268,
+          "expansion": "로켓단의 야망",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "풀"
+      ]
+    },
+    {
       "name": "blissey-ex-p-a-mantyke-a4a",
       "displayNameKo": "해피너스 ex 덱",
       "displayNameEn": "Blissey ex Deck",
       "winRate": 75,
       "totalGames": 8,
-      "bestScore": 0.042546126408175226,
+      "bestScore": 0.0422475534111831,
       "bestStrength": 0.75,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-18T22:25:00.000Z",
       "cards": [
         {
@@ -12209,10 +12838,10 @@
       "displayNameEn": "Eevee ex & Milotic ex & Chien-Pao ex & Vaporeon ex Deck",
       "winRate": 75,
       "totalGames": 8,
-      "bestScore": 0.042546126408175226,
+      "bestScore": 0.0422475534111831,
       "bestStrength": 0.75,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -12391,10 +13020,10 @@
       "displayNameEn": "Mega Tyranitar ex Deck",
       "winRate": 71.4,
       "totalGames": 7,
-      "bestScore": 0.042546126408175226,
+      "bestScore": 0.0422475534111831,
       "bestStrength": 0.75,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-15T18:30:00.000Z",
       "cards": [
         {
@@ -12573,10 +13202,10 @@
       "displayNameEn": "Mega Sableye ex Deck",
       "winRate": 35.7,
       "totalGames": 14,
-      "bestScore": 0.04210974434526139,
+      "bestScore": 0.04181423371637084,
       "bestStrength": 0.42857142857142855,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.0029623360135421074,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.002926421404682274,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -12734,10 +13363,10 @@
       "displayNameEn": "Weavile ex Deck",
       "winRate": 80,
       "totalGames": 5,
-      "bestScore": 0.040520120388738305,
+      "bestScore": 0.04023576515350771,
       "bestStrength": 0.7142857142857143,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T22:25:00.000Z",
       "cards": [
         {
@@ -12894,10 +13523,10 @@
       "displayNameEn": "Mega Lucario ex Deck",
       "winRate": 71.4,
       "totalGames": 7,
-      "bestScore": 0.040520120388738305,
+      "bestScore": 0.04023576515350771,
       "bestStrength": 0.7142857142857143,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -13054,10 +13683,10 @@
       "displayNameEn": "Ursaluna Deck",
       "winRate": 66.7,
       "totalGames": 6,
-      "bestScore": 0.040520120388738305,
+      "bestScore": 0.04023576515350771,
       "bestStrength": 0.7142857142857143,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-12T23:00:00.000Z",
       "cards": [
         {
@@ -13212,10 +13841,10 @@
       "displayNameEn": "Mega Kangaskhan ex Deck",
       "winRate": 37.5,
       "totalGames": 8,
-      "bestScore": 0.040112872661921,
+      "bestScore": 0.039831375340784576,
       "bestStrength": 0.5,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -13376,186 +14005,15 @@
       "energyTypes": []
     },
     {
-      "name": "machamp-ex-a1-machamp-c2",
-      "displayNameKo": "괴력몬 ex 덱",
-      "displayNameEn": "Machamp ex Deck",
-      "winRate": 66.7,
-      "totalGames": 6,
-      "bestScore": 0.03781877902948909,
-      "bestStrength": 0.6666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
-      "firstSeenAt": "2026-12-18T22:25:00.000Z",
-      "cards": [
-        {
-          "count": 1,
-          "id": "a1-146",
-          "name": "Machamp ex",
-          "koName": "괴력몬 ex",
-          "enName": "Machamp ex",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/146.webp",
-          "numericId": 1146,
-          "expansion": "최강의 유전자",
-          "hp": 180
-        },
-        {
-          "count": 1,
-          "id": "a1-225",
-          "name": "Sabrina",
-          "koName": "초련",
-          "enName": "Sabrina",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/225.webp",
-          "numericId": 1223,
-          "expansion": "최강의 유전자",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "a2-150",
-          "name": "Cyrus",
-          "koName": "태홍",
-          "enName": "Cyrus",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
-          "numericId": 3150,
-          "expansion": "시공의 격투",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b1-225",
-          "name": "Copycat",
-          "koName": "흉내내기 아가씨",
-          "enName": "Copycat",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
-          "numericId": 11223,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b3-147",
-          "name": "Field Blower",
-          "koName": "필드블로어",
-          "enName": "Field Blower",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/147.webp",
-          "numericId": 16147,
-          "expansion": "파동 비트",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "c1-127",
-          "name": "Serena's Choice",
-          "koName": "세레나의 선택",
-          "enName": "Serena's Choice",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
-          "numericId": 20127,
-          "expansion": "듀얼 퓨전",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "c2-052",
-          "name": "Machamp",
-          "koName": "괴력몬",
-          "enName": "Machamp",
-          "image": "/cards-en/c2/052.webp",
-          "numericId": 21052,
-          "expansion": "은빛 바다의 전설",
-          "hp": 150
-        },
-        {
-          "count": 1,
-          "id": "p-a-005",
-          "name": "Poké Ball",
-          "koName": "몬스터볼",
-          "enName": "Poké Ball",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
-          "numericId": 900005,
-          "expansion": "프로모",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "b1-219",
-          "name": "Heavy Helmet",
-          "koName": "헤비멧",
-          "enName": "Heavy Helmet",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/219.webp",
-          "numericId": 11217,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "b2b-066",
-          "name": "Maintenance",
-          "koName": "메인터넌스",
-          "enName": "Maintenance",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2b/066.webp",
-          "numericId": 15066,
-          "expansion": "샤이닝 메가",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "b2b-069",
-          "name": "Hiking Trail",
-          "koName": "하이킹 코스",
-          "enName": "Hiking Trail",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2b/069.webp",
-          "numericId": 15069,
-          "expansion": "샤이닝 메가",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "c2-050",
-          "name": "Machop",
-          "koName": "알통몬",
-          "enName": "Machop",
-          "image": "/cards-en/c2/050.webp",
-          "numericId": 21050,
-          "expansion": "은빛 바다의 전설",
-          "hp": 70
-        },
-        {
-          "count": 2,
-          "id": "c2-051",
-          "name": "Machoke",
-          "koName": "근육몬",
-          "enName": "Machoke",
-          "image": "/cards-en/c2/051.webp",
-          "numericId": 21051,
-          "expansion": "은빛 바다의 전설",
-          "hp": 100
-        },
-        {
-          "count": 2,
-          "id": "p-a-007",
-          "name": "Professor's Research",
-          "koName": "박사의 연구",
-          "enName": "Professor's Research",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
-          "numericId": 900007,
-          "expansion": "프로모",
-          "hp": null
-        }
-      ],
-      "energyTypes": [
-        "격투"
-      ]
-    },
-    {
       "name": "piplup-ex-c2-blastoise-c1",
       "displayNameKo": "팽도리 ex & 루기아 ex 덱",
       "displayNameEn": "Piplup ex & Lugia ex Deck",
       "winRate": 62.5,
       "totalGames": 8,
-      "bestScore": 0.03781877902948909,
+      "bestScore": 0.037553380809940536,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0019043588658484976,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0018812709030100335,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -13712,10 +14170,10 @@
       "displayNameEn": "Suicune ex & Lugia ex Deck",
       "winRate": 62.5,
       "totalGames": 8,
-      "bestScore": 0.03781877902948909,
+      "bestScore": 0.037553380809940536,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0019043588658484976,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0018812709030100335,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -13894,10 +14352,10 @@
       "displayNameEn": "Sylveon ex & Mega Altaria ex Deck",
       "winRate": 62.5,
       "totalGames": 8,
-      "bestScore": 0.03781877902948909,
+      "bestScore": 0.037553380809940536,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0019043588658484976,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0018812709030100335,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -14131,10 +14589,10 @@
       "displayNameEn": "Mega Sceptile ex Deck",
       "winRate": 66.7,
       "totalGames": 9,
-      "bestScore": 0.03781877902948909,
+      "bestScore": 0.037553380809940536,
       "bestStrength": 0.6666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0019043588658484976,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0018812709030100335,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -14368,10 +14826,10 @@
       "displayNameEn": "Mega Sceptile ex Deck",
       "winRate": 45.5,
       "totalGames": 11,
-      "bestScore": 0.03646624787447363,
+      "bestScore": 0.03621034121889507,
       "bestStrength": 0.45454545454545453,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0023275497249259417,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.00229933110367893,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -14550,10 +15008,10 @@
       "displayNameEn": "Dialga ex Deck",
       "winRate": 71.4,
       "totalGames": 7,
-      "bestScore": 0.035455105340146016,
+      "bestScore": 0.03520629450931925,
       "bestStrength": 0.625,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-18T22:25:00.000Z",
       "cards": [
         {
@@ -14721,10 +15179,10 @@
       "displayNameEn": "Suicune ex & Lugia ex Deck",
       "winRate": 62.5,
       "totalGames": 8,
-      "bestScore": 0.035455105340146016,
+      "bestScore": 0.03520629450931925,
       "bestStrength": 0.625,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -14859,10 +15317,10 @@
       "displayNameEn": "Mega Tyranitar ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.035455105340146016,
+      "bestScore": 0.03520629450931925,
       "bestStrength": 0.625,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-15T18:30:00.000Z",
       "cards": [
         {
@@ -15041,10 +15499,10 @@
       "displayNameEn": "Mega Altaria ex Deck",
       "winRate": 71.4,
       "totalGames": 7,
-      "bestScore": 0.035455105340146016,
+      "bestScore": 0.03520629450931925,
       "bestStrength": 0.625,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -15278,10 +15736,10 @@
       "displayNameEn": "Sylveon ex & Eevee ex & Espeon ex & Mega Altaria ex & Indeedee ex Deck",
       "winRate": 62.5,
       "totalGames": 8,
-      "bestScore": 0.035455105340146016,
+      "bestScore": 0.03520629450931925,
       "bestStrength": 0.625,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -15515,10 +15973,10 @@
       "displayNameEn": "Entei ex & Mega Blaziken ex & Fuecoco ex Deck",
       "winRate": 62.5,
       "totalGames": 8,
-      "bestScore": 0.035455105340146016,
+      "bestScore": 0.03520629450931925,
       "bestStrength": 0.625,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -15752,10 +16210,10 @@
       "displayNameEn": "Machamp ex Deck",
       "winRate": 42.9,
       "totalGames": 7,
-      "bestScore": 0.03438246228164656,
+      "bestScore": 0.03414117886352963,
       "bestStrength": 0.42857142857142855,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T00:30:00.000Z",
       "cards": [
         {
@@ -15890,10 +16348,10 @@
       "displayNameEn": "Iron Boulder Deck",
       "winRate": 42.9,
       "totalGames": 7,
-      "bestScore": 0.03438246228164656,
+      "bestScore": 0.03414117886352963,
       "bestStrength": 0.42857142857142855,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -16050,10 +16508,10 @@
       "displayNameEn": "Pikachu ex Deck",
       "winRate": 41.7,
       "totalGames": 12,
-      "bestScore": 0.03342739388493417,
+      "bestScore": 0.03319281278398715,
       "bestStrength": 0.4166666666666667,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0025391451544646637,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002508361204013378,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -16199,10 +16657,10 @@
       "displayNameEn": "Mega Altaria ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -16370,10 +16828,10 @@
       "displayNameEn": "Flygon ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -16509,10 +16967,10 @@
       "displayNameEn": "Entei ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -16669,10 +17127,10 @@
       "displayNameEn": "Entei ex & Charizard ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -16829,10 +17287,10 @@
       "displayNameEn": "Mega Gallade ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -17000,10 +17458,10 @@
       "displayNameEn": "Mega Sableye ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -17149,10 +17607,10 @@
       "displayNameEn": "Aerodactyl ex & Mega Lucario ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -17386,10 +17844,10 @@
       "displayNameEn": "Entei ex & Mega Charizard X ex & Fuecoco ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -17623,10 +18081,10 @@
       "displayNameEn": "Entei ex & Mega Charizard X ex Deck",
       "winRate": 57.1,
       "totalGames": 7,
-      "bestScore": 0.03241609631099064,
+      "bestScore": 0.03218861212280617,
       "bestStrength": 0.5714285714285714,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -17783,10 +18241,10 @@
       "displayNameEn": "Mega Mewtwo X ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.0320902981295368,
+      "bestScore": 0.031865100272627664,
       "bestStrength": 0.4,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -17949,15 +18407,197 @@
       ]
     },
     {
+      "name": "gallade-ex-a2",
+      "displayNameKo": "엘레이드 ex 덱",
+      "displayNameEn": "Gallade ex Deck",
+      "winRate": 40,
+      "totalGames": 5,
+      "bestScore": 0.0281650356074554,
+      "bestStrength": 0.5,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a1-154",
+          "name": "Hitmonlee",
+          "koName": "시라소몬",
+          "enName": "Hitmonlee",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/154.webp",
+          "numericId": 1154,
+          "expansion": "최강의 유전자",
+          "hp": 80
+        },
+        {
+          "count": 1,
+          "id": "a1a-068",
+          "name": "Leaf",
+          "koName": "리프",
+          "enName": "Leaf",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1a/068.webp",
+          "numericId": 2068,
+          "expansion": "환상이 있는 섬",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a2-069",
+          "name": "Kirlia",
+          "koName": "킬리아",
+          "enName": "Kirlia",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/069.webp",
+          "numericId": 3069,
+          "expansion": "시공의 격투",
+          "hp": 80
+        },
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a2a-036",
+          "name": "Sudowoodo",
+          "koName": "꼬지모",
+          "enName": "Sudowoodo",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2a/036.webp",
+          "numericId": 4036,
+          "expansion": "초극의 빛",
+          "hp": 80
+        },
+        {
+          "count": 1,
+          "id": "b3-147",
+          "name": "Field Blower",
+          "koName": "필드블로어",
+          "enName": "Field Blower",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/147.webp",
+          "numericId": 16147,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3-149",
+          "name": "Korrina",
+          "koName": "코르니",
+          "enName": "Korrina",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/149.webp",
+          "numericId": 16149,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3-154",
+          "name": "Arena of Antiquity",
+          "koName": "옛 투기장",
+          "enName": "Arena of Antiquity",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/154.webp",
+          "numericId": 16154,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3a-071",
+          "name": "Juliana",
+          "koName": "푸름",
+          "enName": "Juliana",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3a/071.webp",
+          "numericId": 17071,
+          "expansion": "진격 패러독스",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a2-068",
+          "name": "Ralts",
+          "koName": "랄토스",
+          "enName": "Ralts",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/068.webp",
+          "numericId": 3068,
+          "expansion": "시공의 격투",
+          "hp": 60
+        },
+        {
+          "count": 2,
+          "id": "a2-095",
+          "name": "Gallade ex",
+          "koName": "엘레이드 ex",
+          "enName": "Gallade ex",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/095.webp",
+          "numericId": 3095,
+          "expansion": "시공의 격투",
+          "hp": 170
+        },
+        {
+          "count": 2,
+          "id": "a3-144",
+          "name": "Rare Candy",
+          "koName": "이상한사탕",
+          "enName": "Rare Candy",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
+          "numericId": 6144,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "격투"
+      ]
+    },
+    {
       "name": "pikachu-ex-c1-galvantula-a3b",
       "displayNameKo": "피카츄 ex 덱",
       "displayNameEn": "Pikachu ex Deck",
       "winRate": 50,
       "totalGames": 4,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -18092,10 +18732,10 @@
       "displayNameEn": "Mega Blaziken ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -18263,10 +18903,10 @@
       "displayNameEn": "Chien-Pao ex & Piplup ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -18423,10 +19063,10 @@
       "displayNameEn": "Giratina ex & Indeedee ex & Mega Diancie ex Deck",
       "winRate": 42.9,
       "totalGames": 7,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-15T18:30:00.000Z",
       "cards": [
         {
@@ -18583,10 +19223,10 @@
       "displayNameEn": "Giratina ex Deck",
       "winRate": 66.7,
       "totalGames": 3,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-12T23:00:00.000Z",
       "cards": [
         {
@@ -18733,10 +19373,10 @@
       "displayNameEn": "Mega Audino ex & Mega Mewtwo X ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -18970,10 +19610,10 @@
       "displayNameEn": "Dragonite ex & Mega Dragonite ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -19208,10 +19848,10 @@
       "displayNameEn": "Decidueye ex & Meowscarada ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -19445,10 +20085,10 @@
       "displayNameEn": "Mega Skarmory ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -19682,10 +20322,10 @@
       "displayNameEn": "Mega Absol ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -19920,10 +20560,10 @@
       "displayNameEn": "Giratina ex & Espeon ex & Mega Altaria ex & Indeedee ex & Mega Mewtwo Y ex Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -20157,10 +20797,10 @@
       "displayNameEn": "Giratina ex & Lunala ex & Mega Diancie ex & Mega Mewtwo X ex & Mew ex Deck",
       "winRate": 50,
       "totalGames": 4,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -20394,10 +21034,10 @@
       "displayNameEn": "Gengar Deck",
       "winRate": 50,
       "totalGames": 6,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -20554,10 +21194,10 @@
       "displayNameEn": "Chien-Pao ex Deck",
       "winRate": 50,
       "totalGames": 4,
-      "bestScore": 0.028364084272116816,
+      "bestScore": 0.0281650356074554,
       "bestStrength": 0.5,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -20692,10 +21332,10 @@
       "displayNameEn": "Mega Delphox ex Deck",
       "winRate": 18.8,
       "totalGames": 16,
-      "bestScore": 0.028073162896840927,
+      "bestScore": 0.02787615581091389,
       "bestStrength": 0.2857142857142857,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.0033855268726195515,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.0033444816053511705,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -20858,197 +21498,15 @@
       ]
     },
     {
-      "name": "golduck-b3a-xatu-c2",
-      "displayNameKo": "야도킹 덱",
-      "displayNameEn": "Slowking Deck",
-      "winRate": 33.3,
-      "totalGames": 9,
-      "bestScore": 0.026741915107947326,
-      "bestStrength": 0.3333333333333333,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0019043588658484976,
-      "firstSeenAt": "2026-12-18T00:30:00.000Z",
-      "cards": [
-        {
-          "count": 1,
-          "id": "a1-225",
-          "name": "Sabrina",
-          "koName": "초련",
-          "enName": "Sabrina",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/225.webp",
-          "numericId": 1223,
-          "expansion": "최강의 유전자",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "a2-150",
-          "name": "Cyrus",
-          "koName": "태홍",
-          "enName": "Cyrus",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
-          "numericId": 3150,
-          "expansion": "시공의 격투",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "a4-074",
-          "name": "Slowking",
-          "koName": "야도킹",
-          "enName": "Slowking",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/074.webp",
-          "numericId": 9074,
-          "expansion": "하늘과 바다의 인도",
-          "hp": 110
-        },
-        {
-          "count": 1,
-          "id": "a4-081",
-          "name": "Natu",
-          "koName": "네이티",
-          "enName": "Natu",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/081.webp",
-          "numericId": 9081,
-          "expansion": "하늘과 바다의 인도",
-          "hp": 50
-        },
-        {
-          "count": 1,
-          "id": "b1-225",
-          "name": "Copycat",
-          "koName": "흉내내기 아가씨",
-          "enName": "Copycat",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
-          "numericId": 11223,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b2-150",
-          "name": "Sightseer",
-          "koName": "관광객",
-          "enName": "Sightseer",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/150.webp",
-          "numericId": 13150,
-          "expansion": "몽환퍼레이드",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b2-153",
-          "name": "Training Area",
-          "koName": "트레이닝 에리어",
-          "enName": "Training Area",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/153.webp",
-          "numericId": 13153,
-          "expansion": "몽환퍼레이드",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b3b-026",
-          "name": "Slowpoke",
-          "koName": "야돈",
-          "enName": "Slowpoke",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3b/026.webp",
-          "numericId": 18026,
-          "expansion": "미라클 데이즈",
-          "hp": 70
-        },
-        {
-          "count": 1,
-          "id": "c1-127",
-          "name": "Serena's Choice",
-          "koName": "세레나의 선택",
-          "enName": "Serena's Choice",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
-          "numericId": 20127,
-          "expansion": "듀얼 퓨전",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "c2-043",
-          "name": "Xatu",
-          "koName": "네이티오",
-          "enName": "Xatu",
-          "image": "/cards-en/c2/043.webp",
-          "numericId": 21043,
-          "expansion": "은빛 바다의 전설",
-          "hp": 80
-        },
-        {
-          "count": 2,
-          "id": "a1-057",
-          "name": "Psyduck",
-          "koName": "고라파덕",
-          "enName": "Psyduck",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/057.webp",
-          "numericId": 1057,
-          "expansion": "최강의 유전자",
-          "hp": 60
-        },
-        {
-          "count": 2,
-          "id": "b3a-007",
-          "name": "Golduck",
-          "koName": "골덕",
-          "enName": "Golduck",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3a/007.webp",
-          "numericId": 17007,
-          "expansion": "진격 패러독스",
-          "hp": 90
-        },
-        {
-          "count": 2,
-          "id": "b4-150",
-          "name": "Psychic",
-          "koName": "초능력자",
-          "enName": "Psychic",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/150.webp",
-          "numericId": 19150,
-          "expansion": "천공의 지배자",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "p-a-005",
-          "name": "Poké Ball",
-          "koName": "몬스터볼",
-          "enName": "Poké Ball",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
-          "numericId": 900005,
-          "expansion": "프로모",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "p-a-007",
-          "name": "Professor's Research",
-          "koName": "박사의 연구",
-          "enName": "Professor's Research",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
-          "numericId": 900007,
-          "expansion": "프로모",
-          "hp": null
-        }
-      ],
-      "energyTypes": [
-        "초"
-      ]
-    },
-    {
       "name": "mega-sceptile-ex-b3-greninja-a1",
       "displayNameKo": "메가나무킹 ex 덱",
       "displayNameEn": "Mega Sceptile ex Deck",
       "winRate": 30,
       "totalGames": 10,
-      "bestScore": 0.026741915107947326,
+      "bestScore": 0.026554250227189713,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0021159542953872196,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0020903010033444815,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -21228,10 +21686,10 @@
       "displayNameEn": "Koraidon ex Deck",
       "winRate": 33.3,
       "totalGames": 12,
-      "bestScore": 0.026741915107947326,
+      "bestScore": 0.026554250227189713,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0025391451544646637,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002508361204013378,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -21377,10 +21835,10 @@
       "displayNameEn": "Indeedee ex & Teal Mask Ogerpon ex & Dedenne ex & Pikachu ex Deck",
       "winRate": 36.4,
       "totalGames": 11,
-      "bestScore": 0.026741915107947326,
+      "bestScore": 0.026554250227189713,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0025391451544646637,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.002508361204013378,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -21616,10 +22074,10 @@
       "displayNameEn": "Pikachu ex & Indeedee ex & Teal Mask Ogerpon ex & Dedenne ex Deck",
       "winRate": 37.5,
       "totalGames": 8,
-      "bestScore": 0.026741915107947326,
+      "bestScore": 0.026554250227189713,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0019043588658484976,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0018812709030100335,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -21850,15 +22308,197 @@
       ]
     },
     {
+      "name": "golduck-b3a-xatu-c2",
+      "displayNameKo": "야도킹 덱",
+      "displayNameEn": "Slowking Deck",
+      "winRate": 25,
+      "totalGames": 12,
+      "bestScore": 0.024391636334549657,
+      "bestStrength": 0.25,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.002508361204013378,
+      "firstSeenAt": "2026-12-18T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a1-225",
+          "name": "Sabrina",
+          "koName": "초련",
+          "enName": "Sabrina",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/225.webp",
+          "numericId": 1223,
+          "expansion": "최강의 유전자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a4-074",
+          "name": "Slowking",
+          "koName": "야도킹",
+          "enName": "Slowking",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/074.webp",
+          "numericId": 9074,
+          "expansion": "하늘과 바다의 인도",
+          "hp": 110
+        },
+        {
+          "count": 1,
+          "id": "a4-081",
+          "name": "Natu",
+          "koName": "네이티",
+          "enName": "Natu",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/081.webp",
+          "numericId": 9081,
+          "expansion": "하늘과 바다의 인도",
+          "hp": 50
+        },
+        {
+          "count": 1,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b2-150",
+          "name": "Sightseer",
+          "koName": "관광객",
+          "enName": "Sightseer",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/150.webp",
+          "numericId": 13150,
+          "expansion": "몽환퍼레이드",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b2-153",
+          "name": "Training Area",
+          "koName": "트레이닝 에리어",
+          "enName": "Training Area",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/153.webp",
+          "numericId": 13153,
+          "expansion": "몽환퍼레이드",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3b-026",
+          "name": "Slowpoke",
+          "koName": "야돈",
+          "enName": "Slowpoke",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3b/026.webp",
+          "numericId": 18026,
+          "expansion": "미라클 데이즈",
+          "hp": 70
+        },
+        {
+          "count": 1,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c2-043",
+          "name": "Xatu",
+          "koName": "네이티오",
+          "enName": "Xatu",
+          "image": "/cards-en/c2/043.webp",
+          "numericId": 21043,
+          "expansion": "은빛 바다의 전설",
+          "hp": 80
+        },
+        {
+          "count": 2,
+          "id": "a1-057",
+          "name": "Psyduck",
+          "koName": "고라파덕",
+          "enName": "Psyduck",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/057.webp",
+          "numericId": 1057,
+          "expansion": "최강의 유전자",
+          "hp": 60
+        },
+        {
+          "count": 2,
+          "id": "b3a-007",
+          "name": "Golduck",
+          "koName": "골덕",
+          "enName": "Golduck",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3a/007.webp",
+          "numericId": 17007,
+          "expansion": "진격 패러독스",
+          "hp": 90
+        },
+        {
+          "count": 2,
+          "id": "b4-150",
+          "name": "Psychic",
+          "koName": "초능력자",
+          "enName": "Psychic",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/150.webp",
+          "numericId": 19150,
+          "expansion": "천공의 지배자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "초"
+      ]
+    },
+    {
       "name": "hoopa-ex-b4-venomoth-c2",
       "displayNameKo": "후파 ex & 다크라이 ex 덱",
       "displayNameEn": "Hoopa ex & Darkrai ex Deck",
       "winRate": 10,
       "totalGames": 10,
-      "bestScore": 0.02456401753473581,
+      "bestScore": 0.024391636334549657,
       "bestStrength": 0.25,
-      "popularity": 0.0035460992907801418,
-      "percentOfGames": 0.0021159542953872196,
+      "popularity": 0.0034965034965034965,
+      "percentOfGames": 0.0020903010033444815,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -22015,10 +22655,10 @@
       "displayNameEn": "Skarmory ex Deck",
       "winRate": 42.9,
       "totalGames": 7,
-      "bestScore": 0.024312072233242984,
+      "bestScore": 0.024141459092104627,
       "bestStrength": 0.42857142857142855,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -22197,10 +22837,10 @@
       "displayNameEn": "Jolteon ex Deck",
       "winRate": 42.9,
       "totalGames": 7,
-      "bestScore": 0.024312072233242984,
+      "bestScore": 0.024141459092104627,
       "bestStrength": 0.42857142857142855,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -22368,10 +23008,10 @@
       "displayNameEn": "Piplup ex & Mega Blastoise ex & Chien-Pao ex Deck",
       "winRate": 42.9,
       "totalGames": 7,
-      "bestScore": 0.024312072233242984,
+      "bestScore": 0.024141459092104627,
       "bestStrength": 0.42857142857142855,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -22528,10 +23168,10 @@
       "displayNameEn": "Indeedee ex & Mega Metagross ex Deck",
       "winRate": 42.9,
       "totalGames": 7,
-      "bestScore": 0.024312072233242984,
+      "bestScore": 0.024141459092104627,
       "bestStrength": 0.42857142857142855,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -22673,15 +23313,186 @@
       ]
     },
     {
+      "name": "kingambit-c2-mantyke-a4a",
+      "displayNameKo": "대도각참 덱",
+      "displayNameEn": "Kingambit Deck",
+      "winRate": 25,
+      "totalGames": 4,
+      "bestScore": 0.022532028485964323,
+      "bestStrength": 0.4,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-226",
+          "name": "Lisia",
+          "koName": "루티아",
+          "enName": "Lisia",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/226.webp",
+          "numericId": 11224,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3-115",
+          "name": "Bombirdier",
+          "koName": "떨구새",
+          "enName": "Bombirdier",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/115.webp",
+          "numericId": 16115,
+          "expansion": "파동 비트",
+          "hp": 70
+        },
+        {
+          "count": 1,
+          "id": "b3a-042",
+          "name": "Bisharp",
+          "koName": "절각참",
+          "enName": "Bisharp",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3a/042.webp",
+          "numericId": 17042,
+          "expansion": "진격 패러독스",
+          "hp": 80
+        },
+        {
+          "count": 1,
+          "id": "b4-148",
+          "name": "Deceptive Needle",
+          "koName": "속임수바늘",
+          "enName": "Deceptive Needle",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/148.webp",
+          "numericId": 19148,
+          "expansion": "천공의 지배자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b4-153",
+          "name": "Wally",
+          "koName": "민진",
+          "enName": "Wally",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/153.webp",
+          "numericId": 19153,
+          "expansion": "천공의 지배자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a3-144",
+          "name": "Rare Candy",
+          "koName": "이상한사탕",
+          "enName": "Rare Candy",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
+          "numericId": 6144,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a4a-023",
+          "name": "Mantyke",
+          "koName": "타만타",
+          "enName": "Mantyke",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4a/023.webp",
+          "numericId": 10023,
+          "expansion": "미지의 수역",
+          "hp": 30
+        },
+        {
+          "count": 2,
+          "id": "b3a-041",
+          "name": "Pawniard",
+          "koName": "자망칼",
+          "enName": "Pawniard",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3a/041.webp",
+          "numericId": 17041,
+          "expansion": "진격 패러독스",
+          "hp": 50
+        },
+        {
+          "count": 2,
+          "id": "c2-066",
+          "name": "Kingambit",
+          "koName": "대도각참",
+          "enName": "Kingambit",
+          "image": "/cards-en/c2/066.webp",
+          "numericId": 21066,
+          "expansion": "은빛 바다의 전설",
+          "hp": 150
+        },
+        {
+          "count": 2,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "악"
+      ]
+    },
+    {
       "name": "giratina-ex-a2b-togekiss-c2",
       "displayNameKo": "기라티나 ex & 따라큐 ex 덱",
       "displayNameEn": "Giratina ex & Mimikyu ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -22822,164 +23633,15 @@
       ]
     },
     {
-      "name": "gengar-ex-a1-carbink-b3b",
-      "displayNameKo": "팬텀 ex 덱",
-      "displayNameEn": "Gengar ex Deck",
-      "winRate": 40,
-      "totalGames": 5,
-      "bestScore": 0.022691267417693454,
-      "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
-      "firstSeenAt": "2026-12-18T22:25:00.000Z",
-      "cards": [
-        {
-          "count": 1,
-          "id": "a1-225",
-          "name": "Sabrina",
-          "koName": "초련",
-          "enName": "Sabrina",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/225.webp",
-          "numericId": 1223,
-          "expansion": "최강의 유전자",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b1-225",
-          "name": "Copycat",
-          "koName": "흉내내기 아가씨",
-          "enName": "Copycat",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
-          "numericId": 11223,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 1,
-          "id": "b4-078",
-          "name": "Oricorio",
-          "koName": "춤추새",
-          "enName": "Oricorio",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/078.webp",
-          "numericId": 19078,
-          "expansion": "천공의 지배자",
-          "hp": 80
-        },
-        {
-          "count": 1,
-          "id": "p-a-005",
-          "name": "Poké Ball",
-          "koName": "몬스터볼",
-          "enName": "Poké Ball",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
-          "numericId": 900005,
-          "expansion": "프로모",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "a1-123",
-          "name": "Gengar ex",
-          "koName": "팬텀 ex",
-          "enName": "Gengar ex",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/123.webp",
-          "numericId": 1123,
-          "expansion": "최강의 유전자",
-          "hp": 170
-        },
-        {
-          "count": 2,
-          "id": "a2a-031",
-          "name": "Gastly",
-          "koName": "고오스",
-          "enName": "Gastly",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2a/031.webp",
-          "numericId": 4031,
-          "expansion": "초극의 빛",
-          "hp": 50
-        },
-        {
-          "count": 2,
-          "id": "a3-144",
-          "name": "Rare Candy",
-          "koName": "이상한사탕",
-          "enName": "Rare Candy",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
-          "numericId": 6144,
-          "expansion": "쌍천의 수호자",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "b1-226",
-          "name": "Lisia",
-          "koName": "루티아",
-          "enName": "Lisia",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/226.webp",
-          "numericId": 11224,
-          "expansion": "메가라이징",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "b2-155",
-          "name": "Peculiar Plaza",
-          "koName": "이상한 광장",
-          "enName": "Peculiar Plaza",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/155.webp",
-          "numericId": 13155,
-          "expansion": "몽환퍼레이드",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "b3b-031",
-          "name": "Carbink",
-          "koName": "멜리시",
-          "enName": "Carbink",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3b/031.webp",
-          "numericId": 18031,
-          "expansion": "미라클 데이즈",
-          "hp": 50
-        },
-        {
-          "count": 2,
-          "id": "c1-127",
-          "name": "Serena's Choice",
-          "koName": "세레나의 선택",
-          "enName": "Serena's Choice",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
-          "numericId": 20127,
-          "expansion": "듀얼 퓨전",
-          "hp": null
-        },
-        {
-          "count": 2,
-          "id": "p-a-007",
-          "name": "Professor's Research",
-          "koName": "박사의 연구",
-          "enName": "Professor's Research",
-          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
-          "numericId": 900007,
-          "expansion": "프로모",
-          "hp": null
-        }
-      ],
-      "energyTypes": [
-        "초"
-      ]
-    },
-    {
       "name": "lugia-ex-c2-dialga-ex-a2",
       "displayNameKo": "디아루가 ex & 루기아 ex 덱",
       "displayNameEn": "Dialga ex & Lugia ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T22:25:00.000Z",
       "cards": [
         {
@@ -23169,10 +23831,10 @@
       "displayNameEn": "Lugia ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -23329,10 +23991,10 @@
       "displayNameEn": "Ho-Oh ex & Lugia ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -23511,10 +24173,10 @@
       "displayNameEn": "Mega Mewtwo X ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -23649,10 +24311,10 @@
       "displayNameEn": "Mega Mewtwo X ex & Mew ex & Mega Mewtwo Y ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -23831,10 +24493,10 @@
       "displayNameEn": "Mega Blaziken ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -24003,10 +24665,10 @@
       "displayNameEn": "Gengar ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T00:30:00.000Z",
       "cards": [
         {
@@ -24174,10 +24836,10 @@
       "displayNameEn": "Alolan Raichu Deck",
       "winRate": 50,
       "totalGames": 4,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T00:30:00.000Z",
       "cards": [
         {
@@ -24345,10 +25007,10 @@
       "displayNameEn": "Mega Kangaskhan ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -24516,10 +25178,10 @@
       "displayNameEn": "Mega Altaria ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -24676,10 +25338,10 @@
       "displayNameEn": "Entei ex & Mega Delphox ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -24847,10 +25509,10 @@
       "displayNameEn": "Darkrai ex & Mega Sableye ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T23:00:00.000Z",
       "cards": [
         {
@@ -25019,10 +25681,10 @@
       "displayNameEn": "Darkrai ex & Mega Sableye ex & Hoopa ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -25256,10 +25918,10 @@
       "displayNameEn": "Eevee ex & Jolteon ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -25493,10 +26155,10 @@
       "displayNameEn": "Exeggutor ex & Celebi ex & Teal Mask Ogerpon ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -25730,10 +26392,10 @@
       "displayNameEn": "Mega Venusaur ex & Teal Mask Ogerpon ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -25967,10 +26629,10 @@
       "displayNameEn": "Mega Lucario ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -26204,10 +26866,10 @@
       "displayNameEn": "Mega Mewtwo X ex & Mew ex & Mega Mewtwo Y ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -26441,10 +27103,10 @@
       "displayNameEn": "Mega Absol ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -26678,10 +27340,10 @@
       "displayNameEn": "Crobat ex & Team Rocket's Weezing ex Deck",
       "winRate": 40,
       "totalGames": 5,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -26915,10 +27577,10 @@
       "displayNameEn": "Mega Dragonite ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.022691267417693454,
+      "bestScore": 0.022532028485964323,
       "bestStrength": 0.4,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -27109,10 +27771,10 @@
       "displayNameEn": "Piplup ex & Chien-Pao ex & Lugia ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.0200564363309605,
+      "bestScore": 0.019915687670392288,
       "bestStrength": 0.25,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -27269,10 +27931,10 @@
       "displayNameEn": "Raikou ex & Mega Eelektross ex Deck",
       "winRate": 12.5,
       "totalGames": 8,
-      "bestScore": 0.0200564363309605,
+      "bestScore": 0.019915687670392288,
       "bestStrength": 0.25,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0019043588658484976,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0018812709030100335,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -27440,10 +28102,10 @@
       "displayNameEn": "Magcargo Deck",
       "winRate": 20,
       "totalGames": 5,
-      "bestScore": 0.0200564363309605,
+      "bestScore": 0.019915687670392288,
       "bestStrength": 0.25,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -27672,15 +28334,176 @@
       ]
     },
     {
+      "name": "dragapult-c2-magby-a4",
+      "displayNameKo": "드래펄트 덱",
+      "displayNameEn": "Dragapult Deck",
+      "winRate": 33.3,
+      "totalGames": 3,
+      "bestScore": 0.018776690404970268,
+      "bestStrength": 0.3333333333333333,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a3-155",
+          "name": "Lillie",
+          "koName": "릴리에",
+          "enName": "Lillie",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/155.webp",
+          "numericId": 6155,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3-147",
+          "name": "Field Blower",
+          "koName": "필드블로어",
+          "enName": "Field Blower",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/147.webp",
+          "numericId": 16147,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b3a-071",
+          "name": "Juliana",
+          "koName": "푸름",
+          "enName": "Juliana",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3a/071.webp",
+          "numericId": 17071,
+          "expansion": "진격 패러독스",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c2-074",
+          "name": "Drakloak",
+          "koName": "드래런치",
+          "enName": "Drakloak",
+          "image": "/cards-en/c2/074.webp",
+          "numericId": 21074,
+          "expansion": "은빛 바다의 전설",
+          "hp": 90
+        },
+        {
+          "count": 1,
+          "id": "p-a-002",
+          "name": "X Speed",
+          "koName": "스피드업",
+          "enName": "X Speed",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/002.webp",
+          "numericId": 900002,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a3-144",
+          "name": "Rare Candy",
+          "koName": "이상한사탕",
+          "enName": "Rare Candy",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
+          "numericId": 6144,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a4-032",
+          "name": "Magby",
+          "koName": "마그비",
+          "enName": "Magby",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/032.webp",
+          "numericId": 9032,
+          "expansion": "하늘과 바다의 인도",
+          "hp": 30
+        },
+        {
+          "count": 2,
+          "id": "b4-155",
+          "name": "Rainbow Cave",
+          "koName": "무지갯빛 동굴",
+          "enName": "Rainbow Cave",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/155.webp",
+          "numericId": 19155,
+          "expansion": "천공의 지배자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "c2-073",
+          "name": "Dreepy",
+          "koName": "드라꼰",
+          "enName": "Dreepy",
+          "image": "/cards-en/c2/073.webp",
+          "numericId": 21073,
+          "expansion": "은빛 바다의 전설",
+          "hp": 60
+        },
+        {
+          "count": 2,
+          "id": "c2-075",
+          "name": "Dragapult",
+          "koName": "드래펄트",
+          "enName": "Dragapult",
+          "image": "/cards-en/c2/075.webp",
+          "numericId": 21075,
+          "expansion": "은빛 바다의 전설",
+          "hp": 150
+        },
+        {
+          "count": 2,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "불",
+        "초"
+      ]
+    },
+    {
       "name": "bellibolt-ex-b2a-zeraora-a3a",
       "displayNameKo": "찌리배리 ex 덱",
       "displayNameEn": "Bellibolt ex Deck",
       "winRate": 33.3,
       "totalGames": 3,
-      "bestScore": 0.018909389514744544,
+      "bestScore": 0.018776690404970268,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -27815,10 +28638,10 @@
       "displayNameEn": "Dragapult Deck",
       "winRate": 33.3,
       "totalGames": 3,
-      "bestScore": 0.018909389514744544,
+      "bestScore": 0.018776690404970268,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -27954,10 +28777,10 @@
       "displayNameEn": "Garchomp ex Deck",
       "winRate": 33.3,
       "totalGames": 3,
-      "bestScore": 0.018909389514744544,
+      "bestScore": 0.018776690404970268,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -28114,10 +28937,10 @@
       "displayNameEn": "Arceus ex Deck",
       "winRate": 33.3,
       "totalGames": 3,
-      "bestScore": 0.018909389514744544,
+      "bestScore": 0.018776690404970268,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -28263,10 +29086,10 @@
       "displayNameEn": "Mega Latios ex Deck",
       "winRate": 33.3,
       "totalGames": 3,
-      "bestScore": 0.018909389514744544,
+      "bestScore": 0.018776690404970268,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -28424,10 +29247,10 @@
       "displayNameEn": "Jumpluff ex Deck",
       "winRate": 33.3,
       "totalGames": 6,
-      "bestScore": 0.018909389514744544,
+      "bestScore": 0.018776690404970268,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -28664,10 +29487,10 @@
       "displayNameEn": "Entei ex & Fuecoco ex Deck",
       "winRate": 33.3,
       "totalGames": 3,
-      "bestScore": 0.018909389514744544,
+      "bestScore": 0.018776690404970268,
       "bestStrength": 0.3333333333333333,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -28901,10 +29724,10 @@
       "displayNameEn": "Teal Mask Ogerpon ex & Meowscarada ex Deck",
       "winRate": 28.6,
       "totalGames": 7,
-      "bestScore": 0.01620804815549532,
+      "bestScore": 0.016094306061403087,
       "bestStrength": 0.2857142857142857,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -29072,10 +29895,10 @@
       "displayNameEn": "Terapagos ex Deck",
       "winRate": 28.6,
       "totalGames": 7,
-      "bestScore": 0.01620804815549532,
+      "bestScore": 0.016094306061403087,
       "bestStrength": 0.2857142857142857,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -29245,10 +30068,10 @@
       "displayNameEn": "Mega Starmie ex & Piplup ex Deck",
       "winRate": 28.6,
       "totalGames": 7,
-      "bestScore": 0.01620804815549532,
+      "bestScore": 0.016094306061403087,
       "bestStrength": 0.2857142857142857,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -29416,10 +30239,10 @@
       "displayNameEn": "Mega Skarmory ex Deck",
       "winRate": 28.6,
       "totalGames": 7,
-      "bestScore": 0.01620804815549532,
+      "bestScore": 0.016094306061403087,
       "bestStrength": 0.2857142857142857,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -29587,10 +30410,10 @@
       "displayNameEn": "Indeedee ex Deck",
       "winRate": 33.3,
       "totalGames": 6,
-      "bestScore": 0.01620804815549532,
+      "bestScore": 0.016094306061403087,
       "bestStrength": 0.2857142857142857,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -29758,10 +30581,10 @@
       "displayNameEn": "Mega Manectric ex & Pikachu ex Deck",
       "winRate": 14.3,
       "totalGames": 7,
-      "bestScore": 0.0160451490647684,
+      "bestScore": 0.015932550136313832,
       "bestStrength": 0.2,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -29995,10 +30818,10 @@
       "displayNameEn": "Piplup ex & Lugia ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -30177,10 +31000,10 @@
       "displayNameEn": "Raikou ex & Team Rocket's Zapdos ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-18T00:30:00.000Z",
       "cards": [
         {
@@ -30315,10 +31138,10 @@
       "displayNameEn": "Mimikyu ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -30475,10 +31298,10 @@
       "displayNameEn": "Pikachu ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -30646,10 +31469,10 @@
       "displayNameEn": "Alolan Raichu Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -30828,10 +31651,10 @@
       "displayNameEn": "Mega Mewtwo X ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-12T23:00:00.000Z",
       "cards": [
         {
@@ -30989,10 +31812,10 @@
       "displayNameEn": "Tapu Koko ex & Miraidon ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -31226,10 +32049,10 @@
       "displayNameEn": "Shuckle ex & Teal Mask Ogerpon ex & Mega Sceptile ex & Vespiquen ex Deck",
       "winRate": 25,
       "totalGames": 4,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -31463,10 +32286,10 @@
       "displayNameEn": "Azumarill Deck",
       "winRate": 0,
       "totalGames": 3,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -31634,10 +32457,10 @@
       "displayNameEn": "Umbreon ex & Mega Absol ex Deck",
       "winRate": 33.3,
       "totalGames": 3,
-      "bestScore": 0.014182042136058408,
+      "bestScore": 0.0140825178037277,
       "bestStrength": 0.25,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -31795,10 +32618,10 @@
       "displayNameEn": "Moltres ex Deck",
       "winRate": 0,
       "totalGames": 4,
-      "bestScore": 0.011345633708846727,
+      "bestScore": 0.011266014242982162,
       "bestStrength": 0.2,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T22:25:00.000Z",
       "cards": [
         {
@@ -31944,10 +32767,10 @@
       "displayNameEn": "Flygon ex Deck",
       "winRate": 20,
       "totalGames": 5,
-      "bestScore": 0.011345633708846727,
+      "bestScore": 0.011266014242982162,
       "bestStrength": 0.2,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -32094,10 +32917,10 @@
       "displayNameEn": "Mega Metagross ex Deck",
       "winRate": 12.5,
       "totalGames": 8,
-      "bestScore": 0.01002821816548025,
+      "bestScore": 0.009957843835196144,
       "bestStrength": 0.125,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0016927634363097758,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0016722408026755853,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -32265,10 +33088,10 @@
       "displayNameEn": "Infernape ex Deck",
       "winRate": 16.7,
       "totalGames": 6,
-      "bestScore": 0.009454694757372272,
+      "bestScore": 0.009388345202485134,
       "bestStrength": 0.16666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -32436,10 +33259,10 @@
       "displayNameEn": "Mega Scizor ex Deck",
       "winRate": 16.7,
       "totalGames": 6,
-      "bestScore": 0.009454694757372272,
+      "bestScore": 0.009388345202485134,
       "bestStrength": 0.16666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -32596,10 +33419,10 @@
       "displayNameEn": "Garchomp Deck",
       "winRate": 16.7,
       "totalGames": 6,
-      "bestScore": 0.009454694757372272,
+      "bestScore": 0.009388345202485134,
       "bestStrength": 0.16666666666666666,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0012695725772323319,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001254180602006689,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -32834,10 +33657,10 @@
       "displayNameEn": "Gengar Deck",
       "winRate": 0,
       "totalGames": 6,
-      "bestScore": 0.00810402407774766,
+      "bestScore": 0.008047153030701543,
       "bestStrength": 0.14285714285714285,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -32994,10 +33817,10 @@
       "displayNameEn": "Piplup ex & Lugia ex Deck",
       "winRate": 14.3,
       "totalGames": 7,
-      "bestScore": 0.00810402407774766,
+      "bestScore": 0.008047153030701543,
       "bestStrength": 0.14285714285714285,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -33154,10 +33977,10 @@
       "displayNameEn": "Lugia ex Deck",
       "winRate": 0,
       "totalGames": 6,
-      "bestScore": 0.00810402407774766,
+      "bestScore": 0.008047153030701543,
       "bestStrength": 0.14285714285714285,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -33274,6 +34097,475 @@
       "energyTypes": []
     },
     {
+      "name": "vileplume-a1-shaymin-a2",
+      "displayNameKo": "라플레시아 덱",
+      "displayNameEn": "Vileplume Deck",
+      "winRate": 0,
+      "totalGames": 1,
+      "bestScore": 0,
+      "bestStrength": 0,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a1-225",
+          "name": "Sabrina",
+          "koName": "초련",
+          "enName": "Sabrina",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/225.webp",
+          "numericId": 1223,
+          "expansion": "최강의 유전자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b4-153",
+          "name": "Wally",
+          "koName": "민진",
+          "enName": "Wally",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4/153.webp",
+          "numericId": 19153,
+          "expansion": "천공의 지배자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "p-a-002",
+          "name": "X Speed",
+          "koName": "스피드업",
+          "enName": "X Speed",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/002.webp",
+          "numericId": 900002,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a1-013",
+          "name": "Vileplume",
+          "koName": "라플레시아",
+          "enName": "Vileplume",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a1/013.webp",
+          "numericId": 1013,
+          "expansion": "최강의 유전자",
+          "hp": 140
+        },
+        {
+          "count": 2,
+          "id": "a2-022",
+          "name": "Shaymin",
+          "koName": "쉐이미",
+          "enName": "Shaymin",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/022.webp",
+          "numericId": 3022,
+          "expansion": "시공의 격투",
+          "hp": 60
+        },
+        {
+          "count": 2,
+          "id": "a3-144",
+          "name": "Rare Candy",
+          "koName": "이상한사탕",
+          "enName": "Rare Candy",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
+          "numericId": 6144,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a3-147",
+          "name": "Leaf Cape",
+          "koName": "리프망토",
+          "enName": "Leaf Cape",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/147.webp",
+          "numericId": 6147,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a4-001",
+          "name": "Oddish",
+          "koName": "뚜벅쵸",
+          "enName": "Oddish",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a4/001.webp",
+          "numericId": 9001,
+          "expansion": "하늘과 바다의 인도",
+          "hp": 50
+        },
+        {
+          "count": 2,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b3-153",
+          "name": "Fragrant Forest",
+          "koName": "달콤한 향기의 숲",
+          "enName": "Fragrant Forest",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b3/153.webp",
+          "numericId": 16153,
+          "expansion": "파동 비트",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "풀"
+      ]
+    },
+    {
+      "name": "ditto-b1a",
+      "displayNameKo": "꿈트렁 덱",
+      "displayNameEn": "Orthworm Deck",
+      "winRate": 0,
+      "totalGames": 2,
+      "bestScore": 0,
+      "bestStrength": 0,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "a2-104",
+          "name": "Spiritomb",
+          "koName": "화강돌",
+          "enName": "Spiritomb",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/104.webp",
+          "numericId": 3104,
+          "expansion": "시공의 격투",
+          "hp": 80
+        },
+        {
+          "count": 1,
+          "id": "a2-150",
+          "name": "Cyrus",
+          "koName": "태홍",
+          "enName": "Cyrus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a2/150.webp",
+          "numericId": 3150,
+          "expansion": "시공의 격투",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "a3-151",
+          "name": "Guzma",
+          "koName": "구즈마",
+          "enName": "Guzma",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/151.webp",
+          "numericId": 6151,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b2a-077",
+          "name": "Orthworm",
+          "koName": "꿈트렁",
+          "enName": "Orthworm",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2a/077.webp",
+          "numericId": 14077,
+          "expansion": "팔데아원더",
+          "hp": 100
+        },
+        {
+          "count": 1,
+          "id": "c1-127",
+          "name": "Serena's Choice",
+          "koName": "세레나의 선택",
+          "enName": "Serena's Choice",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/127.webp",
+          "numericId": 20127,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c1-130",
+          "name": "Rising Star",
+          "koName": "호프 트레이너",
+          "enName": "Rising Star",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/130.webp",
+          "numericId": 20130,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "c2-072",
+          "name": "Jirachi",
+          "koName": "지라치",
+          "enName": "Jirachi",
+          "image": "/cards-en/c2/072.webp",
+          "numericId": 21072,
+          "expansion": "은빛 바다의 전설",
+          "hp": 60
+        },
+        {
+          "count": 1,
+          "id": "p-a-001",
+          "name": "Potion",
+          "koName": "상처약",
+          "enName": "Potion",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/001.webp",
+          "numericId": 900001,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b1a-055",
+          "name": "Ditto",
+          "koName": "메타몽",
+          "enName": "Ditto",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/055.webp",
+          "numericId": 12055,
+          "expansion": "홍련 블레이즈",
+          "hp": 60
+        },
+        {
+          "count": 2,
+          "id": "b2-154",
+          "name": "Starting Plains",
+          "koName": "시작의 평원",
+          "enName": "Starting Plains",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/154.webp",
+          "numericId": 13154,
+          "expansion": "몽환퍼레이드",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b4a-068",
+          "name": "Team Rocket's Goo-zooka",
+          "koName": "로켓단의 구즈카",
+          "enName": "Team Rocket's Goo-zooka",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b4a/068.webp",
+          "numericId": 19268,
+          "expansion": "로켓단의 야망",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "c1-123",
+          "name": "Eviolite",
+          "koName": "진화의휘석",
+          "enName": "Eviolite",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/c1/123.webp",
+          "numericId": 20123,
+          "expansion": "듀얼 퓨전",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "강철"
+      ]
+    },
+    {
+      "name": "reuniclus-mismagius-b1a",
+      "displayNameKo": "무우마직 & 란쿨루스 덱",
+      "displayNameEn": "Mismagius & Reuniclus Deck",
+      "winRate": 0,
+      "totalGames": 3,
+      "bestScore": 0,
+      "bestStrength": 0,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
+      "firstSeenAt": "2026-12-20T00:30:00.000Z",
+      "cards": [
+        {
+          "count": 1,
+          "id": "b1-225",
+          "name": "Copycat",
+          "koName": "흉내내기 아가씨",
+          "enName": "Copycat",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/225.webp",
+          "numericId": 11223,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1-226",
+          "name": "Lisia",
+          "koName": "루티아",
+          "enName": "Lisia",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/226.webp",
+          "numericId": 11224,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 1,
+          "id": "b1a-033",
+          "name": "Duosion",
+          "koName": "듀란",
+          "enName": "Duosion",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/033.webp",
+          "numericId": 12033,
+          "expansion": "홍련 블레이즈",
+          "hp": 70
+        },
+        {
+          "count": 1,
+          "id": "p-a-005",
+          "name": "Poké Ball",
+          "koName": "몬스터볼",
+          "enName": "Poké Ball",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/005.webp",
+          "numericId": 900005,
+          "expansion": "프로모",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "a3-144",
+          "name": "Rare Candy",
+          "koName": "이상한사탕",
+          "enName": "Rare Candy",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/a3/144.webp",
+          "numericId": 6144,
+          "expansion": "쌍천의 수호자",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b1-224",
+          "name": "Fantina",
+          "koName": "멜리사",
+          "enName": "Fantina",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1/224.webp",
+          "numericId": 11222,
+          "expansion": "메가라이징",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "b1a-030",
+          "name": "Misdreavus",
+          "koName": "무우마",
+          "enName": "Misdreavus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/030.webp",
+          "numericId": 12030,
+          "expansion": "홍련 블레이즈",
+          "hp": 50
+        },
+        {
+          "count": 2,
+          "id": "b1a-031",
+          "name": "Mismagius",
+          "koName": "무우마직",
+          "enName": "Mismagius",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/031.webp",
+          "numericId": 12031,
+          "expansion": "홍련 블레이즈",
+          "hp": 90
+        },
+        {
+          "count": 2,
+          "id": "b1a-032",
+          "name": "Solosis",
+          "koName": "유니란",
+          "enName": "Solosis",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/032.webp",
+          "numericId": 12032,
+          "expansion": "홍련 블레이즈",
+          "hp": 40
+        },
+        {
+          "count": 2,
+          "id": "b1a-034",
+          "name": "Reuniclus",
+          "koName": "란쿨루스",
+          "enName": "Reuniclus",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b1a/034.webp",
+          "numericId": 12034,
+          "expansion": "홍련 블레이즈",
+          "hp": 90
+        },
+        {
+          "count": 2,
+          "id": "b2-155",
+          "name": "Peculiar Plaza",
+          "koName": "이상한 광장",
+          "enName": "Peculiar Plaza",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/b2/155.webp",
+          "numericId": 13155,
+          "expansion": "몽환퍼레이드",
+          "hp": null
+        },
+        {
+          "count": 2,
+          "id": "p-a-007",
+          "name": "Professor's Research",
+          "koName": "박사의 연구",
+          "enName": "Professor's Research",
+          "image": "https://raw.githubusercontent.com/PocketDecks/pokemon-tcg-pocket-cards/refs/heads/main/images/webp/cards/pa/007.webp",
+          "numericId": 900007,
+          "expansion": "프로모",
+          "hp": null
+        }
+      ],
+      "energyTypes": [
+        "초"
+      ]
+    },
+    {
       "name": "team-rockets-raticate-ex-b4a-jolteon-ex-b1",
       "displayNameKo": "쥬피썬더 ex & 로켓단의 레트라 ex 덱",
       "displayNameEn": "Jolteon ex & Team Rocket's Raticate ex Deck",
@@ -33281,8 +34573,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -33430,8 +34722,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -33590,8 +34882,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-19T01:05:00.000Z",
       "cards": [
         {
@@ -33784,8 +35076,8 @@
       "totalGames": 5,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0010579771476936098,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0010451505016722408,
       "firstSeenAt": "2026-12-18T00:30:00.000Z",
       "cards": [
         {
@@ -33931,8 +35223,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-18T22:25:00.000Z",
       "cards": [
         {
@@ -34091,8 +35383,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -34251,8 +35543,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -34411,8 +35703,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -34571,8 +35863,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -34744,8 +36036,8 @@
       "totalGames": 7,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-18T18:30:00.000Z",
       "cards": [
         {
@@ -34915,8 +36207,8 @@
       "totalGames": 1,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00021159542953872197,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -35064,8 +36356,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-18T14:00:00.000Z",
       "cards": [
         {
@@ -35224,8 +36516,8 @@
       "totalGames": 4,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.002364066193853428,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.002331002331002331,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -35373,8 +36665,8 @@
       "totalGames": 1,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00021159542953872197,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
       "firstSeenAt": "2026-12-18T09:30:00.000Z",
       "cards": [
         {
@@ -35544,8 +36836,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -35694,8 +36986,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -35854,8 +37146,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -36026,8 +37318,8 @@
       "totalGames": 4,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0008463817181548879,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0008361204013377926,
       "firstSeenAt": "2026-12-17T20:30:00.000Z",
       "cards": [
         {
@@ -36175,8 +37467,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-17T10:50:00.000Z",
       "cards": [
         {
@@ -36344,8 +37636,8 @@
       "totalGames": 1,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00021159542953872197,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -36581,8 +37873,8 @@
       "totalGames": 1,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00021159542953872197,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -36818,8 +38110,8 @@
       "totalGames": 1,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00021159542953872197,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -37055,8 +38347,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -37292,8 +38584,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -37529,8 +38821,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -37766,8 +39058,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -38003,8 +39295,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -38240,8 +39532,8 @@
       "totalGames": 3,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0006347862886161659,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0006270903010033445,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -38477,8 +39769,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -38715,8 +40007,8 @@
       "totalGames": 2,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00042319085907744394,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.0004180602006688963,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -38952,8 +40244,8 @@
       "totalGames": 1,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00021159542953872197,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
       "firstSeenAt": "2026-12-12T17:00:00.000Z",
       "cards": [
         {
@@ -39189,8 +40481,8 @@
       "totalGames": 1,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.00021159542953872197,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.00020903010033444816,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
@@ -39349,8 +40641,8 @@
       "totalGames": 7,
       "bestScore": 0,
       "bestStrength": 0,
-      "popularity": 0.001182033096926714,
-      "percentOfGames": 0.0014811680067710537,
+      "popularity": 0.0011655011655011655,
+      "percentOfGames": 0.001463210702341137,
       "firstSeenAt": "2026-12-11T19:00:00.000Z",
       "cards": [
         {
