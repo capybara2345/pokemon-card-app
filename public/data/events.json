@@ -2,7 +2,7 @@
   "source": "ptcgpocket.gg + flibustier/pokemon-tcg-pocket-database + pokemon-zone.com",
   "sourceUrl": "https://ptcgpocket.gg/events/",
   "disclaimer": "Schedule data is collected from unofficial sources (ptcgpocket.gg, community set database) and may change without notice. Not an official Pokémon Company schedule. Estimated schedule used manual or cached entries because Pokemon Zone upcoming could not be fetched.",
-  "updatedAt": "2026-11-04T20:48:32.927Z",
+  "updatedAt": "2026-12-24T10:08:41.720Z",
   "events": [
     {
       "id": "advance-ticket",
@@ -798,6 +798,17 @@
       "url": "https://ptcgpocket.gg/miltank-and-phanpy-wonder-pick-event-promo-cards-missions-all-rewards/"
     },
     {
+      "id": "water-type-mass-outbreak-event-wonder-pick-flair",
+      "startDate": "2025-09-25",
+      "endDate": "2025-10-01",
+      "title": {
+        "en": "Water-Type Mass Outbreak Event – Wonder Pick & Flair",
+        "ko": "Water-Type Mass Outbreak Event – Wonder Pick & Flair"
+      },
+      "type": "wonder",
+      "url": "https://ptcgpocket.gg/water-type-mass-outbreak-event-wonder-pick-flair/"
+    },
+    {
       "id": "expansion-a4b",
       "startDate": "2025-09-30",
       "endDate": "2025-09-30",
@@ -1078,6 +1089,17 @@
       },
       "type": "emblem",
       "url": "https://ptcgpocket.gg/fantastical-parade-emblem-event/"
+    },
+    {
+      "id": "bonus-week-missions-2",
+      "startDate": "2026-02-07",
+      "endDate": "2026-02-14",
+      "title": {
+        "en": "Bonus Week Missions",
+        "ko": "Bonus Week Missions"
+      },
+      "type": "community",
+      "url": "https://ptcgpocket.gg/bonus-week-missions-2/"
     },
     {
       "id": "ranked-match-season-b2-ranking-guide-all-rewards",
@@ -1708,6 +1730,28 @@
       "url": "https://ptcgpocket.gg/promo-reissue-drop-event-2026/"
     },
     {
+      "id": "elite-deck-gift-missions-4-handy-card-collection-missions",
+      "startDate": "2026-10-30",
+      "endDate": "2027-01-27",
+      "title": {
+        "en": "Elite Deck Gift Missions 4 & Handy Card Collection Missions",
+        "ko": "Elite Deck Gift Missions 4 & Handy Card Collection Missions"
+      },
+      "type": "mission",
+      "url": "https://ptcgpocket.gg/elite-deck-gift-missions-4-handy-card-collection-missions/"
+    },
+    {
+      "id": "second-anniversary-celebration-campaign",
+      "startDate": "2026-10-30",
+      "endDate": "2026-12-22",
+      "title": {
+        "en": "Second Anniversary Celebration Campaign",
+        "ko": "Second Anniversary Celebration Campaign"
+      },
+      "type": "mission",
+      "url": "https://ptcgpocket.gg/second-anniversary-celebration-campaign/"
+    },
+    {
       "id": "promo-reissue-wonder-pick-event-2026",
       "startDate": "2026-10-30",
       "endDate": "2026-11-20",
@@ -1730,6 +1774,39 @@
       "url": "https://ptcgpocket.gg/dual-fusion-emblem-event/"
     },
     {
+      "id": "bonus-week-dual-fusion",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-21",
+      "title": {
+        "en": "Bonus Week Dual Fusion",
+        "ko": "Bonus Week Dual Fusion"
+      },
+      "type": "community",
+      "url": "https://ptcgpocket.gg/bonus-week-dual-fusion/"
+    },
+    {
+      "id": "vee-vee-eevee-missions",
+      "startDate": "2026-11-21",
+      "endDate": "2026-12-15",
+      "title": {
+        "en": "Vee Vee! Eevee Missions",
+        "ko": "Vee Vee! Eevee Missions"
+      },
+      "type": "mission",
+      "url": "https://ptcgpocket.gg/vee-vee-eevee-missions/"
+    },
+    {
+      "id": "winter-holidays-themed-promo-card-event",
+      "startDate": "2026-11-26",
+      "endDate": "2026-12-26",
+      "title": {
+        "en": "Winter Holidays Themed Promo Card Event",
+        "ko": "Winter Holidays Themed Promo Card Event"
+      },
+      "type": "mission",
+      "url": "https://ptcgpocket.gg/winter-holidays-themed-promo-card-event/"
+    },
+    {
       "id": "ranked-match-season-c1-ranking-guide-all-rewards",
       "startDate": "2026-12-01",
       "endDate": "2026-12-15",
@@ -1739,83 +1816,112 @@
       },
       "type": "ranked",
       "url": "https://ptcgpocket.gg/ranked-match-season-c1-ranking-guide-all-rewards/"
-    }
-  ],
-  "tentativeEvents": [
-    {
-      "id": "pz-second-anniversary-celebration-campaign-missions",
-      "type": "mission",
-      "estimatedStart": "2026-10-30",
-      "estimatedEnd": "2026-12-15",
-      "title": {
-        "en": "Second Anniversary Celebration Campaign Missions",
-        "ko": "Second Anniversary Celebration Campaign Missions"
-      },
-      "source": "pokemon-zone"
     },
     {
-      "id": "pz-elite-deck-gift-missions-c1",
-      "type": "mission",
-      "estimatedStart": "2026-10-30",
-      "estimatedEnd": "2027-01-27",
+      "id": "community-week-missions-7",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-13",
       "title": {
-        "en": "Elite Deck Gift Missions C1",
-        "ko": "Elite Deck Gift Missions C1"
+        "en": "Community Week Missions",
+        "ko": "Community Week Missions"
       },
-      "source": "pokemon-zone"
-    },
-    {
-      "id": "pz-november-2026-premium-missions",
-      "type": "mission",
-      "estimatedStart": "2026-11-01",
-      "estimatedEnd": "2026-12-01",
-      "title": {
-        "en": "November 2026 Premium Missions",
-        "ko": "November 2026 Premium Missions"
-      },
-      "source": "pokemon-zone"
-    },
-    {
-      "id": "pz-bonus-week-dual-fusion",
       "type": "community",
-      "estimatedStart": "2026-11-14",
-      "estimatedEnd": "2026-11-21",
-      "title": {
-        "en": "Bonus Week Dual Fusion",
-        "ko": "Bonus Week Dual Fusion"
-      },
-      "url": "https://www.pokemon-zone.com/events/bonus-week-dual-fusion/",
-      "source": "pokemon-zone"
+      "url": "https://ptcgpocket.gg/community-week-missions-7/"
     },
     {
-      "id": "pz-handy-card-collection-missions-c1",
-      "type": "mission",
-      "estimatedStart": "2027-01-27",
-      "estimatedEnd": "2028-01-27",
+      "id": "expansion-c2",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
       "title": {
-        "en": "Handy Card Collection Missions C1",
-        "ko": "Handy Card Collection Missions C1"
+        "en": "Legend of the Silver Ocean Expansion",
+        "ko": "은빛 바다의 전설 확장팩"
       },
-      "url": "https://www.pokemon-zone.com/events/handy-card-collection-missions-c1/",
-      "source": "pokemon-zone"
+      "type": "expansion"
+    },
+    {
+      "id": "legend-of-the-silver-ocean-emblem-event",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-31",
+      "title": {
+        "en": "Legend of the Silver Ocean Emblem Event",
+        "ko": "Legend of the Silver Ocean Emblem Event"
+      },
+      "type": "emblem",
+      "url": "https://ptcgpocket.gg/legend-of-the-silver-ocean-emblem-event/"
+    },
+    {
+      "id": "new-year-2027-missions",
+      "startDate": "2026-12-25",
+      "endDate": "2027-01-14",
+      "title": {
+        "en": "New Year 2027 Missions",
+        "ko": "New Year 2027 Missions"
+      },
+      "type": "mission",
+      "url": "https://ptcgpocket.gg/new-year-2027-missions/"
+    },
+    {
+      "id": "promo-pack-c-series-vol-2",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-22",
+      "title": {
+        "en": "Promo Pack C Series Vol. 2",
+        "ko": "Promo Pack C Series Vol. 2"
+      },
+      "type": "mission",
+      "url": "https://ptcgpocket.gg/promo-pack-c-series-vol-2/"
+    },
+    {
+      "id": "light-up-relay-themed-promo-card-event",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-28",
+      "title": {
+        "en": "Light-Up Relay Themed Promo Card Event",
+        "ko": "Light-Up Relay Themed Promo Card Event"
+      },
+      "type": "mission",
+      "url": "https://ptcgpocket.gg/light-up-relay-themed-promo-card-event/"
+    },
+    {
+      "id": "ranked-match-season-c2-ranking-guide-all-rewards",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-27",
+      "title": {
+        "en": "Ranked Match Season C2 – Ranking Guide & All Rewards",
+        "ko": "Ranked Match Season C2 – Ranking Guide & All Rewards"
+      },
+      "type": "ranked",
+      "url": "https://ptcgpocket.gg/ranked-match-season-c2-ranking-guide-all-rewards/"
+    },
+    {
+      "id": "community-week-missions-8",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-25",
+      "title": {
+        "en": "Community Week Missions",
+        "ko": "Community Week Missions"
+      },
+      "type": "community",
+      "url": "https://ptcgpocket.gg/community-week-missions-8/"
     }
   ],
+  "tentativeEvents": [],
   "tentativeMeta": {
     "source": "pokemon-zone.com/schedule/upcoming/ + manual",
     "pzStatus": "failed",
     "pzRawCount": 0,
     "autoCount": 0,
     "manualCount": 0,
-    "cacheCount": 5,
-    "mergedCount": 5,
-    "visibleCount": 5,
-    "usedCache": true,
+    "cacheCount": 0,
+    "mergedCount": 0,
+    "visibleCount": 0,
+    "usedCache": false,
     "sources": {
-      "pokemon-zone": 5,
+      "pokemon-zone": 0,
       "manual": 0,
       "cache": 0,
       "unknown": 0
     },
-    "updatedAt": "2026-11-04T20:48:32.927Z"
+    "updatedAt": "2026-12-24T10:08:41.720Z"
   }
 }

@@ -23,6 +23,8 @@ const EXPANSION_EN_TO_KO: Record<string, string> = {
   "Ruler of the Skies": "천공의 지배자",
   "Ruler of Skies": "천공의 지배자",
   "Team Rocket's Ambition": "로켓단의 야망",
+  "Dual Fusion": "듀얼 퓨전",
+  "Legend of the Silver Ocean": "은빛 바다의 전설",
 };
 
 const POKEMON_OVERRIDES: Record<string, string> = {

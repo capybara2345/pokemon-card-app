@@ -85,26 +85,31 @@ const MANUAL_CONFIRMED_EVENTS = [
 ];
 
 const MONTHS = {
-  january: 1,
-  february: 2,
-  march: 3,
-  april: 4,
+  jan: 1,
+  feb: 2,
+  mar: 3,
+  apr: 4,
   may: 5,
-  june: 6,
-  july: 7,
-  august: 8,
-  september: 9,
-  october: 10,
-  november: 11,
-  december: 12,
+  jun: 6,
+  jul: 7,
+  aug: 8,
+  sep: 9,
+  oct: 10,
+  nov: 11,
+  dec: 12,
 };
+
+/** "January", "Jan", "Sept" 등 전체·축약 월 이름을 모두 처리 */
+function parseMonth(name) {
+  return MONTHS[name.toLowerCase().slice(0, 3)];
+}
 
 const SKIP_SLUGS = new Set([
   "eevee-grove-twitch-drops",
   "mcdonalds-x-pokemon-happy-meals-collaboration",
 ]);
 
-const SET_CODE_RE = /^[AB]\d[a-z]?$/i;
+const SET_CODE_RE = /^[A-Z]\d[a-z]?$/i;
 
 const FETCH_HEADERS = {
   "User-Agent":
@@ -225,7 +230,7 @@ function toDateKeyFromDotgg(text) {
   const match = cleaned.match(/([A-Za-z]+)\s+0?(\d{1,2}),?\s*(\d{4})/i);
   if (!match) return null;
 
-  const month = MONTHS[match[1].toLowerCase()];
+  const month = parseMonth(match[1]);
   if (!month) return null;
 
   const year = match[3];
@@ -242,7 +247,7 @@ function toDateKeyFromExpansionRelease(text) {
     /([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})\s+at\s+(\d{1,2}):(\d{2})\s*(AM|PM)\s*UTC/i
   );
   if (utcMatch) {
-    const month = MONTHS[utcMatch[1].toLowerCase()];
+    const month = parseMonth(utcMatch[1]);
     if (!month) return null;
 
     const year = Number(utcMatch[3]);
@@ -317,8 +322,14 @@ function parseEventPeriod(html) {
   if (!match) return null;
 
   const startDate = toDateKeyFromDotgg(match[1]);
-  const endDate = toDateKeyFromDotgg(match[2]);
-  if (!startDate || !endDate || endDate < startDate) return null;
+  let endDate = toDateKeyFromDotgg(match[2]);
+  if (!startDate || !endDate) return null;
+
+  // 해를 넘기는 이벤트의 종료 연도를 시작 연도로 잘못 적은 경우 보정 (예: Oct 30, 2026 → Jan 27, 2026)
+  if (endDate < startDate && endDate.slice(0, 4) === startDate.slice(0, 4)) {
+    endDate = `${Number(endDate.slice(0, 4)) + 1}${endDate.slice(4)}`;
+  }
+  if (endDate < startDate) return null;
 
   return { startDate, endDate };
 }

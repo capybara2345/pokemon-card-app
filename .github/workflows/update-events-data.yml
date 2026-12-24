@@ -11,7 +11,8 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    # Playwright가 지원하는 OS로 고정 (ubuntu-latest가 26.04로 바뀌며 브라우저 설치가 실패했음)
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
 
@@ -31,7 +32,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # 예상 일정(Pokemon Zone)에만 필요하므로 실패해도 확정 일정 동기화는 계속 진행
       - name: Install Playwright browser for Pokemon Zone
+        continue-on-error: true
         run: npx playwright install firefox --with-deps
 
       - name: Run sync script
