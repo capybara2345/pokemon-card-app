@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
-import { collection, writeBatch, doc, getDocs } from "firebase/firestore";
-import { db } from "../../lib/firebase";
+import { getAdminDb } from "../../lib/firebaseAdmin";
 import { fetchCards } from "../../lib/fetchCards";
 import { auth } from "../../../auth";
 
@@ -16,7 +15,8 @@ export async function POST() {
   const session = await auth();
   const userEmail = session?.user?.email?.toLowerCase() ?? "";
 
-  if (!userEmail || (ADMIN_EMAILS.length > 0 && !ADMIN_EMAILS.includes(userEmail))) {
+  // SYNC_ADMIN_EMAILS가 비어 있으면 아무도 실행할 수 없다
+  if (!userEmail || !ADMIN_EMAILS.includes(userEmail)) {
     return NextResponse.json({ error: "Forbidden" }, { status: 403 });
   }
 
@@ -24,49 +24,40 @@ export async function POST() {
     const cards = await fetchCards();
 
     if (cards.length === 0) {
-      return NextResponse.json({ error: "No cards fetched from Google Sheets" }, { status: 400 });
+      return NextResponse.json({ error: "No cards available to sync" }, { status: 400 });
     }
 
-    const cardsCol = collection(db, "cards");
+    const db = getAdminDb();
+    const cardsCol = db.collection("cards");
+    const existingRefs = await cardsCol.listDocuments();
 
-    // 기존 문서 전부 삭제
-    const existing = await getDocs(cardsCol);
-    for (let i = 0; i < existing.docs.length; i += BATCH_SIZE) {
-      const chunk = existing.docs.slice(i, i + BATCH_SIZE);
-      const deleteBatch = writeBatch(db);
-      for (const d of chunk) {
-        deleteBatch.delete(d.ref);
-      }
-      await deleteBatch.commit();
-    }
-
-    // 새 데이터 업로드
-    let written = 0;
+    // 새 데이터를 먼저 쓰고, 목록에서 빠진 카드만 마지막에 삭제 (중간에 실패해도 데이터가 비지 않음)
+    const newIds = new Set<string>();
     for (let i = 0; i < cards.length; i += BATCH_SIZE) {
-      const chunk = cards.slice(i, i + BATCH_SIZE);
-      const batch = writeBatch(db);
-
-      for (const card of chunk) {
+      const batch = db.batch();
+      for (const card of cards.slice(i, i + BATCH_SIZE)) {
         const id = String(card.ID);
-        const ref = doc(cardsCol, id);
-        batch.set(ref, card);
+        newIds.add(id);
+        batch.set(cardsCol.doc(id), card);
       }
-
       await batch.commit();
-      written += chunk.length;
+    }
+
+    const stale = existingRefs.filter((ref) => !newIds.has(ref.id));
+    for (let i = 0; i < stale.length; i += BATCH_SIZE) {
+      const batch = db.batch();
+      for (const ref of stale.slice(i, i + BATCH_SIZE)) batch.delete(ref);
+      await batch.commit();
     }
 
     return NextResponse.json({
       success: true,
-      deleted: existing.docs.length,
-      written,
+      deleted: stale.length,
+      written: cards.length,
       total: cards.length,
     });
   } catch (err) {
     console.error("sync-cards error:", err);
-    return NextResponse.json(
-      { error: String(err) },
-      { status: 500 }
-    );
+    return NextResponse.json({ error: "Sync failed" }, { status: 500 });
   }
 }

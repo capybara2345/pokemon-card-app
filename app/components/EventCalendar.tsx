@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Lang } from "../i18n/translations";
 import {
   EVENT_TYPE_COLORS,
@@ -10,6 +10,7 @@ import {
   TentativeEvent,
   formatDateKey,
   getEventsOnDate,
+  getOngoingEvents,
   getTentativeEventsOnDate,
   getUpcomingEvents,
   getVisibleTentativeEvents,
@@ -21,6 +22,8 @@ type Props = {
   lang: Lang;
   initialEvents: CalendarEvent[];
   initialTentativeEvents?: TentativeEvent[];
+  /** 서버가 계산한 한국 기준 오늘 (YYYY-MM-DD) */
+  initialToday: string;
   labels: {
     title: string;
     upcoming: string;
@@ -42,8 +45,18 @@ function isSameDay(a: Date, b: Date) {
   );
 }
 
-function isToday(date: Date) {
-  return isSameDay(date, new Date());
+/** 자정이 지나거나 탭으로 돌아왔을 때 '오늘'을 다시 확인 */
+function subscribeToday(onChange: () => void) {
+  const timer = setInterval(onChange, 60_000);
+  document.addEventListener("visibilitychange", onChange);
+  return () => {
+    clearInterval(timer);
+    document.removeEventListener("visibilitychange", onChange);
+  };
+}
+
+function getTodayKey() {
+  return formatDateKey(new Date());
 }
 
 function StarIcon({
@@ -221,14 +234,20 @@ export default function EventCalendar({
   lang,
   initialEvents,
   initialTentativeEvents = [],
+  initialToday,
   labels,
 }: Props) {
-  const today = new Date();
+  // 서버(UTC)와 브라우저의 날짜가 달라도 첫 렌더링은 서버 값과 일치시킨다
+  const todayKey = useSyncExternalStore(subscribeToday, getTodayKey, () => initialToday);
+  const today = useMemo(() => parseDate(todayKey), [todayKey]);
   const [events, setEvents] = useState(initialEvents);
   const [tentativeEvents, setTentativeEvents] = useState(initialTentativeEvents);
-  const [viewYear, setViewYear] = useState(today.getFullYear());
-  const [viewMonth, setViewMonth] = useState(today.getMonth());
-  const [selectedDate, setSelectedDate] = useState<Date>(today);
+  // null이면 사용자가 아직 고르지 않은 상태로, 오늘을 따라간다
+  const [pickedMonth, setPickedMonth] = useState<Date | null>(null);
+  const [pickedDate, setPickedDate] = useState<Date | null>(null);
+  const viewYear = (pickedMonth ?? today).getFullYear();
+  const viewMonth = (pickedMonth ?? today).getMonth();
+  const selectedDate = pickedDate ?? today;
 
   useEffect(() => {
     let cancelled = false;
@@ -281,35 +300,37 @@ export default function EventCalendar({
     [selectedDate, visibleTentativeEvents]
   );
 
+  const ongoingEvents = useMemo(
+    () => getOngoingEvents(today, events),
+    [events, today]
+  );
+
   const upcomingEvents = useMemo(
     () => getUpcomingEvents(today, events),
     [events, today]
   );
 
-  const todayKey = formatDateKey(today);
+  const eventSections = [
+    { key: "ongoing", heading: labels.ongoing, items: ongoingEvents },
+    { key: "upcoming", heading: labels.upcoming, items: upcomingEvents },
+  ].filter((section) => section.items.length > 0);
 
   function prevMonth() {
-    if (viewMonth === 0) {
-      setViewYear((y) => y - 1);
-      setViewMonth(11);
-    } else {
-      setViewMonth((m) => m - 1);
-    }
+    setPickedMonth(new Date(viewYear, viewMonth - 1, 1));
   }
 
   function nextMonth() {
-    if (viewMonth === 11) {
-      setViewYear((y) => y + 1);
-      setViewMonth(0);
-    } else {
-      setViewMonth((m) => m + 1);
-    }
+    setPickedMonth(new Date(viewYear, viewMonth + 1, 1));
   }
 
   function goToday() {
-    setViewYear(today.getFullYear());
-    setViewMonth(today.getMonth());
-    setSelectedDate(today);
+    setPickedMonth(null);
+    setPickedDate(null);
+  }
+
+  function goToDate(date: Date) {
+    setPickedMonth(date);
+    setPickedDate(date);
   }
 
   return (
@@ -388,14 +409,14 @@ export default function EventCalendar({
               tentativeMarkers.length > 2 ? tentativeMarkers.length - 2 : 0;
             const visibleTentativeMarkers = tentativeMarkers.slice(0, 2);
             const selected = isSameDay(date, selectedDate);
-            const todayMark = isToday(date);
+            const todayMark = isSameDay(date, today);
             const hasTentativeOnDay = dayTentative.length > 0;
 
             return (
               <button
                 key={formatDateKey(date)}
                 type="button"
-                onClick={() => setSelectedDate(date)}
+                onClick={() => setPickedDate(date)}
                 className={`aspect-square lg:aspect-auto lg:h-14 rounded-lg flex flex-col items-center justify-center gap-0.5 text-xs lg:text-sm transition-all relative ${getDayButtonClass(
                   selected,
                   todayMark,
@@ -506,37 +527,33 @@ export default function EventCalendar({
       </div>
 
       <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 lg:p-4">
-        <h3 className="mb-3 text-base font-semibold text-slate-800 dark:text-slate-100">
-          {labels.upcoming}
-        </h3>
-        {upcomingEvents.length === 0 && visibleTentativeEvents.length === 0 ? (
+        {eventSections.length === 0 && visibleTentativeEvents.length === 0 && (
           <p className="text-sm text-slate-500 dark:text-slate-400">{labels.noEvents}</p>
-        ) : (
-          <ul className="space-y-2.5">
-            {upcomingEvents.map((event) => {
-              const ongoing =
-                event.startDate <= todayKey && event.endDate >= todayKey;
-              return (
+        )}
+        {eventSections.map((section, index) => (
+          <div
+            key={section.key}
+            className={
+              index > 0
+                ? "mt-4 border-t border-slate-100 pt-4 dark:border-slate-700"
+                : ""
+            }
+          >
+            <h3 className="mb-3 text-base font-semibold text-slate-800 dark:text-slate-100">
+              {section.heading}
+            </h3>
+            <ul className="space-y-2.5">
+              {section.items.map((event) => (
                 <li key={event.id}>
                   <button
                     type="button"
-                    onClick={() => {
-                      const d = parseDate(event.startDate);
-                      setViewYear(d.getFullYear());
-                      setViewMonth(d.getMonth());
-                      setSelectedDate(d);
-                    }}
+                    onClick={() => goToDate(parseDate(event.startDate))}
                     className="w-full text-left group"
                   >
                     <div className="flex items-start gap-2">
                       <span className="mt-1.5 flex shrink-0 items-center justify-center">
                         {event.type === "ranked" ? (
                           <span className="h-2 w-2 rounded-sm bg-rose-500" />
-                        ) : event.type === "expansion" ? (
-                          <StarIcon
-                            size="md"
-                            className="text-amber-500 dark:text-amber-400"
-                          />
                         ) : (
                           <EventMarker type={event.type} size="md" />
                         )}
@@ -547,25 +564,20 @@ export default function EventCalendar({
                         </p>
                         <p className="text-xs text-slate-500 dark:text-slate-400">
                           {formatEventRange(event, lang)}
-                          {ongoing && (
-                            <span className="ml-1.5 text-emerald-600 dark:text-emerald-400 font-medium">
-                              · {labels.ongoing}
-                            </span>
-                          )}
                         </p>
                       </div>
                     </div>
                   </button>
                 </li>
-              );
-            })}
-          </ul>
-        )}
+              ))}
+            </ul>
+          </div>
+        ))}
 
         {visibleTentativeEvents.length > 0 && (
           <div
             className={
-              upcomingEvents.length > 0
+              eventSections.length > 0
                 ? "mt-4 border-t border-slate-100 pt-4 dark:border-slate-700"
                 : ""
             }
@@ -578,12 +590,7 @@ export default function EventCalendar({
                 <li key={event.id}>
                   <button
                     type="button"
-                    onClick={() => {
-                      const d = parseDate(event.estimatedStart);
-                      setViewYear(d.getFullYear());
-                      setViewMonth(d.getMonth());
-                      setSelectedDate(d);
-                    }}
+                    onClick={() => goToDate(parseDate(event.estimatedStart))}
                     className="w-full rounded-lg border border-dashed border-slate-200 bg-slate-50/80 px-2.5 py-2 text-left transition-colors hover:border-indigo-200 hover:bg-indigo-50/50 dark:border-slate-600 dark:bg-slate-800/50 dark:hover:border-indigo-800 dark:hover:bg-indigo-950/30"
                   >
                     <div className="flex items-start gap-2">

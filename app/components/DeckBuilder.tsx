@@ -25,18 +25,21 @@ import {
 import { cardMatchesCardTypeFilter, parseCardTypeFlags } from "../lib/cardTypeFlags";
 import { CardNameBadges } from "./CardNameBadges";
 import {
-  saveDeckToFirestore,
-  updateDeckInFirestore,
-  updateDeckMemoInFirestore,
-  loadDecksFromFirestore,
-  deleteDeckFromFirestore,
-  loadFavoritesFromFirestore,
-  toggleFavoriteInFirestore,
+  saveDeck,
+  updateDeck,
+  updateDeckMemo,
+  loadDecks,
+  deleteDeck,
+  loadFavorites,
+  toggleFavorite,
+} from "@/app/actions/deck";
+import { unwrapAction } from "@/app/lib/unwrapAction";
+import {
   type SavedDeck,
   type DeckCard,
   MAX_DECKS,
   MAX_FAVORITES,
-} from "@/app/lib/deckFirestore";
+} from "@/app/lib/deckTypes";
 
 const MAX_DECK = 20;
 const MAX_SAME_NAME = 2;
@@ -568,7 +571,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
   // 즐겨찾기 로드
   useEffect(() => {
     if (!session?.user?.email) return;
-    loadFavoritesFromFirestore(session.user.email).then((ids) =>
+    unwrapAction(loadFavorites()).then((ids) =>
       setFavoriteIds(new Set(ids))
     ).catch(() => {});
   }, [session?.user?.email]);
@@ -941,7 +944,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
     if (!session?.user?.email || togglingFav) return;
     setTogglingFav(cardId);
     try {
-      const newIds = await toggleFavoriteInFirestore(session.user.email, cardId);
+      const newIds = await unwrapAction(toggleFavorite(cardId));
       setFavoriteIds(new Set(newIds));
     } catch (err) {
       showMsg(err instanceof Error ? err.message : t.deck.favoriteError);
@@ -976,15 +979,14 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
     if (deck.length === 0) { showMsg(t.deck.emptyError); return; }
     setSavingDeck(true);
     try {
-      const email = session.user.email;
       const deckCards: DeckCard[] = deck.map(({ card, count }) => ({ cardId: card.ID, count }));
       if (!asNew && currentDeckId) {
-        await updateDeckInFirestore(email, currentDeckId, deckName.trim(), deckCards, deckMemo);
+        await unwrapAction(updateDeck(currentDeckId, deckName.trim(), deckCards, deckMemo));
         setSavedDecks(prev => prev.map(d => d.id === currentDeckId ? { ...d, name: deckName.trim(), memo: deckMemo } : d));
         showMsg(t.deck.updated);
         setShowSaveModal(false);
       } else {
-        const newId = await saveDeckToFirestore(email, deckName.trim(), deckCards, deckMemo);
+        const newId = await unwrapAction(saveDeck(deckName.trim(), deckCards, deckMemo));
         setCurrentDeckId(newId);
         showMsg(t.deck.saved);
         setShowSaveModal(false);
@@ -1002,8 +1004,10 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
     setShowLoadModal(true);
     setEditingMemoId(null);
     try {
-      const decks = await loadDecksFromFirestore(session.user.email);
+      const decks = await unwrapAction(loadDecks());
       setSavedDecks(decks);
+    } catch (e) {
+      showMsg(e instanceof Error ? e.message : String(e));
     } finally {
       setLoadingDecks(false);
     }
@@ -1061,7 +1065,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
     if (!session?.user?.email) return;
     setSavingMemo(true);
     try {
-      await updateDeckMemoInFirestore(session.user.email, deckId, editingMemoText);
+      await unwrapAction(updateDeckMemo(deckId, editingMemoText));
       setSavedDecks(prev => prev.map(d => d.id === deckId ? { ...d, memo: editingMemoText } : d));
       if (currentDeckId === deckId) setDeckMemo(editingMemoText);
       setEditingMemoId(null);
@@ -1075,7 +1079,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
   const handleDeleteSavedDeck = async (deckId: string) => {
     if (!session?.user?.email) return;
     try {
-      await deleteDeckFromFirestore(session.user.email, deckId);
+      await unwrapAction(deleteDeck(deckId));
       setSavedDecks(prev => prev.filter(d => d.id !== deckId));
       if (currentDeckId === deckId) setCurrentDeckId(null);
     } catch (e) {

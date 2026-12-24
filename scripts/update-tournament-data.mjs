@@ -1,4 +1,4 @@
-import { writeFileSync, readFileSync } from "fs";
+import { writeFileSync, readFileSync, existsSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 import * as XLSX from "xlsx";
@@ -14,6 +14,12 @@ const CHUNK_SIZE = 1;
 const DELAY_MS = 3000;
 const RETRY_DELAY_MS = 5000;
 const MAX_RETRIES = 10;
+
+// 비정상 수집으로 판단해 기존 데이터를 유지하는 기준
+const MAX_FAILED_RATIO = 0.2;
+const MIN_DECK_RATIO = 0.3; // 덱 종류 수는 날마다 크게 변하므로(최근 126~334) 느슨하게 잡음
+
+let failedFetches = 0;
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -45,8 +51,7 @@ async function fetchRecentPocketTournaments(days = 10) {
     const url = `${API_BASE}/tournaments?game=${encodeURIComponent("Pocket")}&limit=100&page=${page}&sort=-date`;
     const res = await fetchWithRetry(url);
     if (!res.ok) {
-      console.error(`Failed to fetch page ${page}: ${res.status}`);
-      break;
+      throw new Error(`Failed to fetch tournament list page ${page}: HTTP ${res.status}`);
     }
     const data = await res.json();
     if (!Array.isArray(data) || data.length === 0) break;
@@ -76,6 +81,7 @@ async function fetchStandings(tournamentId) {
   const res = await fetchWithRetry(url);
   if (!res.ok) {
     console.error(`  Failed standings for ${tournamentId}: ${res.status}`);
+    failedFetches++;
     return [];
   }
   return res.json();
@@ -86,6 +92,7 @@ async function fetchPairings(tournamentId) {
   const res = await fetchWithRetry(url);
   if (!res.ok) {
     console.error(`  Failed pairings for ${tournamentId}: ${res.status}`);
+    failedFetches++;
     return [];
   }
   return res.json();
@@ -320,6 +327,22 @@ function getDeckDisplayName(cards, lang) {
   return lang === "ko" ? `${joined} 덱` : `${joined} Deck`;
 }
 
+/** 수집 결과가 비정상이면 예외를 던져 기존 JSON을 덮어쓰지 않게 한다 */
+function assertHealthy(tournamentCount, deckCount) {
+  const requests = tournamentCount * 2;
+  if (requests > 0 && failedFetches / requests > MAX_FAILED_RATIO) {
+    throw new Error(`${failedFetches}/${requests} requests failed. Keeping existing data`);
+  }
+  if (deckCount === 0) throw new Error("No decks parsed. Keeping existing data");
+
+  const prevCount = existsSync(join(PUBLIC_DATA, "best-decks.json"))
+    ? loadJson("best-decks.json").length
+    : 0;
+  if (deckCount < prevCount * MIN_DECK_RATIO) {
+    throw new Error(`Only ${deckCount} decks parsed (previous: ${prevCount}). Keeping existing data`);
+  }
+}
+
 async function main() {
   console.log("Fetching recent Pocket tournaments...");
   const tournaments = await fetchRecentPocketTournaments(10);
@@ -505,6 +528,8 @@ async function main() {
 
     finalMatchups[deckName] = entries;
   }
+
+  assertHealthy(tournaments.length, bestDecks.length);
 
   const latestTournamentDate =
     tournaments.length > 0

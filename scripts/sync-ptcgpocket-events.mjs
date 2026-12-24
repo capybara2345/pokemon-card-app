@@ -104,6 +104,8 @@ function parseMonth(name) {
   return MONTHS[name.toLowerCase().slice(0, 3)];
 }
 
+const RECENT_POST_DAYS = 30;
+
 const SKIP_SLUGS = new Set([
   "eevee-grove-twitch-drops",
   "mcdonalds-x-pokemon-happy-meals-collaboration",
@@ -374,7 +376,7 @@ async function fetchAllEventPosts() {
   let page = 1;
 
   while (true) {
-    const url = `${API_BASE}?categories=${EVENTS_CATEGORY_ID}&per_page=100&page=${page}&_fields=id,slug,title,link,content`;
+    const url = `${API_BASE}?categories=${EVENTS_CATEGORY_ID}&per_page=100&page=${page}&_fields=id,slug,date_gmt,title,link,content`;
     console.log(`Fetching ${url} ...`);
     const batch = await fetchJson(url);
     if (!Array.isArray(batch) || batch.length === 0) break;
@@ -468,7 +470,13 @@ function buildEvents(posts) {
 
     const period = parseEventPeriod(post.content?.rendered ?? "");
     if (!period) {
-      console.warn(`Skipping ${post.slug}: no Event Period dates`);
+      const message = `Skipping ${post.slug}: no Event Period dates`;
+      console.warn(message);
+      // 최근 글을 못 읽으면 날짜 형식이 또 바뀐 것일 수 있으므로 Actions 화면에 경고로 노출
+      const ageMs = Date.now() - Date.parse(`${post.date_gmt}Z`);
+      if (process.env.GITHUB_ACTIONS && ageMs < RECENT_POST_DAYS * 86_400_000) {
+        console.log(`::warning title=이벤트 날짜 인식 실패::${message} (${post.link})`);
+      }
       continue;
     }
 

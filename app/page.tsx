@@ -243,6 +243,10 @@ export default async function HomePage() {
   const lang = (cookieStore.get("lang")?.value ?? "ko") as Lang;
   const t = translations[lang];
   const eventsData = loadEventsData();
+  // 서버는 UTC로 동작하므로 한국 시간 기준 오늘 날짜를 넘긴다 (en-CA → YYYY-MM-DD)
+  const todayInKorea = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Seoul",
+  }).format(new Date());
 
   return (
     <main className="min-h-screen">
@@ -281,6 +285,7 @@ export default async function HomePage() {
           lang={lang}
           initialEvents={eventsData.events}
           initialTentativeEvents={eventsData.tentativeEvents ?? []}
+          initialToday={todayInKorea}
           labels={{
             title: t.home.eventCalendar,
             upcoming: t.home.upcomingEvents,

@@ -5,10 +5,9 @@ import { useLanguage } from "../i18n/context";
 import type { Translations } from "../i18n/translations";
 import type { EnrichedDeck } from "./page";
 import type { Session } from "next-auth";
-import {
-  saveDeckToFirestore,
-  type DeckCard,
-} from "../lib/deckFirestore";
+import { saveDeck } from "../actions/deck";
+import type { DeckCard } from "../lib/deckTypes";
+import { unwrapAction } from "../lib/unwrapAction";
 import { resolveCardImageSrc } from "../data/cards";
 
 type SortKey = "score" | "winRate" | "totalGames" | "popularity" | "recentRegistered";
@@ -251,7 +250,7 @@ export default function TournamentDeckList({ decks, session }: Props) {
       const deckCards: DeckCard[] = selectedDeck.cards
         .filter((c) => c.numericId !== null)
         .map((c) => ({ cardId: c.numericId!, count: c.count }));
-      await saveDeckToFirestore(session.user.email, saveName.trim(), deckCards, "");
+      await unwrapAction(saveDeck(saveName.trim(), deckCards, ""));
       setSaveMsg(t.deck.saved);
       setTimeout(() => {
         setShowSaveModal(false);

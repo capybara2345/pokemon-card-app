@@ -119,14 +119,23 @@ export function getTentativeEventsOnDate(
   );
 }
 
+/** 진행 중인 이벤트 (곧 끝나는 순) */
+export function getOngoingEvents(from: Date, events: CalendarEvent[]): CalendarEvent[] {
+  const today = formatDateKey(from);
+  return events
+    .filter((e) => e.startDate <= today && e.endDate >= today)
+    .sort((a, b) => a.endDate.localeCompare(b.endDate));
+}
+
+/** 아직 시작하지 않은 이벤트 (곧 시작하는 순) */
 export function getUpcomingEvents(
   from: Date,
   events: CalendarEvent[],
-  limit = 5
+  limit = 8
 ): CalendarEvent[] {
   const today = formatDateKey(from);
   return events
-    .filter((e) => e.endDate >= today)
+    .filter((e) => e.startDate > today)
     .sort((a, b) => a.startDate.localeCompare(b.startDate))
     .slice(0, limit);
 }
