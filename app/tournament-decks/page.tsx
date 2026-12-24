@@ -69,12 +69,27 @@ export interface EnrichedDeck {
   firstSeenAt?: string | null;
   cards: CardItem[];
   energyTypes: string[];
+  matchups: DeckMatchup[];
 }
+
+export interface DeckMatchup {
+  /** 상대 덱의 name (아키타입 ID) */
+  name: string;
+  displayName: string;
+  /** 0~100 */
+  winRate: number;
+  games: number;
+}
+
+type MatchupsJson = Record<string, { name: string; winRate: number; totalGames: number }[]>;
+
+/** 표본이 적은 상성은 우연에 좌우되므로 이 경기 수 이상만 표시 */
+const MIN_MATCHUP_GAMES = 10;
 
 interface TournamentDecksJson {
   updatedAt: string;
   decks: Array<
-    Omit<EnrichedDeck, "displayName"> & {
+    Omit<EnrichedDeck, "displayName" | "matchups"> & {
       displayNameKo: string;
       displayNameEn: string;
     }
@@ -119,9 +134,28 @@ export default async function TournamentDecksPage() {
     );
   }
 
+  let matchupData: MatchupsJson = {};
+  try {
+    matchupData = loadJson<MatchupsJson>("matchup-data.json");
+  } catch (err) {
+    console.warn("matchup data unavailable:", err);
+  }
+
+  const displayNames = new Map(
+    data.decks.map((d) => [d.name, lang === "ko" ? d.displayNameKo : d.displayNameEn])
+  );
   const enriched: EnrichedDeck[] = data.decks.map((deck) => ({
     ...deck,
-    displayName: lang === "ko" ? deck.displayNameKo : deck.displayNameEn,
+    displayName: displayNames.get(deck.name) ?? deck.name,
+    matchups: (matchupData[deck.name] ?? [])
+      .filter((m) => m.name !== deck.name && m.totalGames >= MIN_MATCHUP_GAMES)
+      .flatMap((m) => {
+        const displayName = displayNames.get(m.name);
+        return displayName
+          ? [{ name: m.name, displayName, winRate: Math.round(m.winRate * 1000) / 10, games: m.totalGames }]
+          : [];
+      })
+      .sort((a, b) => b.winRate - a.winRate),
   }));
 
   const topDecks = enriched.slice(0, 5);
@@ -157,7 +191,7 @@ export default async function TournamentDecksPage() {
           {t.subtitle}
         </p>
 
-        <TournamentDeckList decks={enriched} session={session} />
+        <TournamentDeckList decks={enriched} session={session} minMatchupGames={MIN_MATCHUP_GAMES} />
 
         <div className="text-center text-[10px] text-slate-400 dark:text-slate-500 mt-2">
           <a

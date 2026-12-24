@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useEffect, useRef } from "react";
+import { useState, useMemo, useEffect, useRef, useCallback } from "react";
 import {
   type PokemonCard,
   resolveCardImageSrc,
@@ -34,6 +34,8 @@ import {
   toggleFavorite,
 } from "@/app/actions/deck";
 import { unwrapAction } from "@/app/lib/unwrapAction";
+import { encodeDeckCards } from "@/app/lib/deckCode";
+import { useEscapeKey } from "@/app/lib/useEscapeKey";
 import {
   type SavedDeck,
   type DeckCard,
@@ -43,6 +45,8 @@ import {
 
 const MAX_DECK = 20;
 const MAX_SAME_NAME = 2;
+/** 작성 중인 덱을 이 브라우저에 보관하는 키 */
+const DRAFT_KEY = "deck-draft";
 const PAGE_SIZE = 30;
 
 const TYPE_COLORS: Record<string, { bg: string; text: string; border: string }> = {
@@ -241,8 +245,7 @@ function DeckImageCell({ card }: { card: PokemonCard }) {
 }
 
 function encodeDeck(deck: DeckEntry[]): string {
-  const str = deck.map(({ card, count }) => `${card.ID}:${count}`).join(",");
-  return btoa(str).replace(/\+/g, "-").replace(/\//g, "_").replace(/=/g, "");
+  return encodeDeckCards(deck.map(({ card, count }) => ({ cardId: card.ID, count })));
 }
 
 function decodeDeck(encoded: string, cards: PokemonCard[]): DeckEntry[] {
@@ -406,6 +409,9 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
   const [showMobileDeck, setShowMobileDeck] = useState(false);
   const [deck, setDeck] = useState<DeckEntry[]>([]);
   const deckHistoryRef = useRef<DeckEntry[][]>([]);
+  const [undoCount, setUndoCount] = useState(0);
+  const [draftReady, setDraftReady] = useState(false);
+  const cardListRef = useRef<HTMLDivElement>(null);
   const [page, setPage] = useState(1);
   const [copiedName, setCopiedName] = useState<string | null>(null);
   const [showSaveModal, setShowSaveModal] = useState(false);
@@ -431,6 +437,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
   // deck 변경 시 히스토리 ref에 이전 상태 push (최대 30개 유지)
   const pushHistory = (current: DeckEntry[]) => {
     deckHistoryRef.current = [...deckHistoryRef.current.slice(-29), current];
+    setUndoCount(deckHistoryRef.current.length);
   };
 
   const undoDeck = () => {
@@ -438,6 +445,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
     if (h.length === 0) return;
     const prev = h[h.length - 1];
     deckHistoryRef.current = h.slice(0, -1);
+    setUndoCount(deckHistoryRef.current.length);
     setDeck(prev);
   };
 
@@ -550,13 +558,28 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
 
   useEffect(() => { setPage(1); }, [filtered]);
 
-  // URL ?deck= 파라미터로 공유된 덱 자동 로드
+  // 첫 진입 시 URL ?deck= 의 덱을 불러오고, 없으면 작성 중이던 덱을 복원
   useEffect(() => {
+    if (cards.length === 0) return;
     const params = new URLSearchParams(window.location.search);
     const encoded = params.get("deck");
-    if (!encoded || cards.length === 0) return;
-    const loaded = decodeDeck(encoded, cards);
+    const loaded = encoded ? decodeDeck(encoded, cards) : [];
+    let draft: DeckEntry[] = [];
+    try {
+      const saved = localStorage.getItem(DRAFT_KEY);
+      if (saved) draft = decodeDeck(saved, cards);
+    } catch {
+      // 저장소를 쓸 수 없는 환경에서는 복원하지 않음
+    }
+    setDraftReady(true);
+    if (loaded.length === 0 && draft.length > 0) {
+      setDeck(draft);
+      setDeckActionMsg(t.deck.draftRestored);
+      setTimeout(() => setDeckActionMsg(null), 3000);
+    }
     if (loaded.length > 0) {
+      // 작성 중이던 덱은 '실행 취소'로 돌아갈 수 있게 남겨둔다
+      if (draft.length > 0) pushHistory(draft);
       setDeck(loaded);
       const url = new URL(window.location.href);
       url.searchParams.delete("deck");
@@ -567,6 +590,38 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
   // cards는 서버에서 오는 정적 prop이므로 첫 마운트 후 변하지 않음
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cards]);
+
+  // 작성 중인 덱을 브라우저에 보관 (새로고침해도 유지)
+  useEffect(() => {
+    if (!draftReady) return;
+    try {
+      if (deck.length > 0) localStorage.setItem(DRAFT_KEY, encodeDeck(deck));
+      else localStorage.removeItem(DRAFT_KEY);
+    } catch {
+      // 저장소를 쓸 수 없으면 보관하지 않음
+    }
+  }, [deck, draftReady]);
+
+  // Esc: 가장 위에 열린 창부터 하나씩 닫기
+  const hasOpenLayer =
+    pressedCardId !== null || showDiagnosisModal || showDeckImage || showSaveModal ||
+    showLoadModal || showRecommendedModal || showExcelModal || showMobileDeck;
+  const closeTopLayer = useCallback(() => {
+    if (pressedCardId !== null) setPressedCardId(null);
+    else if (showDiagnosisModal) setShowDiagnosisModal(false);
+    else if (showDeckImage) setShowDeckImage(false);
+    else if (showSaveModal) setShowSaveModal(false);
+    else if (showLoadModal) setShowLoadModal(false);
+    else if (showRecommendedModal) setShowRecommendedModal(false);
+    else if (showExcelModal) setShowExcelModal(false);
+    else setShowMobileDeck(false);
+  }, [pressedCardId, showDiagnosisModal, showDeckImage, showSaveModal, showLoadModal, showRecommendedModal, showExcelModal]);
+  useEscapeKey(hasOpenLayer, closeTopLayer);
+
+  const goToPage = (next: number) => {
+    setPage(next);
+    cardListRef.current?.scrollIntoView({ block: "start" });
+  };
 
   // 즐겨찾기 로드
   useEffect(() => {
@@ -1030,6 +1085,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
       });
     setDeck(newDeck);
     deckHistoryRef.current = [];
+    setUndoCount(0);
     setCurrentDeckId(saved.id);
     setDeckName(saved.name);
     setDeckMemo(saved.memo ?? "");
@@ -1054,6 +1110,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
       });
     setDeck(newDeck);
     deckHistoryRef.current = [];
+    setUndoCount(0);
     setCurrentDeckId(null);
     setDeckName(t.deck.copyOf + saved.name);
     setDeckMemo(saved.memo ?? "");
@@ -2043,7 +2100,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
           })()}
 
           {/* 추천 카드 섹션 */}
-          <div className="flex flex-col gap-2 p-3 rounded-xl bg-teal-50 dark:bg-teal-900/10 border border-teal-200 dark:border-teal-800/50 h-[230px]">
+          <div className={`flex flex-col gap-2 p-3 rounded-xl bg-teal-50 dark:bg-teal-900/10 border border-teal-200 dark:border-teal-800/50 ${recommendedCards.length > 0 ? "h-[230px]" : ""}`}>
             <div className="flex items-center gap-2 shrink-0">
               <span className="text-xs font-semibold text-teal-600 dark:text-teal-400">✦ {t.recommended.title}</span>
               <span className="text-xs text-teal-500 dark:text-teal-500">{t.recommended.synergy}</span>
@@ -2054,14 +2111,12 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
                 {recommendedCards.map((card) => renderCard(card, "rec-"))}
               </div>
             ) : (
-              <div className="flex-1 flex items-center justify-center text-xs text-teal-300 dark:text-teal-700">
-                덱에 카드를 추가하면 시너지 카드를 추천해드립니다
-              </div>
+              <p className="text-xs text-teal-700 dark:text-teal-400">{t.recommended.empty}</p>
             )}
           </div>
 
           {/* 카드 목록 */}
-          <div className="flex flex-col gap-1">
+          <div ref={cardListRef} className="flex flex-col gap-1 scroll-mt-16">
             <div className="flex items-center justify-between gap-2">
               <p className="text-xs text-slate-400 dark:text-slate-500">{filtered.length}장 · {page}/{totalPages}페이지</p>
               <button
@@ -2086,12 +2141,12 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
               {/* 모바일: 이전/다음 + 현재페이지/전체 */}
               <div className="flex sm:hidden items-center justify-center gap-2 pt-1">
                 <button
-                  onClick={() => setPage(1)}
+                  onClick={() => goToPage(1)}
                   disabled={page === 1}
                   className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >«</button>
                 <button
-                  onClick={() => setPage((p) => Math.max(1, p - 1))}
+                  onClick={() => goToPage(Math.max(1, page - 1))}
                   disabled={page === 1}
                   className="px-3 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >‹ 이전</button>
@@ -2099,12 +2154,12 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
                   {page} / {totalPages}
                 </span>
                 <button
-                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                  onClick={() => goToPage(Math.min(totalPages, page + 1))}
                   disabled={page === totalPages}
                   className="px-3 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >다음 ›</button>
                 <button
-                  onClick={() => setPage(totalPages)}
+                  onClick={() => goToPage(totalPages)}
                   disabled={page === totalPages}
                   className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >»</button>
@@ -2112,12 +2167,12 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
               {/* sm 이상: 기존 전체 번호 표시 */}
               <div className="hidden sm:flex items-center justify-center gap-1 pt-1">
                 <button
-                  onClick={() => setPage(1)}
+                  onClick={() => goToPage(1)}
                   disabled={page === 1}
                   className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >«</button>
                 <button
-                  onClick={() => setPage((p) => Math.max(1, p - 1))}
+                  onClick={() => goToPage(Math.max(1, page - 1))}
                   disabled={page === 1}
                   className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >‹</button>
@@ -2134,7 +2189,7 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
                     ) : (
                       <button
                         key={p}
-                        onClick={() => setPage(p as number)}
+                        onClick={() => goToPage(p as number)}
                         className={`px-2.5 py-1 rounded text-xs border transition-colors ${
                           page === p
                             ? "bg-indigo-500 border-indigo-500 text-white font-bold"
@@ -2144,12 +2199,12 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
                     )
                   )}
                 <button
-                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                  onClick={() => goToPage(Math.min(totalPages, page + 1))}
                   disabled={page === totalPages}
                   className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >›</button>
                 <button
-                  onClick={() => setPage(totalPages)}
+                  onClick={() => goToPage(totalPages)}
                   disabled={page === totalPages}
                   className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 disabled:opacity-30 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
                 >»</button>
@@ -2196,6 +2251,9 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
                     className="px-2 py-1.5 rounded-lg text-xs font-medium border border-emerald-200 dark:border-emerald-700 text-emerald-600 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 transition-colors whitespace-nowrap"
                   >⭐ 추천덱</button> */}
                   {/* CSV 저장 버튼 숨김 처리 */}
+                  <button onClick={undoDeck} disabled={undoCount === 0} title="Ctrl+Z"
+                    className="px-2 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 disabled:opacity-30 transition-colors whitespace-nowrap"
+                  >↩ {t.deck.undo}</button>
                   <button onClick={clearDeck} disabled={deck.length === 0 && !search}
                     className="px-2 py-1.5 rounded-lg text-xs font-medium border border-red-200 dark:border-red-800 text-red-500 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/30 disabled:opacity-30 transition-colors whitespace-nowrap"
                   >{t.deck.clear}</button>
@@ -2338,7 +2396,10 @@ export default function DeckBuilder({ cards, session, recommendedDecks = [] }: {
                 <button onClick={() => { setShowMobileDeck(false); setShowRecommendedModal(true); }}
                   className="px-3 py-1.5 rounded-lg text-xs font-medium border border-emerald-200 dark:border-emerald-700 text-emerald-600 dark:text-emerald-300 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 transition-colors"
                 >⭐ 추천덱</button>
-                <button onClick={clearDeck} disabled={deck.length === 0}
+                <button onClick={undoDeck} disabled={undoCount === 0} title="Ctrl+Z"
+                    className="px-2 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 disabled:opacity-30 transition-colors whitespace-nowrap"
+                  >↩ {t.deck.undo}</button>
+                  <button onClick={clearDeck} disabled={deck.length === 0}
                   className="px-3 py-1.5 rounded-lg text-xs font-medium border border-red-200 dark:border-red-800 text-red-500 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/30 disabled:opacity-30 transition-colors"
                 >{t.deck.clear}</button>
               </div>

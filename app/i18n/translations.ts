@@ -9,6 +9,7 @@ export type Translations = {
   };
   auth: {
     login: string;
+    loginShort: string;
     logout: string;
   };
   theme: {
@@ -141,6 +142,12 @@ export type Translations = {
     copyCardName: string;
     imageLoading: string;
     source: string;
+    openInBuilder: string;
+    matchups: string;
+    matchupsNote: (n: number) => string;
+    strongAgainst: string;
+    weakAgainst: string;
+    noMatchups: string;
   };
   misc: {
     disclaimer: string;
@@ -179,6 +186,7 @@ export type Translations = {
     shareShort: string;
     shareCopied: string;
     shareLoaded: string;
+    draftRestored: string;
     memo: string;
     memoPlaceholder: string;
     copyDeck: string;
@@ -206,6 +214,7 @@ export type Translations = {
   recommended: {
     title: string;
     synergy: string;
+    empty: string;
   };
   diagnosis: {
     button: string;
@@ -260,6 +269,7 @@ export const ko: Translations = {
   },
   auth: {
     login: "Google 로그인",
+    loginShort: "로그인",
     logout: "로그아웃",
   },
   theme: {
@@ -549,6 +559,12 @@ export const ko: Translations = {
     copyCardName: "포켓몬명 복사",
     imageLoading: "이미지 준비중",
     source: "데이터 출처: Limitless",
+    openInBuilder: "덱 빌더로 열기",
+    matchups: "상성",
+    matchupsNote: (n) => `${n}경기 이상 맞붙은 덱 기준`,
+    strongAgainst: "유리한 상대",
+    weakAgainst: "불리한 상대",
+    noMatchups: "상성을 보여줄 만큼 경기 기록이 많지 않습니다.",
   },
   misc: {
     disclaimer: "* 중복된 카드는 제외하였습니다.",
@@ -586,7 +602,8 @@ export const ko: Translations = {
     share: "링크 공유",
     shareShort: "공유",
     shareCopied: "덱 링크가 복사되었습니다!",
-    shareLoaded: "공유된 덱을 불러왔습니다.",
+    shareLoaded: "덱을 불러왔습니다.",
+    draftRestored: "작성 중이던 덱을 복원했습니다.",
     memo: "메모",
     memoPlaceholder: "전략 메모, 교체 후보 카드, 플레이 팁 등...",
     copyDeck: "복사본으로 새 덱 만들기",
@@ -614,6 +631,7 @@ export const ko: Translations = {
   recommended: {
     title: "추천 카드",
     synergy: "덱에 있는 포켓몬과 시너지가 있는 카드",
+    empty: "덱에 카드를 추가하면 시너지 카드를 추천해드립니다",
   },
   diagnosis: {
     button: "덱 진단",
@@ -663,6 +681,7 @@ export const en: Translations = {
   },
   auth: {
     login: "Sign in with Google",
+    loginShort: "Sign in",
     logout: "Sign out",
   },
   theme: {
@@ -952,6 +971,12 @@ export const en: Translations = {
     copyCardName: "Copy Card Name",
     imageLoading: "Image loading",
     source: "Data source: Limitless",
+    openInBuilder: "Open in Deck Builder",
+    matchups: "Matchups",
+    matchupsNote: (n) => `Against decks with ${n}+ games`,
+    strongAgainst: "Strong against",
+    weakAgainst: "Weak against",
+    noMatchups: "Not enough games to show matchups.",
   },
   misc: {
     disclaimer: "* Data may differ from the actual game. Duplicate cards are excluded.",
@@ -989,7 +1014,8 @@ export const en: Translations = {
     share: "Share Link",
     shareShort: "Share",
     shareCopied: "Deck link copied!",
-    shareLoaded: "Shared deck loaded.",
+    shareLoaded: "Deck loaded.",
+    draftRestored: "Restored your unsaved deck.",
     memo: "Memo",
     memoPlaceholder: "Strategy notes, alt cards, tips...",
     copyDeck: "Copy as New Deck",
@@ -1017,6 +1043,7 @@ export const en: Translations = {
   recommended: {
     title: "Recommended",
     synergy: "Cards with synergy for your deck",
+    empty: "Add cards to your deck to see synergy picks",
   },
   diagnosis: {
     button: "Diagnose",

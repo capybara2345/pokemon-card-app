@@ -107,7 +107,7 @@ export default function NavHeaderClient({ session }: Props) {
       <div className="w-full px-3 md:px-6 h-12 flex items-center justify-between gap-2">
         {/* 왼쪽: 로고 + 네비 */}
         <div className="flex items-center gap-2 md:gap-4 min-w-0">
-          <span className="text-sm md:text-base font-bold tracking-tight text-slate-800 dark:text-slate-100 shrink-0">PPCardList</span>
+          <span className="text-sm md:text-base font-bold tracking-tight text-slate-800 dark:text-slate-100 shrink-0 hidden sm:inline">PPCardList</span>
           <nav className="flex items-center gap-0.5 md:gap-1">
             {NAV_ITEMS.map(({ label, href, icon }) => {
               const active = pathname === href;
@@ -116,7 +116,13 @@ export default function NavHeaderClient({ session }: Props) {
                   key={href}
                   href={href}
                   title={label}
-                  onClick={() => setIsNavigating(true)}
+                  aria-label={label}
+                  aria-current={active ? "page" : undefined}
+                  onClick={(e) => {
+                    // 현재 페이지이거나 새 탭으로 여는 경우 이동이 없으므로 로딩 화면을 띄우지 않는다
+                    if (active || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+                    setIsNavigating(true);
+                  }}
                   className={`px-2 md:px-3 py-1.5 rounded-lg text-xs md:text-sm font-medium transition-colors whitespace-nowrap ${
                     active
                       ? "bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300"
@@ -217,7 +223,8 @@ export default function NavHeaderClient({ session }: Props) {
               onClick={() => signIn("google")}
               className="px-2 md:px-3 py-1.5 rounded-lg text-xs md:text-sm border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-indigo-50 dark:hover:bg-indigo-900/20 hover:text-indigo-600 dark:hover:text-indigo-400 hover:border-indigo-200 dark:hover:border-indigo-800 transition-colors"
             >
-              {t.auth.login}
+              <span className="hidden md:inline">{t.auth.login}</span>
+              <span className="md:hidden">{t.auth.loginShort}</span>
             </button>
           )}
         </div>

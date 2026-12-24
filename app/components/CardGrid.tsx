@@ -1,6 +1,9 @@
 "use client";
 
-import { useState, useMemo, useEffect, useRef } from "react";
+import { useState, useMemo, useEffect, useRef, useCallback } from "react";
+import { useSearchParams } from "next/navigation";
+import { buildCardListQuery, parseCardListQuery, PAGE_SIZES } from "../lib/cardListQuery";
+import { useEscapeKey } from "../lib/useEscapeKey";
 import { createPortal } from "react-dom";
 import {
   type PokemonCard,
@@ -118,33 +121,48 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
     { key: "확장팩", label: t.card.expansion, width: "w-28 min-w-[7rem]" },
   ];
 
-  const [search, setSearch] = useState("");
-  const [debouncedSearch, setDebouncedSearch] = useState("");
+  // 뒤로 가기로 돌아와도 맞는 값을 얻도록 서버 prop이 아니라 현재 주소에서 읽는다
+  const searchParams = useSearchParams();
+  const [initialQuery] = useState(() => parseCardListQuery(Object.fromEntries(searchParams)));
+  const [search, setSearch] = useState(initialQuery.search);
+  const [debouncedSearch, setDebouncedSearch] = useState(initialQuery.search);
   useEffect(() => {
     const t = setTimeout(() => setDebouncedSearch(search), 200);
     return () => clearTimeout(t);
   }, [search]);
-  const [page, setPage] = useState(1);
+  const [requestedPage, setPage] = useState(initialQuery.page);
   const [filters, setFilters] = useState<{
     타입: string[];
     진화: string[];
     키워드: string[];
     확장팩: string[];
     후퇴에너지: string[];
-  }>({ 타입: [], 진화: [], 키워드: [], 확장팩: [], 후퇴에너지: [] });
+  }>(() => ({
+    타입: initialQuery.types,
+    진화: initialQuery.evolutions,
+    키워드: initialQuery.keywords,
+    // 확장팩 이름은 언어마다 다르므로 현재 목록에 있는 것만 적용
+    확장팩: cards.some((c) => c.확장팩 === initialQuery.expansion) ? [initialQuery.expansion] : [],
+    후퇴에너지: initialQuery.retreat ? [initialQuery.retreat] : [],
+  }));
   const [sort, setSort] = useState<{ key: GridColumnKey | null; dir: SortDir }>({
     key: null,
     dir: null,
   });
-  const [showAdvanced, setShowAdvanced] = useState(false);
-  const [filterCardTypes, setFilterCardTypes] = useState<string[]>([]);
-  const [filterSpecial, setFilterSpecial] = useState(false);
-  const [filterColorless, setFilterColorless] = useState(false);
+  const [showAdvanced, setShowAdvanced] = useState(
+    initialQuery.keywords.length > 0 || initialQuery.hasAbility || initialQuery.colorless
+  );
+  const [filterCardTypes, setFilterCardTypes] = useState<string[]>(initialQuery.cardTypes);
+  const [filterSpecial, setFilterSpecial] = useState(initialQuery.hasAbility);
+  const [filterColorless, setFilterColorless] = useState(initialQuery.colorless);
   const [dark, setDark] = useState(false);
   const [selectedCard, setSelectedCard] = useState<PokemonCard | null>(null);
   const [mobileDetail, setMobileDetail] = useState<PokemonCard | null>(null);
-  const [pageSize, setPageSize] = useState(50);
-  const [filterSkillEnergy, setFilterSkillEnergy] = useState<number[]>([]);
+  const [pageSize, setPageSize] = useState(initialQuery.pageSize);
+  const [filterSkillEnergy, setFilterSkillEnergy] = useState<number[]>(
+    initialQuery.skillEnergy === null ? [] : [initialQuery.skillEnergy]
+  );
+  const listTopRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const saved = localStorage.getItem("theme");
@@ -303,6 +321,40 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
   }, [cards, debouncedSearch, filters, sort, filterCardTypes, filterSpecial, filterColorless, filterSkillEnergy, energyCounts]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const page = Math.min(requestedPage, totalPages);
+
+  // 검색 조건을 주소에 반영해 새로고침·공유·뒤로 가기에서도 유지
+  useEffect(() => {
+    const query = buildCardListQuery({
+      search: debouncedSearch,
+      types: filters.타입,
+      evolutions: filters.진화,
+      keywords: filters.키워드,
+      expansion: filters.확장팩[0] ?? "",
+      retreat: filters.후퇴에너지[0] ?? "",
+      cardTypes: filterCardTypes,
+      skillEnergy: filterSkillEnergy[0] ?? null,
+      hasAbility: filterSpecial,
+      colorless: filterColorless,
+      page,
+      pageSize,
+    });
+    if (query !== window.location.search) {
+      window.history.replaceState(null, "", `${window.location.pathname}${query}`);
+    }
+  }, [debouncedSearch, filters, filterCardTypes, filterSkillEnergy, filterSpecial, filterColorless, page, pageSize]);
+
+  const closeDetail = useCallback(() => {
+    setSelectedCard(null);
+    setMobileDetail(null);
+  }, []);
+  useEscapeKey(selectedCard !== null || mobileDetail !== null, closeDetail);
+
+  const goToPage = (next: number) => {
+    setPage(next);
+    listTopRef.current?.scrollIntoView({ block: "start" });
+  };
+
   const paginated = filtered.slice((page - 1) * pageSize, page * pageSize);
 
   const typeColor = (type: string) => {
@@ -344,7 +396,8 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
         />
         {search && (
           <button
-            onClick={() => setSearch("")}
+            aria-label={t.filter.clear}
+            onClick={() => { setSearch(""); resetPage(); }}
             className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300 text-xs"
           >
             ✕
@@ -488,7 +541,7 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
                 onChange={(e) => { setPageSize(Number(e.target.value)); resetPage(); }}
                 className="px-2 py-1.5 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-300 cursor-pointer"
               >
-                {[10, 25, 50, 100, 200].map((n) => (
+                {PAGE_SIZES.map((n) => (
                   <option key={n} value={n}>{n}개</option>
                 ))}
               </select>
@@ -642,6 +695,9 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
           </div>
         ) : null}
       </div>
+
+      {/* 페이지 이동 시 스크롤 기준점 */}
+      <div ref={listTopRef} aria-hidden className="-mb-4 scroll-mt-16" />
 
       {/* Mobile List */}
       <div className="block md:hidden rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm bg-white dark:bg-slate-800 divide-y divide-slate-100 dark:divide-slate-700">
@@ -1105,12 +1161,12 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
           {/* 모바일: 이전/다음 + 현재/전체 */}
           <div className="flex sm:hidden items-center justify-center gap-2">
             <button
-              onClick={() => setPage(1)}
+              onClick={() => goToPage(1)}
               disabled={page === 1}
               className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >«</button>
             <button
-              onClick={() => setPage((p) => Math.max(1, p - 1))}
+              onClick={() => goToPage(Math.max(1, page - 1))}
               disabled={page === 1}
               className="px-3 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >{t.pagination.prev}</button>
@@ -1118,12 +1174,12 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
               {page} / {totalPages}
             </span>
             <button
-              onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+              onClick={() => goToPage(Math.min(totalPages, page + 1))}
               disabled={page === totalPages}
               className="px-3 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >{t.pagination.next}</button>
             <button
-              onClick={() => setPage(totalPages)}
+              onClick={() => goToPage(totalPages)}
               disabled={page === totalPages}
               className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >»</button>
@@ -1131,12 +1187,12 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
           {/* sm 이상: 번호 전체 표시 */}
           <div className="hidden sm:flex items-center justify-center gap-2">
             <button
-              onClick={() => setPage(1)}
+              onClick={() => goToPage(1)}
               disabled={page === 1}
               className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >«</button>
             <button
-              onClick={() => setPage((p) => Math.max(1, p - 1))}
+              onClick={() => goToPage(Math.max(1, page - 1))}
               disabled={page === 1}
               className="px-3 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >{t.pagination.prev}</button>
@@ -1154,7 +1210,7 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
                   ) : (
                     <button
                       key={p}
-                      onClick={() => setPage(p as number)}
+                      onClick={() => goToPage(p as number)}
                       className={`px-3 py-1 rounded text-xs border transition-colors ${
                         page === p
                           ? "bg-indigo-600 text-white border-indigo-600"
@@ -1165,12 +1221,12 @@ export default function CardGrid({ cards }: { cards: PokemonCard[] }) {
                 )}
             </div>
             <button
-              onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+              onClick={() => goToPage(Math.min(totalPages, page + 1))}
               disabled={page === totalPages}
               className="px-3 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >{t.pagination.next}</button>
             <button
-              onClick={() => setPage(totalPages)}
+              onClick={() => goToPage(totalPages)}
               disabled={page === totalPages}
               className="px-2 py-1 rounded text-xs border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 disabled:opacity-30 disabled:cursor-not-allowed"
             >»</button>

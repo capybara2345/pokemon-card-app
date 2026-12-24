@@ -1,13 +1,15 @@
 "use client";
 
-import { useState, useMemo, useEffect, useCallback } from "react";
+import { useState, useMemo, useEffect, useCallback, useRef } from "react";
+import Link from "next/link";
 import { useLanguage } from "../i18n/context";
 import type { Translations } from "../i18n/translations";
-import type { EnrichedDeck } from "./page";
+import type { DeckMatchup, EnrichedDeck } from "./page";
 import type { Session } from "next-auth";
 import { saveDeck } from "../actions/deck";
 import type { DeckCard } from "../lib/deckTypes";
 import { unwrapAction } from "../lib/unwrapAction";
+import { encodeDeckCards } from "../lib/deckCode";
 import { resolveCardImageSrc } from "../data/cards";
 
 type SortKey = "score" | "winRate" | "totalGames" | "popularity" | "recentRegistered";
@@ -15,6 +17,58 @@ type SortKey = "score" | "winRate" | "totalGames" | "popularity" | "recentRegist
 interface Props {
   decks: EnrichedDeck[];
   session: Session | null;
+  minMatchupGames: number;
+}
+
+const MATCHUPS_PER_SIDE = 3;
+
+/** 모든 카드가 덱 빌더 카드와 연결될 때만 링크 생성 (일부만 열리는 것을 방지) */
+function getBuilderHref(deck: EnrichedDeck): string | null {
+  const cards = deck.cards.flatMap((c) =>
+    c.numericId === null ? [] : [{ cardId: c.numericId, count: c.count }]
+  );
+  if (cards.length === 0 || cards.length !== deck.cards.length) return null;
+  return `/deck-builder?deck=${encodeDeckCards(cards)}`;
+}
+
+function MatchupColumn({
+  title,
+  items,
+  tone,
+  onSelect,
+}: {
+  title: string;
+  items: DeckMatchup[];
+  tone: "good" | "bad";
+  onSelect: (name: string) => void;
+}) {
+  if (items.length === 0) return null;
+  const toneClass =
+    tone === "good"
+      ? "text-emerald-700 dark:text-emerald-300"
+      : "text-rose-700 dark:text-rose-300";
+  return (
+    <div className="flex-1 min-w-0">
+      <p className={`mb-1 text-xs font-semibold ${toneClass}`}>{title}</p>
+      <ul className="flex flex-col gap-1">
+        {items.map((m) => (
+          <li key={m.name}>
+            <button
+              type="button"
+              onClick={() => onSelect(m.name)}
+              className="w-full flex items-center justify-between gap-2 rounded-lg bg-slate-50 dark:bg-slate-700/40 px-2.5 py-2 text-left text-xs text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+            >
+              <span className="truncate" title={m.displayName}>{m.displayName}</span>
+              <span className="shrink-0 tabular-nums">
+                <span className={`font-bold ${toneClass}`}>{m.winRate}%</span>
+                <span className="ml-1 text-slate-500 dark:text-slate-400">({m.games})</span>
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
 }
 
 const ENERGY_IMAGE_MAP: Record<string, string> = {
@@ -155,7 +209,7 @@ async function downloadDeckImage(
   link.click();
 }
 
-export default function TournamentDeckList({ decks, session }: Props) {
+export default function TournamentDeckList({ decks, session, minMatchupGames }: Props) {
   const { lang, t } = useLanguage();
   const [query, setQuery] = useState("");
   const [lastUpdated, setLastUpdated] = useState<string>("");
@@ -180,6 +234,8 @@ export default function TournamentDeckList({ decks, session }: Props) {
   const [saveMsg, setSaveMsg] = useState<string | null>(null);
   const [currentPage, setCurrentPage] = useState(1);
   const PAGE_SIZE = 40;
+  const listTopRef = useRef<HTMLDivElement>(null);
+  const modalRef = useRef<HTMLDivElement>(null);
 
   const filtered = useMemo(() => {
     let list = decks.filter((d) => {
@@ -225,6 +281,24 @@ export default function TournamentDeckList({ decks, session }: Props) {
   const endIdx = Math.min(startIdx + PAGE_SIZE, total);
   const paginatedDecks = filtered.slice(startIdx, endIdx);
 
+  const goToPage = (page: number) => {
+    setCurrentPage(page);
+    listTopRef.current?.scrollIntoView({ block: "start" });
+  };
+
+  const openDeckByName = (name: string) => {
+    const next = decks.find((d) => d.name === name);
+    if (!next) return;
+    setSelectedDeck(next);
+    modalRef.current?.scrollTo({ top: 0 });
+  };
+
+  const strongMatchups =
+    selectedDeck?.matchups.filter((m) => m.winRate > 50).slice(0, MATCHUPS_PER_SIDE) ?? [];
+  const weakMatchups =
+    selectedDeck?.matchups.filter((m) => m.winRate < 50).slice(-MATCHUPS_PER_SIDE).reverse() ?? [];
+  const builderHref = selectedDeck ? getBuilderHref(selectedDeck) : null;
+
   const closeModal = useCallback(() => {
     setPreviewCard(null);
     setSelectedDeck(null);
@@ -266,7 +340,12 @@ export default function TournamentDeckList({ decks, session }: Props) {
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (e.key !== "Escape") return;
+      if (e.key !== "Escape" || e.isComposing) return;
+      if (showSaveModal) {
+        setShowSaveModal(false);
+        setSaveMsg(null);
+        return;
+      }
       if (previewCard) {
         closePreview();
         return;
@@ -281,7 +360,7 @@ export default function TournamentDeckList({ decks, session }: Props) {
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = "";
     };
-  }, [selectedDeck, previewCard, closeModal, closePreview]);
+  }, [selectedDeck, previewCard, showSaveModal, closeModal, closePreview]);
 
   const handleImageError = (id: string) => {
     setBrokenImages((prev) => new Set(prev).add(id));
@@ -351,7 +430,7 @@ export default function TournamentDeckList({ decks, session }: Props) {
       </div>
 
       {/* 결과 개수 & 업데이트 시간 */}
-      <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 flex-wrap gap-y-1">
+      <div ref={listTopRef} className="scroll-mt-16 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 flex-wrap gap-y-1">
         <span>{total > 0 ? `${startIdx + 1}-${endIdx} / ${total}${t.tournament.decksCount}` : `${total}${t.tournament.decksCount}`}</span>
         <span>{t.tournament.lastUpdated} {lastUpdated ? formatDateTime(lastUpdated) : "-"}</span>
       </div>
@@ -445,7 +524,7 @@ export default function TournamentDeckList({ decks, session }: Props) {
       {totalPages > 1 && (
         <div className="flex items-center justify-center gap-2 pt-2 flex-wrap">
           <button
-            onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+            onClick={() => goToPage(Math.max(1, currentPage - 1))}
             disabled={currentPage <= 1}
             className="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors"
           >
@@ -458,7 +537,7 @@ export default function TournamentDeckList({ decks, session }: Props) {
               return (
                 <button
                   key={page}
-                  onClick={() => setCurrentPage(page)}
+                  onClick={() => goToPage(page)}
                   className={`w-8 h-8 rounded-lg text-sm font-medium transition-colors ${
                     isActive
                       ? "bg-sky-500 text-white"
@@ -472,7 +551,7 @@ export default function TournamentDeckList({ decks, session }: Props) {
           </div>
 
           <button
-            onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+            onClick={() => goToPage(Math.min(totalPages, currentPage + 1))}
             disabled={currentPage >= totalPages}
             className="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm text-slate-700 dark:text-slate-200 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors"
           >
@@ -494,6 +573,7 @@ export default function TournamentDeckList({ decks, session }: Props) {
           onClick={closeModal}
         >
           <div
+            ref={modalRef}
             className="bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-lg flex flex-col gap-4 p-5 max-h-[90vh] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
@@ -531,6 +611,14 @@ export default function TournamentDeckList({ decks, session }: Props) {
               >
                 {t.tournament.downloadImage}
               </button>
+              {builderHref && (
+                <Link
+                  href={builderHref}
+                  className="px-3 py-1.5 rounded-lg text-xs font-medium border border-indigo-200 dark:border-indigo-700 text-indigo-600 dark:text-indigo-300 hover:bg-indigo-50 dark:hover:bg-indigo-900/30 transition-colors"
+                >
+                  {t.tournament.openInBuilder}
+                </Link>
+              )}
               {session?.user && (
                 <button
                   onClick={() => {
@@ -569,6 +657,28 @@ export default function TournamentDeckList({ decks, session }: Props) {
                 {t.tournament.popularity} {(selectedDeck.popularity * 100).toFixed(1)}%
               </span>
             </div>
+
+            {/* 상성 */}
+            <section>
+              <div className="mb-2 flex items-baseline gap-2">
+                <h3 className="text-sm font-semibold text-slate-800 dark:text-slate-100">
+                  {t.tournament.matchups}
+                </h3>
+                {selectedDeck.matchups.length > 0 && (
+                  <span className="text-xs text-slate-500 dark:text-slate-400">
+                    {t.tournament.matchupsNote(minMatchupGames)}
+                  </span>
+                )}
+              </div>
+              {strongMatchups.length + weakMatchups.length > 0 ? (
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <MatchupColumn title={t.tournament.strongAgainst} items={strongMatchups} tone="good" onSelect={openDeckByName} />
+                  <MatchupColumn title={t.tournament.weakAgainst} items={weakMatchups} tone="bad" onSelect={openDeckByName} />
+                </div>
+              ) : (
+                <p className="text-xs text-slate-500 dark:text-slate-400">{t.tournament.noMatchups}</p>
+              )}
+            </section>
 
             {showTextView ? (
               <div className="flex flex-col gap-3">
