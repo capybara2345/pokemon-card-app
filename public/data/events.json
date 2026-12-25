@@ -1,8 +1,8 @@
 {
   "source": "ptcgpocket.gg + flibustier/pokemon-tcg-pocket-database + pokemon-zone.com",
   "sourceUrl": "https://ptcgpocket.gg/events/",
-  "disclaimer": "Schedule data is collected from unofficial sources (ptcgpocket.gg, community set database) and may change without notice. Not an official Pokémon Company schedule. Estimated schedule merged 5 Pokemon Zone item(s) with manual/cache entries (datamined, may change).",
-  "updatedAt": "2026-12-24T19:54:14.846Z",
+  "disclaimer": "Schedule data is collected from unofficial sources (ptcgpocket.gg, community set database) and may change without notice. Not an official Pokémon Company schedule. Estimated schedule merged 7 Pokemon Zone item(s) with manual/cache entries (datamined, may change).",
+  "updatedAt": "2026-12-25T19:41:21.165Z",
   "events": [
     {
       "id": "advance-ticket",
@@ -1907,35 +1907,35 @@
   ],
   "tentativeEvents": [
     {
-      "id": "pz-december-2026-premium-missions",
+      "id": "pz-january-2027-premium-missions",
       "type": "mission",
-      "estimatedStart": "2026-12-01",
-      "estimatedEnd": "2027-01-01",
+      "estimatedStart": "2027-01-01",
+      "estimatedEnd": "2027-02-01",
       "title": {
-        "en": "December 2026 Premium Missions",
-        "ko": "December 2026 Premium Missions"
-      },
-      "source": "pokemon-zone"
-    },
-    {
-      "id": "pz-daily-missions",
-      "type": "mission",
-      "estimatedStart": "2026-12-16",
-      "estimatedEnd": "2027-01-01",
-      "title": {
-        "en": "Daily Missions",
-        "ko": "Daily Missions"
+        "en": "January 2027 Premium Missions",
+        "ko": "January 2027 Premium Missions"
       },
       "source": "pokemon-zone"
     },
     {
       "id": "pz-pvp-emblem-battles",
       "type": "emblem",
-      "estimatedStart": "2026-12-20",
-      "estimatedEnd": "2026-12-31",
+      "estimatedStart": "2027-01-01",
+      "estimatedEnd": "2027-01-15",
       "title": {
         "en": "PVP Emblem Battles",
         "ko": "PVP Emblem Battles"
+      },
+      "source": "pokemon-zone"
+    },
+    {
+      "id": "pz-daily-missions",
+      "type": "mission",
+      "estimatedStart": "2027-01-15",
+      "estimatedEnd": "2027-01-28",
+      "title": {
+        "en": "Daily Missions",
+        "ko": "Daily Missions"
       },
       "source": "pokemon-zone"
     }
@@ -1943,19 +1943,19 @@
   "tentativeMeta": {
     "source": "pokemon-zone.com/schedule/upcoming/ + manual",
     "pzStatus": "ok",
-    "pzRawCount": 12,
-    "autoCount": 5,
+    "pzRawCount": 16,
+    "autoCount": 7,
     "manualCount": 0,
     "cacheCount": 0,
-    "mergedCount": 3,
+    "mergedCount": 4,
     "visibleCount": 3,
     "usedCache": false,
     "sources": {
-      "pokemon-zone": 3,
+      "pokemon-zone": 4,
       "manual": 0,
       "cache": 0,
       "unknown": 0
     },
-    "updatedAt": "2026-12-24T19:54:14.846Z"
+    "updatedAt": "2026-12-25T19:41:21.165Z"
   }
 }
