@@ -2,7 +2,7 @@
   "source": "ptcgpocket.gg + flibustier/pokemon-tcg-pocket-database + pokemon-zone.com",
   "sourceUrl": "https://ptcgpocket.gg/events/",
   "disclaimer": "Schedule data is collected from unofficial sources (ptcgpocket.gg, community set database) and may change without notice. Not an official Pokémon Company schedule. Estimated schedule merged 7 Pokemon Zone item(s) with manual/cache entries (datamined, may change).",
-  "updatedAt": "2026-12-25T19:41:21.165Z",
+  "updatedAt": "2026-12-26T18:44:31.977Z",
   "events": [
     {
       "id": "advance-ticket",
@@ -1943,7 +1943,7 @@
   "tentativeMeta": {
     "source": "pokemon-zone.com/schedule/upcoming/ + manual",
     "pzStatus": "ok",
-    "pzRawCount": 16,
+    "pzRawCount": 15,
     "autoCount": 7,
     "manualCount": 0,
     "cacheCount": 0,
@@ -1956,6 +1956,6 @@
       "cache": 0,
       "unknown": 0
     },
-    "updatedAt": "2026-12-25T19:41:21.165Z"
+    "updatedAt": "2026-12-26T18:44:31.977Z"
   }
 }
